@@ -303,3 +303,7 @@ CREATE INDEX idx_items_price_desc ON items (price DESC);
 ## 7. 한 줄 요약
 
 > 인덱스는 **정렬된 (값, 위치) 쌍**을 B-Tree로 관리해서 검색을 O(n)에서 O(log n)으로 줄이고, `=`, 범위, 앞부분이 고정된 LIKE, ORDER BY 에 쓰인다. 실제로 쓰이는지는 항상 **EXPLAIN의 type, key, Extra** 로 확인한다.
+
+## 참고
+
+- [김영한, 실전 데이터베이스 - 기본편 (인프런)](https://www.inflearn.com/course/김영한-실전-데이터베이스-기본편) 8장
