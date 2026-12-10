@@ -4,6 +4,7 @@ date: 2024-09-10 23:44:59 +0900
 categories: ["Java", "Java Language"]
 tags: ["OS", "Process", "thread"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/74/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Process-and-Thread"
 ---
 

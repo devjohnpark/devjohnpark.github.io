@@ -4,6 +4,7 @@ date: 2024-06-14 20:36:00 +0900
 categories: ["Java", "JVM"]
 tags: ["bytecode", "cds", "class data", "class file", "class loader", "constant pool", "dynamic linking", "rumtime data area", "runtime constant pool", "symbolic reference"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/29/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-%ED%81%B4%EB%9E%98%EC%8A%A4-%ED%8C%8C%EC%9D%BCclass%EC%9D%98-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%A1%9C%EB%93%9C-%EA%B3%BC%EC%A0%95-ytecode-%EC%8B%A4%ED%96%89%EA%B3%BC-Runtime-Data-Area%EC%9D%98-%EB%B3%80%ED%99%94"
 ---
 

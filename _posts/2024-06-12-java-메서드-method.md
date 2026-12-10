@@ -4,6 +4,7 @@ date: 2024-06-12 23:03:02 +0900
 categories: ["Java", "Java Language"]
 tags: ["Call by value", "Method", "class method", "instance method", "recursive call", "static method"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/25/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Method"
 ---
 

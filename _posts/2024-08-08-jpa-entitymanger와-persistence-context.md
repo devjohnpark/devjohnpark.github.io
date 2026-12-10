@@ -4,6 +4,7 @@ date: 2024-08-08 22:37:13 +0900
 categories: ["JPA"]
 tags: ["Database", "entityManagerFactory", "entitymanger", "jpa", "persistence context", "transactioin"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/68/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/JPA-EntityManger%EC%99%80-Persistence-Context"
 ---
 

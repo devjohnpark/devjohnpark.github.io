@@ -4,6 +4,7 @@ date: 2024-07-06 12:30:01 +0900
 categories: ["Java", "Java Language"]
 tags: ["Multi Threading", "chained exception", "checked exception를 unchecked exception으로 변환", "custom exception", "상속 없이 하나의 예외로 묶기"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/44/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Custom-Exception%EA%B3%BC-Chained-Exception"
 ---
 

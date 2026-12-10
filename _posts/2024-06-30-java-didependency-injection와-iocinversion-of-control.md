@@ -4,6 +4,7 @@ date: 2024-06-30 00:10:51 +0900
 categories: ["Design Pattern"]
 tags: ["DI(Dependency Injection)", "Factory Pattern", "dependency inversion", "dip(dependency inversion principle)", "ioc(inversion of control)"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/40/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-DI-Dependency-Injection%EC%9D%98-%EC%9D%B4%ED%95%B4%EC%99%80-IoC-DIP-Factory-%ED%8C%A8%ED%84%B4"
 ---
 

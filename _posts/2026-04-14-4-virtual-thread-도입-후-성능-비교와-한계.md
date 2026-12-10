@@ -3,6 +3,7 @@ title: "4. Virtual Thread 도입 후 성능 비교와 한계"
 date: 2026-04-14 16:15:13 +0900
 categories: ["Dochi WAS 구조와 성능 개선", "2. 스레드 풀과 IO 모델 개선"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/159/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/4-Virtual-Thread-%EB%8F%84%EC%9E%85-%ED%9B%84-%EC%84%B1%EB%8A%A5-%EB%B9%84%EA%B5%90%EC%99%80-%ED%95%9C%EA%B3%84"
 ---
 

@@ -4,6 +4,7 @@ date: 2024-06-13 11:48:42 +0900
 categories: ["Java", "Java Language"]
 tags: ["overloading"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/26/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Overloading"
 ---
 

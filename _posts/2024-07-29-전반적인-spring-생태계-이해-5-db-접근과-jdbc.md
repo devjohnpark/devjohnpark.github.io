@@ -4,6 +4,7 @@ date: 2024-07-29 22:37:02 +0900
 categories: ["Spring"]
 tags: ["Connection Pool", "Connection Pooling", "DriverManager", "JDBC", "JDBC DRIVER", "datasource", "db 접근 기술", "hikariCP", "transaction", "transaction synchronization"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/61/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-5-DB-%EC%A0%91%EA%B7%BC%EA%B3%BC-JDBC"
 ---
 

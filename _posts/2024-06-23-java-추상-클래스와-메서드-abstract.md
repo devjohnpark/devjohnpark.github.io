@@ -4,6 +4,7 @@ date: 2024-06-23 21:25:29 +0900
 categories: ["Java", "Java Language"]
 tags: ["abstract"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/37/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-%EC%B6%94%EC%83%81-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80-%EB%A9%94%EC%84%9C%EB%93%9C-Abstract"
 ---
 

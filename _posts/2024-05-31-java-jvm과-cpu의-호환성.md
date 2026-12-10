@@ -4,6 +4,7 @@ date: 2024-05-31 23:19:28 +0900
 categories: ["Java", "JVM"]
 tags: ["CISC", "CPU", "RISC", "arm", "computer architecture", "cpu architecture", "instruction", "jvm interpreter", "jvm jit compiler", "x86"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/18/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-JVM%EA%B3%BC-CPU%EC%9D%98-%ED%98%B8%ED%99%98%EC%84%B1"
 ---
 

@@ -4,6 +4,7 @@ date: 2024-08-01 23:13:31 +0900
 categories: ["JDBC"]
 tags: ["Database", "JDBC", "Linux", "TCP/IP", "jdbc connection", "network", "socket", "tcp", "tcp connection", "transaction"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/66/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/JDBC-Connection%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0"
 ---
 

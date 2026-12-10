@@ -4,6 +4,7 @@ date: 2024-05-28 22:29:04 +0900
 categories: ["Java", "Java Language"]
 tags: ["branch table", "jump table", "switch"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/13/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-if%EB%AC%B8%EA%B3%BC-switch%EB%AC%B8%EC%9D%98-%EB%B9%84%EA%B5%90-Jump-Table"
 ---
 

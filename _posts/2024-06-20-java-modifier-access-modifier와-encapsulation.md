@@ -4,6 +4,7 @@ date: 2024-06-20 22:49:07 +0900
 categories: ["Java", "Java Language"]
 tags: ["Protected", "Public", "Singleton", "abstract", "access modifier", "default", "encapsulation", "final", "private", "static"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/35/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Modifier-%EC%A0%91%EA%B7%BC-%EC%A7%80%EC%A0%95%EC%9E%90%EC%99%80-%EC%BA%A1%EC%8A%90%ED%99%94"
 ---
 

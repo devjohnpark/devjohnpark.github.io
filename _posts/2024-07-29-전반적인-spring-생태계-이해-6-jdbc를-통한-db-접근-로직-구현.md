@@ -4,6 +4,7 @@ date: 2024-07-29 22:47:48 +0900
 categories: ["Spring"]
 tags: ["Connection Pool", "Dependency Injection", "H2", "JDBC", "OCP", "connection", "db 접근 기술", "hikariCP", "transaction"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/62/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-6-JDBC%EB%A5%BC-%ED%86%B5%ED%95%9C-DB-%EC%A0%91%EA%B7%BC-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84"
 ---
 

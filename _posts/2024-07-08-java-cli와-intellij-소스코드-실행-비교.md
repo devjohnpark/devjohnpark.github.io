@@ -4,6 +4,7 @@ date: 2024-07-08 22:41:44 +0900
 categories: ["Java", "Java Language"]
 tags: ["IntelliJ", "JAVA API", "JAVA_HOME", "JDK", "build tool", "classfile", "classpath", "gradle"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/45/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/CLI%EC%99%80-IntelliJ-IDEA-%EC%86%8C%EC%8A%A4%EC%BD%94%EB%93%9C-%EC%8B%A4%ED%96%89-%EB%B9%84%EA%B5%90"
 ---
 

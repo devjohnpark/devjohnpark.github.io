@@ -1,0 +1,81 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* append your custom style below */
+
+/* ===== 티스토리 홈 구성 ===== */
+.tt-home-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.25rem 0 0.9rem; border-bottom: 1px solid var(--main-border-color);
+}
+.tt-home-title { font-size: 1rem; font-weight: 700; margin: 0; }
+.tt-view-btn {
+  background: none; border: 0; padding: 0.15rem 0.3rem; color: var(--text-muted-color);
+  opacity: 0.45; font-size: 0.95rem;
+  &.active { opacity: 1; color: var(--heading-color); }
+}
+
+.tt-post-list[data-view='list'] {
+  .tt-post { border-bottom: 1px solid var(--main-border-color); }
+  .tt-post-link { display: flex; gap: 2.5rem; padding: 1.6rem 0; min-height: 10.5rem; }
+  .tt-post-text { flex: 1; min-width: 0; }
+  .tt-post-thumb { flex: 0 0 7.5rem; height: 7.5rem; }
+}
+.tt-post-list[data-view='grid'] {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.25rem 1.5rem; padding-top: 1.6rem;
+  @media (max-width: 767px) { grid-template-columns: repeat(2, 1fr); }
+  .tt-post-link { display: flex; flex-direction: column-reverse; gap: 0.8rem; }
+  .tt-post-thumb { width: 100%; aspect-ratio: 1 / 1; }
+  .tt-post-summary { -webkit-line-clamp: 2; }
+}
+
+.tt-post-link { color: inherit; text-decoration: none !important; border: 0 !important;
+  &:hover .tt-post-title { text-decoration: underline; } }
+.tt-post-title {
+  font-size: 1.05rem; font-weight: 700; margin: 0 0 0.6rem; line-height: 1.45;
+  color: var(--heading-color);
+}
+.tt-post-summary {
+  font-size: 0.85rem; line-height: 1.6; color: var(--text-muted-color); margin: 0 0 0.5rem;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  word-break: break-all;
+}
+.tt-post-meta { font-size: 0.75rem; color: var(--text-muted-color);
+  .tt-post-ctg::before { content: '·'; margin: 0 0.35rem; } }
+.tt-post-thumb { overflow: hidden; background: var(--main-border-color);
+  img { width: 100%; height: 100%; object-fit: cover; } }
+
+/* ===== 티스토리 카테고리 트리 ===== */
+.ctg-tree { list-style: none; padding: 0; margin: 0;
+  ul { list-style: none; padding: 0; }
+  a { color: inherit; border: 0 !important; text-decoration: none !important;
+      &:hover { color: var(--link-color); } }
+  .ctg-count { color: var(--text-muted-color); font-weight: 400; }
+  .ctg-empty { opacity: 0.55; }
+}
+.ctg-tree--page {
+  > li { padding: 0.7rem 0; border-bottom: 1px solid var(--main-border-color); font-size: 1.05rem; font-weight: 600; }
+  .ctg-children { margin: 0.45rem 0 0 1rem;
+    li { font-size: 0.9rem; font-weight: 400; padding: 0.15rem 0; } }
+}
+#sidebar .sidebar-ctg {
+  margin: 0.5rem 0 0; padding: 0.75rem 1.5rem 0 2.5rem; border-top: 1px solid rgba(255, 255, 255, 0.08);
+  max-height: 40vh; overflow-y: auto; scrollbar-width: thin;
+}
+.ctg-tree--sidebar {
+  font-size: 0.82rem; line-height: 1.9; color: var(--sidebar-muted-color, #8a8a8a);
+  > li { font-weight: 600; }
+  .ctg-children { padding-left: 0.75rem; li { font-weight: 400; font-size: 0.78rem; } }
+  a:hover { color: var(--sidebar-active-color, #fff); }
+}

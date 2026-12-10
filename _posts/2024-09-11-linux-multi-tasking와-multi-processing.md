@@ -4,6 +4,7 @@ date: 2024-09-11 23:46:42 +0900
 categories: ["Linux"]
 tags: ["Multi Processing", "OS", "Process", "multi tasking", "thread"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/75/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Linux-Multi-Tasking%EC%99%80-Multi-Processing"
 ---
 

@@ -4,6 +4,7 @@ date: 2024-07-12 23:08:10 +0900
 categories: ["Spring"]
 tags: ["API", "MVC", "Spring Boot", "Static Content", "http", "json", "template engine"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/49/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Spring-%EC%9B%B9-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EC%B4%88-Static-Content-MVC-API"
 ---
 

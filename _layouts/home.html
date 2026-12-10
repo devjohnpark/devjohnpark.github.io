@@ -1,0 +1,71 @@
+---
+layout: default
+---
+{%- comment -%}
+  티스토리 홈과 같은 구성: "전체 글 (N)" 머리, 목록형/바둑판형 전환,
+  제목 + 세 줄 요약 + 오른쪽 대표 이미지(thumbnail).
+{%- endcomment -%}
+
+{% include lang.html %}
+
+<div id="tt-home" class="tt-home flex-grow-1 px-xl-1">
+  <div class="tt-home-head">
+    <h2 class="tt-home-title">전체 글 <span>({{ site.posts.size }})</span></h2>
+    <div class="tt-view-toggle" role="group" aria-label="보기 방식">
+      <button type="button" class="tt-view-btn" data-view="grid" aria-label="바둑판형">
+        <i class="fas fa-th-large"></i>
+      </button>
+      <button type="button" class="tt-view-btn" data-view="list" aria-label="목록형">
+        <i class="fas fa-list"></i>
+      </button>
+    </div>
+  </div>
+
+  <div id="tt-post-list" class="tt-post-list" data-view="list">
+    {% for post in paginator.posts %}
+      <article class="tt-post">
+        <a href="{{ post.url | relative_url }}" class="tt-post-link">
+          <div class="tt-post-text">
+            <h3 class="tt-post-title">{{ post.title }}</h3>
+            <p class="tt-post-summary">{% include post-summary.html max_length=300 %}</p>
+            <div class="tt-post-meta">
+              {% include datetime.html date=post.date lang=lang %}
+              {% if post.categories.size > 0 %}
+                <span class="tt-post-ctg">{{ post.categories | last }}</span>
+              {% endif %}
+            </div>
+          </div>
+          {% if post.thumbnail %}
+            <div class="tt-post-thumb">
+              <img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy">
+            </div>
+          {% endif %}
+        </a>
+      </article>
+    {% endfor %}
+  </div>
+</div>
+
+{% if paginator.total_pages > 1 %}
+  {% include post-paginator.html %}
+{% endif %}
+
+<script>
+  (function () {
+    var list = document.getElementById('tt-post-list');
+    var btns = document.querySelectorAll('.tt-view-btn');
+    function apply(view) {
+      list.setAttribute('data-view', view);
+      btns.forEach(function (b) { b.classList.toggle('active', b.dataset.view === view); });
+    }
+    var saved = null;
+    try { saved = localStorage.getItem('tt-view'); } catch (e) {}
+    apply(saved === 'grid' ? 'grid' : 'list');
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        apply(b.dataset.view);
+        try { localStorage.setItem('tt-view', b.dataset.view); } catch (e) {}
+      });
+    });
+  })();
+</script>

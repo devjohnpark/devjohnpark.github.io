@@ -4,6 +4,7 @@ date: 2024-07-06 12:08:39 +0900
 categories: ["Java", "Java Language"]
 tags: ["AutoCloseable", "Try-catch-finally", "try-with-resources"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/42/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC-Exception-Handling"
 ---
 

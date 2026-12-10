@@ -4,6 +4,7 @@ date: 2024-09-16 23:31:59 +0900
 categories: ["Java", "Java Language"]
 tags: ["I/O", "Stream", "byte stream", "character stream"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/79/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-IO-Stream-Byte-Stream-Character-Stream"
 ---
 

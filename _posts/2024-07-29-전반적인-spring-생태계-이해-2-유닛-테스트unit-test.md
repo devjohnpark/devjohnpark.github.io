@@ -4,6 +4,7 @@ date: 2024-07-29 21:23:02 +0900
 categories: ["Spring"]
 tags: ["Repository", "TDD", "gradle", "service", "unit test"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/58/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-2-%EC%9C%A0%EB%8B%9B-%ED%85%8C%EC%8A%A4%ED%8A%B8Unit-Test"
 ---
 

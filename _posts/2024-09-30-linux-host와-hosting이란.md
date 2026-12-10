@@ -4,6 +4,7 @@ date: 2024-09-30 16:45:54 +0900
 categories: ["Linux"]
 tags: ["Hosting", "host", "localhost"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/84/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Linux-Host%EC%99%80-Hosting%EC%9D%B4%EB%9E%80"
 ---
 

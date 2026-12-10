@@ -4,6 +4,7 @@ date: 2024-07-06 12:18:10 +0900
 categories: ["Java", "Java Language"]
 tags: ["exception rethrowing", "exception throwing", "method throws declaration"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/43/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Exception-rethrowing%EA%B3%BC-Method-throws-Declaration"
 ---
 

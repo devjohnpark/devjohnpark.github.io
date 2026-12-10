@@ -4,6 +4,7 @@ date: 2024-08-23 22:32:16 +0900
 categories: ["Spring"]
 tags: ["EntityManager", "Java Reflection", "annotation", "dynamic proxy", "jpa", "proxy pattern", "spring", "transaction"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/70/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Spring-CGLIB%EB%A1%9C-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%9E%90%EB%8F%99-%EA%B4%80%EB%A6%AC-%EC%9B%90%EB%A6%AC-%EA%B5%AC%ED%98%84"
 ---
 

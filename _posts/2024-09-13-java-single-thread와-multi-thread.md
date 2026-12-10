@@ -4,6 +4,7 @@ date: 2024-09-13 23:54:07 +0900
 categories: ["Java", "Java Language"]
 tags: ["Lock", "Multi Threading", "Process", "Web Application Server", "multi core", "multi thread", "single thread", "thread"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/78/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Single-Thread%EC%99%80-Multi-Thread"
 ---
 

@@ -4,6 +4,7 @@ date: 2025-07-17 17:58:19 +0900
 categories: ["Java", "JVM"]
 tags: ["garbage collection"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/105/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/JVM-Garbage-Collection-%EA%B0%9C%EB%85%90%EA%B3%BC-%EB%8F%99%EC%9E%91%EC%9B%90%EB%A6%AC"
 ---
 

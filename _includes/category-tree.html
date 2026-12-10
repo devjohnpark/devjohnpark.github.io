@@ -1,0 +1,33 @@
+{%- comment -%}
+  티스토리와 같은 순서의 2단 카테고리 트리. _data/category_tree.yml 기준.
+  include.variant: page(카테고리 페이지) | sidebar(왼쪽 메뉴)
+{%- endcomment -%}
+<ul class="ctg-tree ctg-tree--{{ include.variant | default: 'page' }}">
+  <li class="ctg-all">
+    <a href="{{ '/' | relative_url }}">분류 전체보기 <span class="ctg-count">({{ site.posts.size }})</span></a>
+  </li>
+  {%- for node in site.data.category_tree -%}
+    {%- assign n = site.categories[node.name] | size -%}
+    <li class="ctg-parent">
+      {%- if n > 0 -%}
+        <a href="{{ node.name | slugify | url_encode | prepend: '/categories/' | append: '/' | relative_url }}">{{ node.name }} <span class="ctg-count">({{ n }})</span></a>
+      {%- else -%}
+        <span class="ctg-empty">{{ node.name }} <span class="ctg-count">(0)</span></span>
+      {%- endif -%}
+      {%- if node.children -%}
+        <ul class="ctg-children">
+          {%- for child in node.children -%}
+            {%- assign c = site.categories[child] | size -%}
+            <li>
+              {%- if c > 0 -%}
+                <a href="{{ child | slugify | url_encode | prepend: '/categories/' | append: '/' | relative_url }}">{{ child }} <span class="ctg-count">({{ c }})</span></a>
+              {%- else -%}
+                <span class="ctg-empty">{{ child }} <span class="ctg-count">(0)</span></span>
+              {%- endif -%}
+            </li>
+          {%- endfor -%}
+        </ul>
+      {%- endif -%}
+    </li>
+  {%- endfor -%}
+</ul>

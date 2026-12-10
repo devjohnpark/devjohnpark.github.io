@@ -4,6 +4,7 @@ date: 2024-09-22 21:32:15 +0900
 categories: ["Design Pattern"]
 tags: ["Compression", "Decorator pattern", "ENCRYPT", "I/O Stream"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/83/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-%EB%8D%B0%EC%BD%94%EB%A0%88%EC%9D%B4%ED%84%B0-%ED%8C%A8%ED%84%B4-Decorator-Pattern"
 ---
 

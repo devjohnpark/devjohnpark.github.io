@@ -4,6 +4,7 @@ date: 2024-05-26 12:43:11 +0900
 categories: ["Java", "Java Language"]
 tags: ["Variable", "primitive type"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/7/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/java-%EB%B3%80%EC%88%98Variable-%EA%B8%B0%EB%B3%B8%ED%98%95Primitive-Type"
 ---
 

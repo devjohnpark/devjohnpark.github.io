@@ -4,6 +4,7 @@ date: 2024-07-09 23:28:03 +0900
 categories: ["Spring"]
 tags: ["Spring Boot", "Spring Web", "Thymeleaf", "Tomcat", "gradle", "jarlauncher", "spring", "spring initializr"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/47/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Spring-Boot-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EC%8B%A4%ED%96%89"
 ---
 

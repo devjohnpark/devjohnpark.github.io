@@ -4,6 +4,7 @@ date: 2024-09-11 23:51:51 +0900
 categories: ["Linux"]
 tags: ["Context-Switching", "PCB", "Scheduler", "Scheduling", "Web Application Server", "cpu-bound", "i/o-bound", "multi tasking"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/76/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/PCB%EC%99%80-Scheduling"
 ---
 

@@ -4,6 +4,7 @@ date: 2024-07-29 21:41:57 +0900
 categories: ["Spring"]
 tags: ["Dependency Injection", "Spring IoC Container", "compenentscan", "configuration", "spring bean"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/59/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-3-Spring-Bean-%EB%93%B1%EB%A1%9D"
 ---
 

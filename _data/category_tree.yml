@@ -1,0 +1,39 @@
+# 티스토리 카테고리 순서 그대로. 글이 없는 카테고리도 티스토리처럼 (0)으로 보여 준다.
+- name: Dochi WAS 구조와 성능 개선
+  children:
+    - 1. 요청 처리 성능 개선
+    - 2. 스레드 풀과 IO 모델 개선
+    - 3. HTTP 요청 처리 로직 개선
+    - 4. TCP 연결과 해제 비용 줄이기
+    - 5. HTTP부터 TCP까지 문제 해결
+- name: Java
+  children: [Java Language, JVM]
+- name: Database
+  children: [RDB, 설계, SQL]
+- name: Basic
+- name: Spring
+- name: Linux
+- name: Design Pattern
+- name: Coding Test
+  children:
+    - String
+    - Array
+    - LinkedList
+    - Two pointer
+    - Stack
+    - PriorityQueue
+    - Graph
+    - Shortest path
+    - Greedy
+    - Dynamic Programming
+    - Exhaustive search
+    - DFS
+    - Implementation
+- name: Build
+- name: Data Structure
+- name: JPA
+- name: JDBC
+- name: Development Methodology
+- name: Network
+- name: IDE
+- name: Git

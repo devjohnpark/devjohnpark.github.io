@@ -4,6 +4,7 @@ date: 2024-06-13 15:43:56 +0900
 categories: ["Java", "Java Language"]
 tags: ["Constructor", "this", "this()"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/27/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Constructor-this-this"
 ---
 

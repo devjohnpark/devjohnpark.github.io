@@ -4,6 +4,7 @@ date: 2024-09-12 23:50:44 +0900
 categories: ["Java", "Java Language"]
 tags: ["Runnable", "thread"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/77/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Thread-%EA%B5%AC%ED%98%84%EA%B3%BC-%EC%8B%A4%ED%96%89"
 ---
 

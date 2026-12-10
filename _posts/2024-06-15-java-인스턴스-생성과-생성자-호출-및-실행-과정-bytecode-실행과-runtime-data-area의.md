@@ -4,6 +4,7 @@ date: 2024-06-15 15:45:05 +0900
 categories: ["Java", "JVM"]
 tags: ["Constructor", "instance", "local variable area", "runtime data are", "this"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/30/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-2-Instance-%EC%83%9D%EC%84%B1%EA%B3%BC-Constructor-%ED%98%B8%EC%B6%9C-%EB%B0%8F-%EC%8B%A4%ED%96%89-%EA%B3%BC%EC%A0%95-Bytecode-%EC%8B%A4%ED%96%89%EA%B3%BC-Runtime-Data-Area%EC%9D%98-%EB%B3%80%ED%99%94"
 ---
 

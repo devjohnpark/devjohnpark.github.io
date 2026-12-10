@@ -4,6 +4,7 @@ date: 2024-08-19 17:42:24 +0900
 categories: ["Spring"]
 tags: ["EntityManager", "Interface", "Java Reflection", "dynamic proxy", "java", "jpa", "persistencecontext", "proxy pattern", "spring", "transaction"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/69/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Spring-JDK-Dynamic-Proxy%EB%A1%9C-EntityManager-%EC%83%9D%EB%AA%85%EC%A3%BC%EA%B8%B0-%EC%9E%90%EB%8F%99-%EA%B4%80%EB%A6%AC-%EC%9B%90%EB%A6%AC-%EA%B5%AC%ED%98%84"
 ---
 

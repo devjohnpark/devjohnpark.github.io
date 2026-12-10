@@ -4,6 +4,7 @@ date: 2024-05-30 17:34:25 +0900
 categories: ["Java", "JVM"]
 tags: ["ASCII", "UTF-8", "constant pool", "java bytecode", "java compile", "java disassemble", "local variable array"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/15/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Compile-Hex-Dump-Disassemble"
 ---
 

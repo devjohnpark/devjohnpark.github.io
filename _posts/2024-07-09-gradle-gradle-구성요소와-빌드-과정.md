@@ -4,6 +4,7 @@ date: 2024-07-09 00:09:27 +0900
 categories: ["Build"]
 tags: ["Dependency", "Spring Boot", "build", "gradle", "gradle wrapper", "groovy", "jar", "library"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/46/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Gradle-%EA%B5%AC%EC%84%B1%EC%9A%94%EC%86%8C%EC%99%80-%EB%B9%8C%EB%93%9C-%EA%B3%BC%EC%A0%95"
 ---
 

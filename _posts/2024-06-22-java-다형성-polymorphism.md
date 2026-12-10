@@ -4,6 +4,7 @@ date: 2024-06-22 21:58:30 +0900
 categories: ["Java", "Java Language"]
 tags: ["Instance Variable", "LinkedList", "Polymorphism", "arraylist", "instanceof", "list", "reference variable", "type casting", "vector", "참조변수"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/36/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-%EB%8B%A4%ED%98%95%EC%84%B1-Polymorphism"
 ---
 

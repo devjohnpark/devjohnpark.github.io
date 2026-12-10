@@ -4,6 +4,7 @@ date: 2024-06-18 22:43:36 +0900
 categories: ["Java", "Java Language"]
 tags: ["Exception", "Instance Variable", "Override", "access modifier", "super", "super()", "vtable"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/33/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Overriding"
 ---
 

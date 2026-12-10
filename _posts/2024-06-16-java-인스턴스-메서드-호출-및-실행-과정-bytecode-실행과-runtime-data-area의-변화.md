@@ -4,6 +4,7 @@ date: 2024-06-16 17:59:54 +0900
 categories: ["Java", "JVM"]
 tags: ["Resolution", "Runtime Data Area", "constant pool", "instance method", "pc register", "runtime constant pool", "string constant pool", "symbolic reference", "virtual method", "vtable"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/31/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-3-Instance-Method-%ED%98%B8%EC%B6%9C-%EB%B0%8F-%EC%8B%A4%ED%96%89-%EA%B3%BC%EC%A0%95-Bytecode-%EC%8B%A4%ED%96%89%EA%B3%BC-Runtime-Data-Area%EC%9D%98-%EB%B3%80%ED%99%94"
 ---
 

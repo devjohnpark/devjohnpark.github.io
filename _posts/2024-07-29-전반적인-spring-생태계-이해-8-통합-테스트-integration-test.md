@@ -4,6 +4,7 @@ date: 2024-07-29 23:09:53 +0900
 categories: ["Spring"]
 tags: ["Integration Test", "rollback", "transaction", "unit test"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/65/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-8-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-Integration-Test"
 ---
 

@@ -4,6 +4,7 @@ date: 2024-06-18 13:23:05 +0900
 categories: ["Java", "Java Language"]
 tags: ["Single Responsibility Principle", "composition", "inheritance", "single inheritance"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/32/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Java-Inheritance"
 ---
 

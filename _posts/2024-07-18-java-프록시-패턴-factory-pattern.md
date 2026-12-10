@@ -4,6 +4,7 @@ date: 2024-07-18 13:25:43 +0900
 categories: ["Design Pattern"]
 tags: ["DI(Dependency Injection)", "ioc(inversion of control)", "proxy pattern"]
 render_with_liquid: false
+thumbnail: /assets/img/posts/51/thumb.png
 tistory_url: "https://devjohnpark.tistory.com/entry/%ED%94%84%EB%A1%9D%EC%8B%9C-%ED%8C%A8%ED%84%B4-Factory-Pattern"
 ---
 
