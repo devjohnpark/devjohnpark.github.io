@@ -71,7 +71,7 @@
 }
 #sidebar .sidebar-ctg {
   margin: 0.5rem 0 0; padding: 0.75rem 1.5rem 0 2.5rem;
-  max-height: 40vh; overflow-y: auto; scrollbar-width: thin;
+  flex: 1 1 0; min-height: 0; overflow-y: auto; scrollbar-width: thin;
 }
 #sidebar .ctg-tree--sidebar {
   ul, li { margin: 0; }
@@ -81,3 +81,5 @@
   li { margin: 0; }
   a:hover { color: var(--sidebar-active-color, #fff); }
 }
+
+#sidebar > nav { min-height: 0; display: flex; flex-direction: column; }
