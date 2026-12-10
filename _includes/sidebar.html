@@ -39,9 +39,13 @@
       {% endfor %}
     </ul>
 
-    <!-- 티스토리 사이드 메뉴처럼 카테고리 트리를 보여 준다 -->
+    <!-- 사이드바에는 분류 전체보기만 둔다 -->
     <div class="sidebar-ctg">
-      {% include category-tree.html variant="sidebar" %}
+      <ul class="ctg-tree ctg-tree--sidebar">
+        <li class="ctg-all">
+          <a href="{{ '/' | relative_url }}">분류 전체보기 <span class="ctg-count">({{ site.posts.size }})</span></a>
+        </li>
+      </ul>
     </div>
   </nav>
 
