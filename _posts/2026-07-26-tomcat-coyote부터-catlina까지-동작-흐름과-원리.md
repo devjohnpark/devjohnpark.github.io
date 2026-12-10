@@ -3,7 +3,7 @@ title: "[Tomcat] Coyote부터 Catlina까지 동작 흐름과 원리"
 date: 2026-07-26 22:57:35 +0900
 categories: ["Spring"]
 render_with_liquid: false
-thumbnail: /assets/img/posts/182/thumb.png
+thumbnail: /assets/img/posts/182/01.png
 tistory_url: "https://devjohnpark.tistory.com/entry/Tomcat%EC%9D%98-Coyote%EB%B6%80%ED%84%B0-Catlina%EA%B9%8C%EC%A7%80-%EB%8F%99%EC%9E%91-%ED%9D%90%EB%A6%84%EA%B3%BC-%EC%9B%90%EB%A6%AC-Spring%EA%B3%BC%EC%9D%98-%EC%A0%91%EC%A0%90"
 ---
 
