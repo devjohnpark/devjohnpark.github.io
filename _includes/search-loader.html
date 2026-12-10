@@ -1,0 +1,105 @@
+<!--
+  블로그 검색 (테마 기본 Simple-Jekyll-Search 대신 직접 구현)
+  - 검색어를 띄어쓰기로 나눠 모든 단어가 들어 있는 글만 찾는다(제목, 태그, 카테고리, 본문 어디든)
+  - 관련도순: 제목에 있으면 가장 높고, 그다음 태그와 카테고리, 본문은 나온 횟수만큼
+  - 개수 제한 없이 보여 주고, 본문에서 검색어가 나온 부분을 잘라 강조한다
+-->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const input = document.getElementById('search-input');
+    const out = document.getElementById('search-results');
+    if (!input || !out) return;
+
+    const noResults = '<p class="mt-5">{{ site.data.locales[include.lang].search.no_results }}</p>';
+    let data = null;
+    let loading = null;
+
+    const load = () =>
+      (loading ||= fetch('{{ '/assets/js/data/search.json' | relative_url }}')
+        .then((r) => r.json())
+        .then((posts) => {
+          data = posts.map((p) => ({
+            ...p,
+            t: p.title.toLowerCase(),
+            g: (p.tags + ' ' + p.categories).toLowerCase(),
+            c: p.content.toLowerCase()
+          }));
+        }));
+
+    const esc = (s) => s.replace(/[&<>"]/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
+    const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+    const count = (hay, w) => {
+      let n = 0;
+      for (let i = hay.indexOf(w); i !== -1 && n < 20; i = hay.indexOf(w, i + w.length)) n++;
+      return n;
+    };
+
+    const mark = (text, words) =>
+      esc(text).replace(new RegExp('(' + words.map((w) => reEsc(esc(w))).join('|') + ')', 'gi'), '<mark>$1</mark>');
+
+    const snippet = (p, words) => {
+      let at = -1;
+      for (const w of words) {
+        const i = p.c.indexOf(w);
+        if (i !== -1 && (at === -1 || i < at)) at = i;
+      }
+      const start = Math.max(0, at - 50);
+      const text = p.content.slice(start, start + 200);
+      return (start > 0 ? '… ' : '') + mark(text, words) + (start + 200 < p.content.length ? ' …' : '');
+    };
+
+    const render = (query) => {
+      const q = query.trim().toLowerCase();
+      const words = q.split(/\s+/).filter(Boolean);
+      if (!words.length) {
+        out.innerHTML = '';
+        return;
+      }
+
+      const hits = [];
+      for (const p of data) {
+        let score = 0;
+        let ok = true;
+        for (const w of words) {
+          const inTitle = p.t.includes(w);
+          const inTag = p.g.includes(w);
+          const inBody = count(p.c, w);
+          if (!inTitle && !inTag && !inBody) {
+            ok = false;
+            break;
+          }
+          score += (inTitle ? 30 : 0) + (inTag ? 10 : 0) + Math.min(inBody, 10);
+        }
+        if (!ok) continue;
+        if (words.length > 1 && p.t.includes(q)) score += 50; // 검색어 전체가 제목에 그대로 있으면 맨 위로
+        hits.push({ p, score });
+      }
+      hits.sort((a, b) => b.score - a.score || (a.p.date < b.p.date ? 1 : -1));
+
+      if (!hits.length) {
+        out.innerHTML = noResults;
+        return;
+      }
+
+      out.innerHTML =
+        `<p class="w-100 mb-2 search-count">검색 결과 ${hits.length}개</p>` +
+        hits
+          .map(({ p }) => {
+            const ctg = p.categories ? `<div class="me-sm-4"><i class="far fa-folder fa-fw"></i>${esc(p.categories)}</div>` : '';
+            const tag = p.tags ? `<div><i class="fa fa-tag fa-fw"></i>${esc(p.tags)}</div>` : '';
+            return `<article class="px-1 px-sm-2 px-lg-4 px-xl-0"><header><h2><a href="${p.url}">${mark(p.title, words)}</a></h2>` +
+              `<div class="post-meta d-flex flex-column flex-sm-row text-muted mt-1 mb-1">${ctg}${tag}</div></header>` +
+              `<p>${snippet(p, words)}</p></article>`;
+          })
+          .join('');
+    };
+
+    let timer;
+    input.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => load().then(() => render(input.value)), 120);
+    });
+    input.addEventListener('focus', load, { once: true }); // 검색창을 누르면 미리 받아 둔다
+  });
+</script>

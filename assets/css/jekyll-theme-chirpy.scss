@@ -91,3 +91,7 @@ article div:not(.tt-post-thumb):has(> .preview-img), article div:not(.tt-post-th
 
 /* description 은 검색 결과용. 글 제목 아래에 본문 첫 문단과 겹쳐 보이지 않게 숨긴다 */
 .post-desc { display: none; }
+
+/* 검색 결과: 개수 표시와 검색어 강조 */
+#search-results .search-count { font-size: 0.85rem; color: var(--text-muted-color); }
+#search-results mark { padding: 0 0.1em; background: rgba(255, 212, 59, 0.45); color: inherit; border-radius: 2px; }
