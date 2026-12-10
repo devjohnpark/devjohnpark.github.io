@@ -2,6 +2,7 @@
 title: "3. 데이터베이스 동시성 제어 (Concurrency Control)"
 date: 2026-06-11 14:12:34 +0900
 categories: ["Database", "RDB"]
+mermaid: true
 render_with_liquid: false
 tistory_url: "https://devjohnpark.tistory.com/entry/3-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-Concurrency-Control"
 ---
@@ -10,7 +11,7 @@ tistory_url: "https://devjohnpark.tistory.com/entry/3-%EB%8D%B0%EC%9D%B4%ED%84%B
 
 **시나리오**: A는 50000원 B는 20000원이 있다. A가 B에게 1만원을 이체하는 트랜잭션(T1)을 실행 중이다.`UPDATE`로 A의 잔고는 4만원으로 바뀌었지만, 아직 `COMMIT` 은 하지 않아 B의 잔고는 2만원인 '중간 상태'다.
 
-```
+```mermaid
 sequenceDiagram
 
 participant T1 as 트랜잭션 1 (이체)
@@ -229,7 +230,7 @@ undo log 체인(버전 체인)이 길어지는 건 결국 "오래된 버전을 �
 
 #### 동일 행 쓰기 중 읽기 가능
 
-```
+```mermaid
 sequenceDiagram
 
 participant T1 as 트랜잭션 1 (쓰기, 먼저 시작)
@@ -265,7 +266,7 @@ Note over DB: 🔓 X락 해제, A=40000 확정
 
 #### 동일 행 읽기 중 쓰기 가능
 
-```
+```mermaid
 sequenceDiagram
 
 participant T1 as 트랜잭션 1 (읽기, 먼저 시작)
@@ -309,7 +310,7 @@ Note over DB: 🔓 X락 해제, A=40000 확정
 
 T2가 미커밋 변경(40000)을 읽지 않고, 커밋된 값(50000)을 본다.
 
-```
+```mermaid
 sequenceDiagram
     participant T1 as 트랜잭션 1 (읽기)
     participant DB as DB Server
@@ -331,7 +332,7 @@ sequenceDiagram
 
 T1이 같은 행을 두 번 읽는 사이 T2가 바꾸고 커밋해도, T1은 첫 스냅샷 기준 같은 값을 본다.
 
-```
+```mermaid
 sequenceDiagram
     participant T1 as 트랜잭션 1 (읽기, RR)
     participant DB as DB Server
@@ -354,7 +355,7 @@ sequenceDiagram
 
 A가 B에게 1만원 이체 중, B 입금 단계에서 오류가 나 트랜잭션 전체를 되돌리기위해 이전 버전(Undo Log)로 A와 B 모두 원래 값으로 복원한다.
 
-```
+```mermaid
 sequenceDiagram
     participant T1 as 트랜잭션 1 (이체)
     participant DB as DB Server
@@ -379,7 +380,7 @@ sequenceDiagram
 
 읽기마저 락을 기다리다 서로 맞물려 교착 상태에 빠진다.
 
-```
+```mermaid
 sequenceDiagram
     participant T1 as 트랜잭션 1
     participant DB as DB Server
@@ -399,7 +400,7 @@ sequenceDiagram
 
 읽기가 락을 잡지 않아 대기 자체가 사라지고, 순환 고리가 생기지 않는다.
 
-```
+```mermaid
 sequenceDiagram
     participant T1 as 트랜잭션 1
     participant DB as DB Server
