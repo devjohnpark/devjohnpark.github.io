@@ -81,13 +81,3 @@
   li { margin: 0; }
   a:hover { color: var(--sidebar-active-color, #fff); }
 }
-
-/* 카테고리 페이지: 하위 카테고리 접기/펼치기 */
-.ctg-tree--page .ctg-details {
-  > summary {
-    list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
-    &::-webkit-details-marker { display: none; }
-  }
-  .ctg-caret { color: var(--text-muted-color); font-size: 0.9rem; transition: transform 0.2s; padding: 0 0.25rem; }
-  &[open] .ctg-caret { transform: rotate(180deg); }
-}

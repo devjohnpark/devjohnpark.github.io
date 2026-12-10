@@ -9,14 +9,12 @@
   {%- for node in site.data.category_tree -%}
     {%- assign n = site.categories[node.name] | size -%}
     <li class="ctg-parent">
-      {%- capture parent_label -%}
-        {%- if n > 0 -%}
-          <a href="{{ node.name | slugify | url_encode | prepend: '/categories/' | append: '/' | relative_url }}">{{ node.name }} <span class="ctg-count">({{ n }})</span></a>
-        {%- else -%}
-          <span class="ctg-empty">{{ node.name }} <span class="ctg-count">(0)</span></span>
-        {%- endif -%}
-      {%- endcapture -%}
-      {%- capture children_list -%}
+      {%- if n > 0 -%}
+        <a href="{{ node.name | slugify | url_encode | prepend: '/categories/' | append: '/' | relative_url }}">{{ node.name }} <span class="ctg-count">({{ n }})</span></a>
+      {%- else -%}
+        <span class="ctg-empty">{{ node.name }} <span class="ctg-count">(0)</span></span>
+      {%- endif -%}
+      {%- if node.children -%}
         <ul class="ctg-children">
           {%- for child in node.children -%}
             {%- assign c = site.categories[child] | size -%}
@@ -29,16 +27,6 @@
             </li>
           {%- endfor -%}
         </ul>
-      {%- endcapture -%}
-      {%- if node.children and include.variant == 'page' -%}
-        {%- comment -%} 카테고리 페이지: 하위 카테고리는 접어 두고 눌러서 펼친다 {%- endcomment -%}
-        <details class="ctg-details">
-          <summary>{{ parent_label }}<i class="fas fa-angle-down ctg-caret" aria-hidden="true"></i></summary>
-          {{ children_list }}
-        </details>
-      {%- else -%}
-        {{ parent_label }}
-        {%- if node.children -%}{{ children_list }}{%- endif -%}
       {%- endif -%}
     </li>
   {%- endfor -%}
