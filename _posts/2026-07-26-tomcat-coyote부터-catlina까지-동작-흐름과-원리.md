@@ -10,7 +10,7 @@ tistory_url: "https://devjohnpark.tistory.com/entry/Tomcat%EC%9D%98-Coyote%EB%B6
 ## 전체 아키텍처: Coyote와 Catlina 2개의 레이어
 
 Tomcat의 요청 처리는 크게 **2개의 레이어**, 네트워크/프로콜 처리(Coyote)와 서블릿 컨테이너(Catalina)로 나뉜다.  
-![image1](/assets/img/posts/182/01.png)
+![Coyote와 Catalina 2계층 구조](/assets/img/posts/182/01.png)
 
 요청을 처리하기 위해서는 네트워크단의 처리와 애플리케이션단의 처리가 필요하다.
 
