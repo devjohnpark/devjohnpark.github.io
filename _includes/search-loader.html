@@ -72,7 +72,7 @@
           score += (inTitle ? 30 : 0) + (inTag ? 10 : 0) + Math.min(inBody, 10);
         }
         if (!ok) continue;
-        if (words.length > 1 && p.t.includes(q)) score += 50; // 검색어 전체가 제목에 그대로 있으면 맨 위로
+        if (words.length > 1 && p.t.includes(q)) score += 50; /* 검색어 전체가 제목에 그대로 있으면 맨 위로 */
         hits.push({ p, score });
       }
       hits.sort((a, b) => b.score - a.score || (a.p.date < b.p.date ? 1 : -1));
@@ -100,6 +100,6 @@
       clearTimeout(timer);
       timer = setTimeout(() => load().then(() => render(input.value)), 120);
     });
-    input.addEventListener('focus', load, { once: true }); // 검색창을 누르면 미리 받아 둔다
+    input.addEventListener('focus', load, { once: true }); /* 검색창을 누르면 미리 받아 둔다 */
   });
 </script>
