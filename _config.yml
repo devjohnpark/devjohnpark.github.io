@@ -150,7 +150,7 @@ assets:
 pwa:
   enabled: true # The option for PWA feature (installable)
   cache:
-    enabled: true # The option for PWA offline cache
+    enabled: false # 끔: 캐시 우선이라 글을 고쳐도 예전 화면이 보인다. 끄면 기존 서비스 워커도 해제된다
     # Paths defined here will be excluded from the PWA cache.
     # Usually its value is the `baseurl` of another website that
     # shares the same domain name as the current website.
