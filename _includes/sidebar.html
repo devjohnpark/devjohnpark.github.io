@@ -17,13 +17,9 @@
   <!-- .profile-wrapper -->
 
   <nav class="flex-column flex-grow-1 w-100 ps-0">
-    <!-- 사이드바에는 프로필과 분류 전체보기만 둔다 -->
+    <!-- 사이드바: 프로필 아래에 분류 전체보기와 카테고리 트리를 펼친 상태로 둔다 -->
     <div class="sidebar-ctg">
-      <ul class="ctg-tree ctg-tree--sidebar">
-        <li class="ctg-all">
-          <a href="{{ '/' | relative_url }}">분류 전체보기 <span class="ctg-count">({{ site.posts.size }})</span></a>
-        </li>
-      </ul>
+      {% include category-tree.html variant="sidebar" %}
     </div>
   </nav>
 
