@@ -21,7 +21,7 @@ Spring 웹 개발 방식은 크게 3가지 방식으로 나눌수있다. 정적 
 
 아래와 같이 일반적으로 index.html은 정적 페이지로 작성하기 때문에 static디렉토리에 저장한다.
 
-```xml
+```html
 <!DOCTYPE HTML>  
 <html>  
 <head>  
@@ -60,7 +60,7 @@ JSP는 HTML 내에 JAVA 코드를 삽입하여 웹서버에서 동적으로 웹�
 뷰(View)는 클라이언트에게 보여질 화면에 관련된 로직을 수행한다.   
 뷰는 컨트롤러 부터 받은 ViewName(HTML이나 XML 파일명 등)으로 HTML 파일을 찾은 뒤, 컨트롤러(controller)가 모델(model)에 저장한 데이터를 가져와서 HTML 파일의 변수에 삽입하고 렌더링하는 역할을 한다.
 
-```xml
+```html
 <html xmlns:th="http://www.thymeleaf.org">
 <body>
 <p th:text="'hello ' + ${name}">hello! empty</p>
@@ -101,7 +101,7 @@ JSP는 HTML 내에 JAVA 코드를 삽입하여 웹서버에서 동적으로 웹�
 
 이후, Thymeleaf와 같은 템플릿 엔진이 model 객체의 name의 값을 아래의 HTML 파일(hello-template.html)의 name 변수에 데이터를 삽입한다. Model 클래스는 org.springframework.ui 패키지의 클래스이기 때문에, 스프링 부트의 템플릿 엔진이 뷰의 데이터와 맵핑되는 model 객체의 데이터를 읽어올수 있다.
 
-```xml
+```html
 <html xmlns:th="http://www.thymeleaf.org">  
 <body>  
 <p th:text="'hello ' + ${name}">hello! empty</p>  

@@ -27,23 +27,23 @@ tistory_url: "https://devjohnpark.tistory.com/entry/Leetcode-143%EB%B2%88-Reorde
 양쪽 끝 투 포인터(left, right) 사용해서 연결 리스트를 재정렬할수있다. **여기서 left와 right는 기존 리스트의 노드 순서를 가리킨다.**
 
 - EX1) [1, 2, 3, 4]
-  1. [1, 2, 3, 4]: left = L1, right = L4
+  1. \[1, 2, 3, 4\]: left = L1, right = L4
      - Logic: L1에 L4을 연결 + L4에 L2를 연결
      - Output: [1, 4, 2, 3, 4]
-  2. [1, 4, 2, 3, 4]: left = L2, right = L3
+  2. \[1, 4, 2, 3, 4\]: left = L2, right = L3
      - Logic: L2에 L3을 연결 + L3 연결 끊기 (null값 저장)
      - Output: [1, 4, 2, 3]
 - EX2) [1 2 3 4 5 6 7]
-  1. [1 2 3 4 5 6 7]: left = L1, right = L7
+  1. \[1 2 3 4 5 6 7\]: left = L1, right = L7
      - Logic: L1에 L7을 연결 + L7에 L2를 연결
      - Output: [1 7 2 3 4 5 6]
-  2. [1 7 2 3 4 5 6]: left = L2, right = L6
+  2. \[1 7 2 3 4 5 6\]: left = L2, right = L6
      - Logic: L2에 L6을 연결 + L6에 L3를 연결
      - Output: [1 7 2 6 3 4 5]
-  3. [1 7 2 6 3 4 5]: left = L3, right = L5
+  3. \[1 7 2 6 3 4 5\]: left = L3, right = L5
      - Logic: L3에 L5을 연결 + L5에 L4를 연결
      - Output: [1 7 2 6 3 5 4 5]
-  4. [1 7 2 6 3 5 4 5]: left = L4, right = L4
+  4. \[1 7 2 6 3 5 4 5\]: left = L4, right = L4
      - Logic: L4에 L4을 연결 + L4에 연결 끊기 (null값 저장)
      - Output: [1 7 2 6 3 5 4]
 

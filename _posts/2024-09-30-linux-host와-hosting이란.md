@@ -116,7 +116,7 @@ sudo hostnamectl set-hostname [NEW_NAME]
 
 하나의 IP로 여려 웹사이트를 운영하는 방법이 있다. 여러 서비스를 제공할때, 도메인 네임별로 다른 웹서비스를 제공하는 것이다. 간단한 예로 아파치에서, 서브 도메인 네임별로 다른 root 디렉터리를 클라이언트에게 보여줄수 있다.
 
-```
+```html
 <VirtualHost *:80> 
     DocumentRoot /home/example/sub1
     ServerName sub1.example.com 

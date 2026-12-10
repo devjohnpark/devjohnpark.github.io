@@ -188,7 +188,7 @@ java -jar hello-spring-0.0.1-SNAPSHOT.jar
 
 ![image11](/assets/img/posts/47/11.png)
 
-[http://[ip]:8080으로](http://[ip]:8080%EC%9C%BC%EB%A1%9C/) 접속하여 웹서버 정삭 작동 확인 
+\[http://[ip\]:8080으로](http://[ip]:8080%EC%9C%BC%EB%A1%9C/) 접속하여 웹서버 정삭 작동 확인 
 
 ![image12](/assets/img/posts/47/12.png)
 
