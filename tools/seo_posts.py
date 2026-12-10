@@ -119,7 +119,7 @@ def process(path, new_only):
             add.append(f"description: {json.dumps(desc, ensure_ascii=False)}")
     if get(fm, "image") is None:
         img = get(fm, "thumbnail")
-        if not img and new_only:  # 새 글은 티스토리처럼 본문 첫 이미지를 대표 이미지로
+        if not img:  # 티스토리처럼 본문 첫 이미지를 썸네일과 대표 이미지로
             img = first_local_image(body)
             if img:
                 add.append(f"thumbnail: {img}")
