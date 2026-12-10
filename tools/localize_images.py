@@ -5,6 +5,7 @@
 - 코드 블록(``` ... ```)과 인라인 코드 안의 주소는 건드리지 않는다.
 - 저장 위치: assets/img/posts/<글 파일 이름>/<파일 이름>
 - 이미 받은 파일은 다시 받지 않는다. 표준 라이브러리만 쓴다.
+- 글에 ```mermaid 블록이 있으면 front matter 에 mermaid: true 를 넣는다(Chirpy 는 이 값이 있어야 그린다).
 
 사용법: python3 tools/localize_images.py   (배포 워크플로에서도 자동으로 실행된다)
 """
@@ -93,16 +94,19 @@ def localize(md_path, stats):
     parts = CODE.split(body)
     for i in range(0, len(parts), 2):  # 짝수 칸이 코드 밖
         parts[i] = rewrite(parts[i])
+    if fm and re.search(r"(?m)^```mermaid\s*$", body) and not re.search(r"(?m)^mermaid:", fm):
+        fm = fm[:-4] + "mermaid: true\n---"
+        stats["mermaid"] += 1
     new = fm + "".join(parts)
     if new != text:
         md_path.write_text(new, encoding="utf-8")
         stats["posts"] += 1
 
 def main():
-    stats = {"saved": 0, "failed": 0, "posts": 0}
+    stats = {"saved": 0, "failed": 0, "posts": 0, "mermaid": 0}
     for md in sorted((ROOT / "_posts").glob("*.md")):
         localize(md, stats)
-    print(f"외부 이미지 {stats['saved']}개 저장, 글 {stats['posts']}개 수정, 실패 {stats['failed']}개")
+    print(f"외부 이미지 {stats['saved']}개 저장, 글 {stats['posts']}개 수정, 실패 {stats['failed']}개, mermaid 켬 {stats['mermaid']}개")
     return 1 if stats["failed"] else 0
 
 if __name__ == "__main__":

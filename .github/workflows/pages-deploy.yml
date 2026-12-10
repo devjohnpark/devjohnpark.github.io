@@ -37,7 +37,7 @@ jobs:
 
       # 글에 외부 이미지 주소가 있으면 assets/img/posts/<글 파일 이름>/ 에 내려받고
       # 글의 주소를 저장소 경로로 바꿔 커밋한다. GITHUB_TOKEN 으로 한 push 는 이 워크플로를 다시 실행하지 않는다.
-      - name: Localize external images
+      - name: Localize external images and enable mermaid
         run: |
           python3 tools/localize_images.py || echo "::warning::일부 외부 이미지를 내려받지 못했습니다. 그 이미지는 원래 주소로 남습니다"
           if [ -n "$(git status --porcelain _posts assets/img/posts)" ]; then
