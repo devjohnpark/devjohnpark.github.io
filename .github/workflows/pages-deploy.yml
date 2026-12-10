@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write # imgur 백업 커밋용
+  contents: write # 외부 이미지를 저장소로 옮긴 커밋용
   pages: write
   id-token: write
 
@@ -35,18 +35,18 @@ jobs:
           # If using the 'assets' git submodule from Chirpy Starter, uncomment above
           # (See: https://github.com/cotes2020/chirpy-starter/tree/main/assets)
 
-      # 글에 쓴 imgur 이미지를 assets/img/imgur/ 에 백업하고, 새로 받은 게 있으면 커밋한다.
-      # GITHUB_TOKEN 으로 한 push 는 이 워크플로를 다시 실행하지 않는다.
-      - name: Back up imgur images
+      # 글에 외부 이미지 주소가 있으면 assets/img/posts/<글 파일 이름>/ 에 내려받고
+      # 글의 주소를 저장소 경로로 바꿔 커밋한다. GITHUB_TOKEN 으로 한 push 는 이 워크플로를 다시 실행하지 않는다.
+      - name: Localize external images
         run: |
-          python3 tools/backup_imgur.py || echo "::warning::일부 imgur 이미지를 백업하지 못했습니다"
-          if [ -n "$(git status --porcelain assets/img/imgur)" ]; then
+          python3 tools/localize_images.py || echo "::warning::일부 외부 이미지를 내려받지 못했습니다. 그 이미지는 원래 주소로 남습니다"
+          if [ -n "$(git status --porcelain _posts assets/img/posts)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/img/imgur
-            git commit -m "imgur 이미지 백업"
+            git add _posts assets/img/posts
+            git commit -m "글의 외부 이미지를 저장소로 옮김"
             git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" \
-              || echo "::warning::백업 커밋을 push 하지 못했습니다. 다음 배포 때 다시 시도합니다"
+              || echo "::warning::이미지 커밋을 push 하지 못했습니다. 다음 배포 때 다시 시도합니다"
           fi
 
       - name: Setup Pages
