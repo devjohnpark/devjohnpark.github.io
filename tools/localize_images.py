@@ -95,7 +95,7 @@ def localize(md_path, stats):
     for i in range(0, len(parts), 2):  # 짝수 칸이 코드 밖
         parts[i] = rewrite(parts[i])
     if fm and re.search(r"(?m)^```mermaid\s*$", body) and not re.search(r"(?m)^mermaid:", fm):
-        fm = fm[:-4] + "mermaid: true\n---"
+        fm = fm[:-4] + "\nmermaid: true\n---"
         stats["mermaid"] += 1
     new = fm + "".join(parts)
     if new != text:
