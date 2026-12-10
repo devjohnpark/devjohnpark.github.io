@@ -27,5 +27,12 @@
     </div>
   </nav>
 
+  <!-- 테마 전환 버튼은 없앴지만 Chirpy 스크립트가 이 요소를 찾으므로 보이지 않게 남긴다. 테마는 시스템 설정을 따른다. -->
+  <div hidden aria-hidden="true">
+    <button id="mode-toggle" type="button" tabindex="-1"></button>
+    <ul class="dropdown-menu">
+      <li><button class="dropdown-item" type="button" data-theme-mode="system" tabindex="-1"></button></li>
+    </ul>
+  </div>
 </aside>
 <!-- #sidebar -->
