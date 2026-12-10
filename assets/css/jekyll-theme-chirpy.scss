@@ -76,6 +76,7 @@
 .ctg-tree--sidebar {
   font-size: 0.82rem; line-height: 1.9; color: var(--sidebar-muted-color, #8a8a8a);
   > li { font-weight: 600; }
-  .ctg-children { padding-left: 0.75rem; li { font-weight: 400; font-size: 0.78rem; } }
+  .ctg-children { margin: 0 0 0.35rem; padding-left: 0.75rem; li { font-weight: 400; font-size: 0.78rem; } }
+  li { margin: 0; }
   a:hover { color: var(--sidebar-active-color, #fff); }
 }
