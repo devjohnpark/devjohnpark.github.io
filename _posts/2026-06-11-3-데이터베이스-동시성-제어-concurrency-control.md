@@ -4,6 +4,7 @@ date: 2026-06-11 14:12:34 +0900
 categories: ["Database", "RDB"]
 mermaid: true
 render_with_liquid: false
+description: "시나리오: A는 50000원 B는 20000원이 있다. A가 B에게 1만원을 이체하는 트랜잭션(T1)을 실행 중이다.UPDATE로 A의 잔고는 4만원으로 바뀌었지만, 아직 COMMIT 은 하지 않아 B의 잔고는 2만원인 '중간 상태'다."
 ---
 
 ## 동시성 제어 (Concurrency Control)

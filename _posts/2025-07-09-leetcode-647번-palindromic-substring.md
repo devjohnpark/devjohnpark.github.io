@@ -4,6 +4,7 @@ date: 2025-07-09 10:58:20 +0900
 categories: ["Coding Test", "String"]
 tags: ["Palindromic", "String", "substring"]
 render_with_liquid: false
+description: "문제 링크: 문제를 나눠서 정의: 주어진 문자열의 substring 중에서 좌우 대칭되는 개수 구하기 주어진 문자열에서 좌우 대칭되는 \bsubstring 찾기 좌우 대칭되는 substring을 카운트 하기 시간잡도 파악: 1 <= s.length <= 1000 범위로…"
 ---
 
 문제 링크: <https://leetcode.com/problems/palindromic-substrings/>

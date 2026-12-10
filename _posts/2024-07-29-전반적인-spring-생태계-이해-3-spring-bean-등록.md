@@ -5,6 +5,8 @@ categories: ["Spring"]
 tags: ["Dependency Injection", "Spring IoC Container", "compenentscan", "configuration", "spring bean"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/59/thumb.png
+description: "전반적인 Spring 생태계 이해 (1) - 웹 애플리케이션 계층과 전반적인 Spring 생태계 이해 (2) - 유닛 테스트(Unit Test)에 이어서, 스프링 기반의 웹 애플리케이션에서 각 계층에 해당하는 객체를 생성하고 의존관계를 설정하는 스프링 빈(Spring…"
+image: /assets/img/posts/59/thumb.png
 ---
 
 [전반적인 Spring 생태계 이해 (1) - 웹 애플리케이션 계층](/posts/전반적인-spring-생태계-이해-1-웹-애플리케이션-계층-구현/)과 [전반적인 Spring 생태계 이해 (2) - 유닛 테스트(Unit Test)](/posts/전반적인-spring-생태계-이해-2-유닛-테스트unit-test/)에 이어서, 스프링 기반의 웹 애플리케이션에서 각 계층에 해당하는 객체를 생성하고 의존관계를 설정하는 스프링 빈(Spring Bean) 등록 방식에 대해서 작성한 글이다.
@@ -15,7 +17,7 @@ thumbnail: /assets/img/posts/59/thumb.png
 
 스프링 기반의 애플리케이션 계층 구조에서 컨트롤러(Controoler)는 서비스(Service)에게 서비스를 제공받아 요청을 처리하고, 서비스는 리포지토리(Repository)로부터 데이터 처리를 통하여 비지니스 로직을 수행을 할수 있다. 그러므로 아래와 같은 객체의 의존 관계가 형성된다. 
 
-![image1](/assets/img/posts/59/01.png)
+![Spring Bean 등록](/assets/img/posts/59/01.png)
 
 위와 같이 각 계층 구조를 형성하도록, 각 계층의 객체를 생성하고 의존 관계를 설정해야한다. 이때, 생성된 각 객체를 'Spring Bean'이라 하고, 이것을 관리하는 Spring IoC(Inversion of Control) Container에 등록하는 방법에는 두가지가 존재한다. 컴포넌트 스캔 방식으로 자동 의존 관계를 설정하는 방식 이 있고, 자바 코드로 직접 스프링 빈을 등록하는 방법이 있다.
 

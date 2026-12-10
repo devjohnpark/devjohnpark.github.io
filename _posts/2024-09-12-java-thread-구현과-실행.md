@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Runnable", "thread"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/77/thumb.png
+description: "스레드를 구현하는 방법은 Thread 클래스를 상속받는 방법과 Runnable 인터페이스를 구현하는 방법 두가지가 있다. Thread 클래스를 상속받으면 다른 클래스를 상속받지 못하기 때문에 Runnable 인터페이스를 구현하는 방법이 일반적이다."
+image: /assets/img/posts/77/thumb.png
 ---
 
 ## Thread 구현
@@ -108,7 +110,7 @@ Thread 클래스를 상속받으면, 자손 클래스에서 조상인 Thread 클
 
 다음은 main 메서드를 실행시킨 결과이다. Thread-0과 Thread-1은 스케줄링에 따라 번갈아가며 실행되는 것을 알수 있다. 
 
-![image1](/assets/img/posts/77/01.png)
+![Thread 클래스의 start() 메서드 실행](/assets/img/posts/77/01.png)
 
 MyThread1과 MyThread2의 인스턴스인 두 스레드가 CPU에서 번갈아가면서 실행되는 것이다. 멀티스레딩 환경에서는 스레드 간 실행 순서는 보장되지 않는다.
 
@@ -120,7 +122,7 @@ MyThread1과 MyThread2의 인스턴스인 두 스레드가 CPU에서 번갈아�
 
 main 메서드에서 run()을 호출하는 것은 **생성된 스레드를 실행시키는 것이 아니라, 단순히 클래스에 선언된 메서드를 호출**하는 것이다. 
 
-![image2](/assets/img/posts/77/02.png)
+![Thread의 start()와 run() 메서드](/assets/img/posts/77/02.png)
 
 반면에, start()는 새로운 스레드가 작업을 실행하는데 필요한 call stack을 생성하고나서, run()을 호출해서 새로 생성된 call stack에 run()이 첫번째로 push되게 된다.
 
@@ -128,7 +130,7 @@ main 메서드에서 run()을 호출하는 것은 **생성된 스레드를 실�
 
 다음의 위의 ThreadTest의 main 메서드의 실행과정이다. 
 
-![image3](/assets/img/posts/77/03.png)
+![Thread의 start()와 run() 메서드](/assets/img/posts/77/03.png)
 
 1. 메인 스레드에서 main 메서드를 호출한다.
 2. main 메서드에서 thread1.start()를 호출한다.
@@ -219,11 +221,11 @@ public static void main(String[] args) {
 
 thread2 스레드의 작업을 실행하기 전에 "main thread end"을 출력하고 main 메서드는 작업을 마쳤다. 하지만 프로그램을 모든 스레드 들이 종료되고 난 뒤에 "Process finished with exit code 0"가 콘솔에 출력된것을 알수 있다. 
 
-![image4](/assets/img/posts/77/04.png)
+![main 스레드](/assets/img/posts/77/04.png)
 
 생성한 두 스레드가 asynchronous로 실행되어서, 메인 스레드의 call stack이 비워지고 call stack이 사라져도 프로그램이 종료되지 않은것이다. 
 
-![image5](/assets/img/posts/77/05.png)
+![main 스레드](/assets/img/posts/77/05.png)
 
 **결국, 모든 스레드가 종료되어 하나도 없어야 프로그램을 종료되는 것이다.**
 
@@ -402,7 +404,7 @@ start() 메서드를 보면, Thread 객체가 생성(NEW) 상태가 아니라면
 
 Thread 클래스의 start() 메서드를 호출하면 유저 스레드 생성을 하고, JVM의 JNI(Java Native Interface)를 통해서 네이티브 메서드(c, c++) start0()을 호출한다. 그러면 커널모드 전환을 위해서 링킹된 glibc 라이브러리(예: Linux)에서 시스템 콜의 wrapper 함수를 호출한다. 이후 OS의 Scheduler가 커널 스레드를 생성하고 유저 스레드와 1:1로 매핑한다. 그리고나서 커널 스레드가 OS의 스케줄러에 의해 ready에서 running 상태로 변경될때 run() 메서드가 호출되어 구현부 코드(task)를 실행한다. 
 
-![image6](/assets/img/posts/77/06.png)
+![Thread 클래스 살펴보기](/assets/img/posts/77/06.png)
 
 Java에서는 커널 스레드와 유저 스레드가 1:1로 매핑되는 스레드 타입을 platform thread라 부른다. 각 유저 스레드는 커널 스레드의 관리 하에 들어가므로 **OS가 제공하는 스케줄링 및 자원 할당의 기능**을 그대로 제공받을수 있다.
 

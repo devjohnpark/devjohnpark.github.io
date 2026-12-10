@@ -5,6 +5,8 @@ categories: ["Spring"]
 tags: ["Connection Pool", "Connection Pooling", "DriverManager", "JDBC", "JDBC DRIVER", "datasource", "db 접근 기술", "hikariCP", "transaction", "transaction synchronization"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/61/thumb.png
+description: "전반적인 Spring 생태계 이해 (4) - 웹 MVC 글에서 웹 애플레케이션 계층의 모든 클래스를 구현했다. 다음으로 기존으 메모리 저장용 Reposotiory에서 실제 DB 접근 로직을 작성하기 위해, java 애플케이션 서버에서 DB 서버로의 접근에 대한 중요"
+image: /assets/img/posts/61/thumb.png
 ---
 
 [전반적인 Spring 생태계 이해 (4) - 웹 MVC](/posts/전반적인-spring-생태계-이해-4-웹-mvc/) 글에서 웹 애플레케이션 계층의 모든 클래스를 구현했다. 다음으로 기존으 메모리 저장용 Reposotiory에서 실제 DB 접근 로직을 작성하기 위해, java 애플케이션 서버에서 DB 서버로의 접근에 대한 중요 내용을 다루었다.
@@ -152,7 +154,7 @@ public class DataBaseTest {
 
 JDBC(Java Database Connectivity)는 java 애플리케이션이 다양한 데이터베이스와 연결할 수 있도록 해주는 표준 API이다. 
 
-![image1](/assets/img/posts/61/01.png)
+![JDBC란?](/assets/img/posts/61/01.png)
 
 JDBC는 표준 인터페이스인 Driver를 정의하고 각 데이터베이스 벤더사에서는 JDBC Driver 인터페이스를 구현한 클래스를 작성해서 제공한다. 그러면 자바 애플리케이션은 여러 데이터베이스와 상호작용하는 방법을 통일할 수 있게된다. 이처럼 각 DBMS에 맞는 JDBC의 Driver 구현체만 변경하면 다른 데이터베이스로 쉽게 전환할 수 있다.
 
@@ -182,11 +184,11 @@ public interface Driver {
 
 JDBC DriverManager는 애플리케이션 내에서 여러 JDBC Driver를 관리하고, 데이터베이스 연결 URL, 사용자 이름, 비밀번호 등을 사용하여 일치하는 DB 드라이버 구현체 선택하여 로드한다. 
 
-![image2](/assets/img/posts/61/02.png)
+![DriverManager를 사용하여 데이터베이스 연결 설정](/assets/img/posts/61/02.png)
 
 DriverManager를 통하여 해당 DB의 Driver 구현체를 사용하여 데이터베이스 연결을 설정하고 서버 애플리케이션에 Connection 구현체를 반환한다. 이 커넥션 객체는 특정 데이터베이스와의 TCP 세션을 나타내며, SQL 문을 실행하고 트랜잭션을 관리하는데 사용된다. 커넥션을 통한 모든 요청은 이 세션을 통해서 실행하게 된다. 
 
-![image3](/assets/img/posts/61/03.png)
+![DriverManager를 사용하여 데이터베이스 연결 설정](/assets/img/posts/61/03.png)
 
 사용자의 요청에 의해서 클라이언트(애플리케이션 서버)의 커넥션으로 SQL을 전달하면, 이에 해당하는 DB 커넥션에 연결된 세션이 SQL을 전달받는다. 이후 세션이 데이터베이스 서버의 SQL 엔진에 전달하고, SQL 엔진이 이를 실행한다.   
   
@@ -282,7 +284,7 @@ DriverManager와 DataSource는 모두 JDBC API를 사용하여 Java에서 여러
 
 **DriverManager은 단순한 DB 커넥션을 설정하는데 사용되지만, DataSource는 데이터베이스 연결을 재사용할 수 있도록 커넥션 풀링(Connection Pooling) 구현체를 지원한다. 커넥션 풀링 기능을 제공하는 HikariCP, Apache DBCP, C3P0 등 다양한 커넥션 풀링 라이브러리를 지원하기 위해서 DataSource가 인터페이스인 것이다.** 
 
-![image4](/assets/img/posts/61/04.png)
+![DataSource를 사용하여 데이터베이스 연결을 설정](/assets/img/posts/61/04.png)
 
 다음은 DataSource 코드이며, DB 연결 메서드(getConnection)가 정의되어 있는 인터페이스인 것을 알수 잇다.
 
@@ -318,7 +320,7 @@ public interface DataSource  extends CommonDataSource, Wrapper {
 
 **그리하여 DataSource는 DriverManager 대신 사용되고 DataSourceUtils 클래스를 통해 Spring 프레임워크와 통합된다. 이는 스프링 프레임워크(org.springframework.transaction.support)에서 TransactionSynchronizationManager으로 트랜잭션 동기화를 지원하여, 트랜잭션의 시작부터 끝날 때까지(커밋되거나 롤백될 때까지) 같은 연결(동일한 Connection 구현체) 을 사용하도록 하는 것이다. 이를 통해 애플리케이션의 트랜잭션 처리의 복잡성을 줄이고 안전하게 처리되도록한다.**
 
-![image5](/assets/img/posts/61/05.png)
+![DataSource를 사용하여 데이터베이스 연결을 설정](/assets/img/posts/61/05.png)
 
 다음은 DataSourceUtils 추상 클래스의 코드이며, getConnection 메서드를 통해 연결 객체(Connection)를 가져오는 것을 알수있다. 다만, 실제 연결 객체를 가져오는 doGetConnection 메서드이고, 트랜잭션 동기화 설정이 있을시에, DB 연결을 트랜잭션과 동기화 하여서, 트랜잭션이 완료될 때까지 해당 연결이 적절히 관리되도록 보장하는 코드를 볼수 있다.
 
@@ -388,11 +390,11 @@ public abstract class DataSourceUtils {
 
 다만, DriverManager 와 마찬가지로 커넥션 풀링 구현체(DataSource 구현체)는 내부적으로 인터페이스인 DB 드라이버를 사용하여 다양한 데이터베이스 Connection 구현체를 생성한다. 그러나 DriverManager에서는 생선된 커넥션 구현체를 바로 애플리케이션 로직에 반환하지만, DataSource를 통한 커넥션 풀링을 사용하면 이 커넥션 구현체를 커넥션 풀에 반환한다. 
 
-![image6](/assets/img/posts/61/06.png)
+![DataSource를 사용하여 데이터베이스 연결을 설정](/assets/img/posts/61/06.png)
 
 그리고 애플리케이션 로직은 커넥션 풀을 통해 이미 생성되어 있는 커넥션 구현체를 참조하여 그냥 가져다 쓰기만 하면 된다. 커넥션 풀에 커넥션을 요청하면 커넥션 풀은 자신이 가지고 있는 커넥션 중에 하나를 반환한다. 
 
-![image7](/assets/img/posts/61/07.png)
+![DataSource를 사용하여 데이터베이스 연결을 설정](/assets/img/posts/61/07.png)
 
 **커넥션 풀링을 사용하는 이유는 Connection 구현체를 생성하는 비용이 비싸기 때문이다. 애플리케이션과 DB의 연결 비용은 다음과 같다.**
 
@@ -404,7 +406,7 @@ public abstract class DataSourceUtils {
 
 그리하여 커넥션 풀링을 사용해서 미리 일정 수의 연결을 생성해 두고, 애플리케이션에서 필요할 때마다 이를 재사용한다. 이를 통해, 새로운 연결을 생성하는 비용을 절감하고 애플리케이션의 성능을 향상시킬 수 있다. 
 
-![image8](/assets/img/posts/61/08.png)
+![DataSource를 사용하여 데이터베이스 연결을 설정](/assets/img/posts/61/08.png)
 
 현대 애플리케이션에는 대부분 커넥션 풀링을 쓰고, 스프링 부트에 기본으로 내장되어 있는 HikariCP 커넥션 풀링 라이브러리를 사용한다.
 

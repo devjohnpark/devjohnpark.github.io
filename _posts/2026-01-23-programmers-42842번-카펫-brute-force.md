@@ -4,6 +4,7 @@ date: 2026-01-23 11:05:46 +0900
 categories: ["Coding Test", "Exhaustive search"]
 tags: ["brute Force"]
 render_with_liquid: false
+description: "문제 링크: 문제 정의: 노란색 직사각형이 가운데 위치하는 카페트의 가로와 세로를 찾아라. 문제의 제약 파악 (입력값 크기, 상수 조건) 갈색 격자의 수 brown은 8 이상 5,000 이하인 자연수입니다."
 ---
 
 ## 1. 문제 파악

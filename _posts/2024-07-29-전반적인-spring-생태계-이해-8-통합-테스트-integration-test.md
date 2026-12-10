@@ -5,6 +5,8 @@ categories: ["Spring"]
 tags: ["Integration Test", "rollback", "transaction", "unit test"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/65/thumb.png
+description: "전반적인 Spring 생태계 이해 (7) - JDBC Template를 통한 중복 제거 글에서 순수 JDBC 사용에 이어서 JDBC Template을 사용하여 중복을 제거하였다."
+image: /assets/img/posts/65/thumb.png
 ---
 
 [전반적인 Spring 생태계 이해 (7) - JDBC Template를 통한 중복 제거](/posts/전반적인-spring-생태계-이해-7-jdbc-template를-통한-중복-제거/) 글에서 순수 JDBC 사용에 이어서 JDBC Template을 사용하여 중복을 제거하였다. 이제 자바 애플리케이션에서 DB 접근 로직까지 작성을 완료했으므로, 애플리케이션과 DB까지 연동하여 테스트를 수행하는 통합 테스트 (Integration Test)을 해볼것이다.
@@ -85,7 +87,7 @@ class MemberServiceIntegrationTest {
 
 이미 H2 데이터베이스에서 member 객체의 name과 중복되는 데이터가 존재했어서, AssertionError 에러를 에러가 발생하였다. 
 
-![image1](/assets/img/posts/65/01.png)
+![Integration Test 작성](/assets/img/posts/65/01.png)
 
 다음 sql문으로 H2 DB member 테이블 삭제 후 다시 join 테스트 코드 실행하면 정상적으로 수행된다.
 
@@ -95,7 +97,7 @@ delete from member;
 
 이전의 순수 자바 테스트 코드를 실행했을때와 다르게, Spring Boot 애플리케이션의 컨텍스트가 실행되고 테스트 코드도 실행되는 것을 볼수있다. @SpringBootTest으로 지정하여 스프링 컨테이너가 메모리에 로드되어 빈 구성 파일(@Configration)에서 생성한 빈을 의존성 주입해주고 통합 테스트를 실행시키는 것이다. 
 
-![image2](/assets/img/posts/65/02.png)
+![Integration Test 작성](/assets/img/posts/65/02.png)
 
 **이전에 통합 테스트에 실패하였을때는, 날린 쿼리에서 DB에 중복된 데이터가 존재하였기 때문이다. 그러면 테스트 코드 실행으로 DB에 삽입된 데이터가 누적되면, 테스트 코드를 실행시마다 시나리오가 변경되어 테스트 코드를 반복적으로 실행할 수 없다.**
 

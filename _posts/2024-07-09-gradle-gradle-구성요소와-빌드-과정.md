@@ -5,6 +5,8 @@ categories: ["Build"]
 tags: ["Dependency", "Spring Boot", "build", "gradle", "gradle wrapper", "groovy", "jar", "library"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/46/thumb.png
+description: "먼저 Gradle 구성 요소와 빌드 과정을 보기전에, 이해하기 쉽도록 간략하게 일반적인 빌드 과정에 대해서 설명하였다. 프로그래머가 작성한 소스코드를 실행 가능한 파일로 만드는 과정을 빌드(build)라고 한다. 프로그래머는 소스코드를 작성한다."
+image: /assets/img/posts/46/thumb.png
 ---
 
 먼저 Gradle 구성 요소와 빌드 과정을 보기전에, 이해하기 쉽도록 간략하게 일반적인 빌드 과정에 대해서 설명하였다.
@@ -13,7 +15,7 @@ thumbnail: /assets/img/posts/46/thumb.png
 
 프로그래머가 작성한 소스코드를 실행 가능한 파일로 만드는 과정을 빌드(build)라고 한다. 
 
-![image1](/assets/img/posts/46/01.png)
+![Build란?](/assets/img/posts/46/01.png)
 
 프로그래머는 소스코드를 작성한다. 컴파일은 인간이 이해하기 쉬운 소스 코드를 컴퓨터와 가까운 코드(어셈블리어, 바이트 코드, 기계어)로 변환하는 단계이다.
 
@@ -27,11 +29,11 @@ thumbnail: /assets/img/posts/46/thumb.png
 
 Gradle은 JVM 위에서 실행되는 java나 kotlin을 위한 빌드 시스템이며, 프로젝트에 필요한 라이브러리를 가져오고, 작성한 소스 코드를 컴파일 후, 테스트를 실행하고, 배포 가능한 형태로 패키징을 수행하는, 일련의 빌드 라이프 사이클을 자동화해주는 빌드 자동화 툴이다. 
 
-![image2](/assets/img/posts/46/02.png)
+![Gradle이란?](/assets/img/posts/46/02.png)
 
 그리고 빌드시에 프로젝트에 필요한 라이브러리를 자동으로 원격 저장소에서 다운로드받거나 로컬 저장소에서 가져올때, 개발자가 명시한 라이브러리 뿐만아니라 의존관계가 있는 라이브러리까지 다운로드 받을수 있도록 의존성(dependencies)을 관리해준다. 
 
-![image3](/assets/img/posts/46/03.png)
+![Gradle이란?](/assets/img/posts/46/03.png)
 
 ---
 
@@ -39,7 +41,7 @@ Gradle은 JVM 위에서 실행되는 java나 kotlin을 위한 빌드 시스템�
 
 다음은 Spring Boot 프로젝트 디렉터리 구조이다. 여러 gradle 관련 파일을 볼 수 있다. 
 
-![image4](/assets/img/posts/46/04.png)
+![Gradle 구성 요소](/assets/img/posts/46/04.png)
 
 #### 1. setting.gradle
 
@@ -185,11 +187,11 @@ tasks를 보면, 자동으로 Jnit 테스트가 수행되도록 정의되었는�
 
 Intellij에서 프로젝트 빌드 이후에, External Libraries를 보면, 위의 정의된 의존성 있는 라이브러리(dependencies) 4개 이외에도 수많은 라이브러리도 포함된 것을 볼 수 있다. 
 
-![image5](/assets/img/posts/46/05.png)
+![5. build.gradle](/assets/img/posts/46/05.png)
 
 Intellj의 오른쪽 상단의 Gradle 버튼을 누르면, gradle이 빌드한 의존성이 있는 여러 라이브러리가 각 Classpath에 저장되어 있는것을 확인할 수 있다. 
 
-![image6](/assets/img/posts/46/06.png)
+![5. build.gradle](/assets/img/posts/46/06.png)
 
 #### 6. gradlew
 
@@ -213,17 +215,17 @@ gradlew 파일이 있는 경로로 이동한 후에, 아래의 Gradle 빌드 스
 
 build 디렉터리는 개발자가 작성한 여러 클래스, 원격에서 다운로드하거나 로컬 저장소에서 가져온 의존성(라이브러리, 프레임워크 등)과 실행에 필요한 리소스등의 빌드 결과물을 저장하는 디렉터리이다. 즉, build 디렉터리에는 gradle 빌드 툴이 빌드한 산출물을 저장한다. 
 
-![image7](/assets/img/posts/46/07.png)
+![7. build](/assets/img/posts/46/07.png)
 
 Gradle이 빌드시에, 개발자가 작성한 소스코드를 javac에게 컴파일을 수행하도록하여, 컴파일된 클래스 파일들은 build/classes 디렉터리에 저장된다. 
 
-![image8](/assets/img/posts/46/08.png)
+![7. build](/assets/img/posts/46/08.png)
 
 ****
 
 **원격이나 로컬에서 땡겨온 의존관계의 라이브러리들과 위의 build/classes의 클래스 파일들이 함께 프로젝트 빌드 결과물인 JAR 파일로 패키징되어 build/libs 디렉터리에 저장된다.** 
 
-![image9](/assets/img/posts/46/09.png)
+![7. build](/assets/img/posts/46/09.png)
 
 JAR 파일은 zip 파일 형식을 기반이기 때문에, unzip 명령어로 압축을 풀수 있다.
 
@@ -233,15 +235,15 @@ unzip hello-spring-0.0.1-SNAPSHOT.jar
 
 unzip hello-spring-0.0.1-SNAPSHOT.jar 파일의 압축을 해제하면, BOOT-INF, META_INF, org 파일이 추가된다. 
 
-![image10](/assets/img/posts/46/10.png)
+![7. build](/assets/img/posts/46/10.png)
 
 build/libs/BOOT-INF/classes 파일에는 build/classes에 저장되어있던 HelloSpringApplication.class 파일이 저장되어있음을 확인할 수 있다. 
 
-![image11](/assets/img/posts/46/11.png)
+![7. build](/assets/img/posts/46/11.png)
 
 build/libs/org 디렉터리에는 spring framework와 같은 프로젝트에서 의존성있는 라이브러리의 빌드 결과물이 저장된것을 알 수 있다. 
 
-![image12](/assets/img/posts/46/12.png)
+![7. build](/assets/img/posts/46/12.png)
 
 그리고 unzip -l 명령어를 사용하면, 압축을 풀지 않고도 JAR 파일의 리스트를 볼수 잇다. 라이브러리, 개발자가 작성한 컴파일된 클래스 파일, 리소스 파일, 메타데이터도 포함된것을 확인할 수 있다.
 
@@ -249,7 +251,7 @@ build/libs/org 디렉터리에는 spring framework와 같은 프로젝트에서 
 unzip -l hello-spring-0.0.1-SNAPSHOT.jar
 ```
 
-![image13](/assets/img/posts/46/13.png)
+![7. build](/assets/img/posts/46/13.png)
 
 **이로써, Spring Boot 기반의 애플리케이션은 애플리케이션 실행에 필요한 모든 의존 라이브러리와 리소스 그리고 개발자가 작성한 클래스까지 단일 JAR 파일에 포함하여 패키징된다. 이를 통해, 별도의 라이브러리 파일을 설정하거나 배포할 필요 없이, 단일 파일만으로 애플리케이션을 쉽게 배포하고 실행할 수 있다.**
 

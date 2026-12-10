@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["OS", "Process", "thread"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/74/thumb.png
+description: "프로세스를 간단히 말하면 프로그램이 실행된것이다. 프로그램은 실행하기전에는 단순히 파일에 불과하다. 그러나 프로그램을 실행하면 OS로부터 실행에 필요한 자원(메모리)을 할당받아서 프로세스가 된다. 운영체제의 각 프로세스는 독립적인 메모리 공간을 갖고 있다."
+image: /assets/img/posts/74/thumb.png
 ---
 
 ## Process
@@ -15,7 +17,7 @@ thumbnail: /assets/img/posts/74/thumb.png
 
 **운영체제의 각 프로세스는 독립적인 메모리 공간을 갖고 있다. 이렇게 운영체제에 의해 프로세스들은 각기 격리되어 관리되기 때문에 하나의 프로세스가 충돌해도 다른 프로세스에 영향을 끼치지 않는다.** 
 
-![image1](/assets/img/posts/74/01.png)
+![프로세스란?](/assets/img/posts/74/01.png)
 
 #### 프로세스의 메모리 영역
 
@@ -37,7 +39,7 @@ thumbnail: /assets/img/posts/74/thumb.png
 
 프로세스는 프로그램을 수행하는데 필요한 데이터와 메모리 등의 자원 그리고 스레드로 구성되어 있다. **스레드는 프로세스의 자원(코드, 데이터, 시스템 자원)을 사용해서 실제로 작업을 수행하는 실행 단위이다.** 그래서 모든 프로세스에는 최소한 하나의 스레드(Single-Thread Process)가 존재하며, 둘 이상의 스레드를 가진 프로세스를 멀티스레드 프로세스(Multi-Thread Process)라고 한다. 
 
-![image2](/assets/img/posts/74/02.png)
+![스레드란?](/assets/img/posts/74/02.png)
 
 **메모리상에서 각 스레드는 고유의 stack 영역을 갖으며, 동일한 프로세스 내에서는 code, data, heap을 모든 스레드가 공유한다.스레드는 프로세스보다 단순하므로 생성 및 관리의 비용이 적다.** 그래서 스레드를 경량 프로세스(light-weight process)라고도 부른다.
 
@@ -59,7 +61,7 @@ thumbnail: /assets/img/posts/74/thumb.png
 
  
 
-![image3](/assets/img/posts/74/03.png)
+![Java에서 스레드 상태](/assets/img/posts/74/03.png)
 
 - **NEW**: 스레드가 생성되었지만 아직 실행되지 않은 상태이다.
 - **RUNNABLE**: JVM내의 스레드가 CPU를 할당받을 수 있는 상태로, 실행 대기 중이거나 실제로 실행되고 있는 경우를 모두 포함한다.

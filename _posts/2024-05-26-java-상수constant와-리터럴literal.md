@@ -4,6 +4,7 @@ date: 2024-05-26 16:07:11 +0900
 categories: ["Java", "Java Language"]
 tags: ["Constant", "literal"]
 render_with_liquid: false
+description: "상수(constant)는 변수(variable)와 마찬가지로 값을 저장할 수 있는 공간이지만, 변수와 달리 한번 값을 저장하면 다른 값으로 변경이 불가하다. 상수를 final 키워드 앞에 붙여서 선언하며, final은 지정된 저장 공간의 마지막 쓰기 값이란 뜻이다."
 ---
 
 ## 상수 (Constant)

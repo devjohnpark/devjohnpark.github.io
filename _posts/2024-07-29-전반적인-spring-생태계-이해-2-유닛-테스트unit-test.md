@@ -5,6 +5,8 @@ categories: ["Spring"]
 tags: ["Repository", "TDD", "gradle", "service", "unit test"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/58/thumb.png
+description: "이전의 전반적인 Spring 생태계 이해 (1) - 웹 애플리케이션 계층에서 구현한 Repository와 Service를 구현했던 코드를 검증하기 위한 유닛 테스트 코드를 작성할 것이다. 개발한 코드가 정상적으로 동작하는지 확인이 필요하다."
+image: /assets/img/posts/58/thumb.png
 ---
 
 이전의 [전반적인 Spring 생태계 이해 (1) - 웹 애플리케이션 계층](/posts/전반적인-spring-생태계-이해-1-웹-애플리케이션-계층-구현/)에서 구현한 Repository와 Service를 구현했던 코드를 검증하기 위한 유닛 테스트 코드를 작성할 것이다.
@@ -109,11 +111,11 @@ public void save() {
 
 위의 코드에서는 assertj 라이브러리의 Assertions 객체의 assertThat 메서드를 사용하였다. 기대값인 Expected와 실제값 Actual이 달라서 에러가 발생하는 것을 볼수 있으며, 어느 테스트 코드에서 에러가 발생했는지도 알수 있다. 
 
-![image1](/assets/img/posts/58/01.png)
+![유닛 테스트(Unit Test) 코드 작성과 실행 결과](/assets/img/posts/58/01.png)
 
 기대값인 Expected와 실제값 Actual이 같아 예상대로 동작하면, intellij 왼쪽에 체크가 된다. 
 
-![image2](/assets/img/posts/58/02.png)
+![유닛 테스트(Unit Test) 코드 작성과 실행 결과](/assets/img/posts/58/02.png)
 
 #### 빌드 툴에서 테스트 케이스 실패
 
@@ -121,13 +123,13 @@ public void save() {
 
 Gradle로 빌드시에 테스트 케이스 통과 못하면 빌드 실패(BUILD FAILED)되는 것을 볼 수 있다. 
 
-![image3](/assets/img/posts/58/03.png)
+![빌드 툴에서 테스트 케이스 실패](/assets/img/posts/58/03.png)
 
 **빌드 후 패키징된 JAR 파일에는 테스트 코드가 포함되지 않는다. 테스트 코드는 배포 되기전에 에러를 검출하는 코드이기 때문이다.**
 
 그리고 빌드 실패시에 test summary를 html 파일로도 볼수 있다. 
 
-![image4](/assets/img/posts/58/04.png)
+![빌드 툴에서 테스트 케이스 실패](/assets/img/posts/58/04.png)
 
 #### 각 테스트 케이스의 독립적인 실행의 필요성
 
@@ -156,11 +158,11 @@ class MemoryMemberRepositoryTest {
 
 **테스트 케이스(메서드)를 하나씩만 실행할 수도 있지만, 테스트 클래스에 포함된 모든 메서드를 한번에 실행이 가능하다.** 
 
-![image5](/assets/img/posts/58/05.png)
+![유닛 테스트의 장점](/assets/img/posts/58/05.png)
 
 **게다가 패키지 단위로 실행시킬 수 있어서 수십 수백개의 테스트 클래스를 한번에 테스트를 할수도 있다.** 
 
-![image6](/assets/img/posts/58/06.png)
+![유닛 테스트의 장점](/assets/img/posts/58/06.png)
 
 #### 테스트 코드의 효과와 중요성
 

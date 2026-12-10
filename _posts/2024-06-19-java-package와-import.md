@@ -4,6 +4,7 @@ date: 2024-06-19 23:08:50 +0900
 categories: ["Java", "Java Language"]
 tags: ["Import", "package"]
 render_with_liquid: false
+description: "패키지(Package)는 서로 관련된 여러 클래스와 인터페이스를 묶은 그룹이다. 클래스는 패키지 하위에 저장되고, 실제 클래스명은 패키지명까지 포함한 것이다."
 ---
 
 #### Package란?

@@ -5,6 +5,8 @@ categories: ["Design Pattern"]
 tags: ["DI(Dependency Injection)", "Factory Pattern", "dependency inversion", "dip(dependency inversion principle)", "ioc(inversion of control)"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/40/thumb.png
+description: "의존성 주입(Dependency Injection) 및 IoC, DIP, Factory 패턴을 설명하기 위해서, Oauth를 사용한 애플, 구글, 페이스북 로그인 구현시에 필요한 인증(Authentication)을 예시로 들것이다."
+image: /assets/img/posts/40/thumb.png
 ---
 
 의존성 주입(Dependency Injection) 및 IoC, DIP, Factory 패턴을 설명하기 위해서, Oauth를 사용한 애플, 구글, 페이스북 로그인 구현시에 필요한 인증(Authentication)을 예시로 들것이다.
@@ -53,7 +55,7 @@ class AuthTest {
 
 이렇게 AppleAuthenticator의 생성자 선언부와 메서드 선언부의 변경에 따라 LoginService 클래스에서 변경이 필요하다.즉, LoginService 객체 내부에 AppleAuthenticator 객체를 생성하므로써, LoginService가 AppleAuthenticator에 의존하고 있다. 아래의 그림은 의존성의 방향이다. 
 
-![image1](/assets/img/posts/40/01.png)
+![객체의 내부에서 의존성 주입](/assets/img/posts/40/01.png)
 
 그리고 필요한 객체를 클래스 내에 생성하면, 애플 인증 외의 구글 인증과 페이스북 인증 클래스의 객체를 모두 각각 생성해야한다. LoginService 클래스 내에서 타입이 정해졌으므로, 해당 클래스가 컴파일 되는 순간 객체의 타입이 정해지게 된다.
 
@@ -73,7 +75,7 @@ class LoginService {
 
 이전의 객체 생성 방식이 동일하므로, LoginService가 AppleAuthenticator, GoogleAuthenticator, FacebookAuthenticator에 의존하고 있다. 
 
-![image2](/assets/img/posts/40/02.png)
+![객체의 내부에서 의존성 주입](/assets/img/posts/40/02.png)
 
 ---
 
@@ -202,7 +204,7 @@ class AuthTest {
 
 결국, 두 클래스 사이에서 IAuthenticator 인터페이스가 존재하며, 각 클래스가 인터페이스를 의존하는 상태가 된다. 
 
-![image3](/assets/img/posts/40/03.png)
+![추상화된 매개체로 의존성 역전](/assets/img/posts/40/03.png)
 
 **기존에는 LoginService 클래스가 여러 인증 클래스들을 의존하였지만, 인증 클래스들이 IAuthenticator 인터페이스를 의존하도록 바뀌어 의존성의 방향이 반전되었다. 그래서 이러한 방식을 Dependency Inversion이라 부른다. **
 

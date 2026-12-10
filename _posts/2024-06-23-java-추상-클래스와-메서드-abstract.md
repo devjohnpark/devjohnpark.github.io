@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["abstract"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/37/thumb.png
+description: "클래스를 설계도에 비유한다면, 추상 클래스는 큰 틀에서의 규격만 잡아놓은 설계도에 가깝다. 이는 구현부가 작성되지 않은 메서드를 포함할수 있다는 의미이다. 추상 클래스는 상속을 통해서 하위 클래스에서 구현할 수 있다. 추상 클래스는 클래스로서의 역할을 다"
+image: /assets/img/posts/37/thumb.png
 ---
 
 ## 추상 클래스

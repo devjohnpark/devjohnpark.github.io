@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Protected", "Public", "Singleton", "abstract", "access modifier", "default", "encapsulation", "final", "private", "static"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/35/thumb.png
+description: "제어자(modifier)는 크게 접근 제어자와 그 외의 제어자로 나뉜다. 제어자는 클래스, 변수, 메서드의 선언부에 사용되어, 대상의 기능을 제어한다. 하나의 대상에 여러 제어자를 사용할 수도 있다."
+image: /assets/img/posts/35/thumb.png
 ---
 
 ## Modifier란?

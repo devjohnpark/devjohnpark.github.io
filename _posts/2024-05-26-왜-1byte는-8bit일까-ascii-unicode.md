@@ -5,6 +5,8 @@ categories: ["Basic"]
 tags: ["ASCII", "Unicode", "parity bit"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/6/thumb.png
+description: "전기 신호는 전구의 빛이 ‘들어왔다/안들어왔다’ 하는것이 디지털 신호로 이진수인 ‘1/0’으로 변환되어 표현이 된다. 컴퓨터 초창기에는 데이터 저장 및 처리에 있어서 복잡한 연산을 다루기에는 제한이 많았기 때문에 1byte가 4bit 였다."
+image: /assets/img/posts/6/thumb.png
 ---
 
 ## 문자의 표현
@@ -21,13 +23,13 @@ thumbnail: /assets/img/posts/6/thumb.png
 
 ASCII는 American Standard Code for Information Interchange으로 아메리카 기준 코드 교환 정보이다. 아래의 아스키코드 표를 보면, 2⁷ 만큼의 크기로 영어 문자와 함께 기호등을 표현이 가능하다. 즉, 아스키 코드(ASCII)의 저장단위는 7bit이다.
 
-![image1](/assets/img/posts/6/01.png)
+![ASCII](/assets/img/posts/6/01.png)
 
 ASCII는 영어권 기준이며, 문자(Character)를 인코딩(Encoding) 디코딩(Decoding) 할 수 있게 해준다. 코딩(coding)한다는 것은 인간이 컴퓨터가 이해할수 있는 코드를 작성하는 행위를 뜻한다.
 
 언어는 소통하는데 필요하며, 인간의 언어를 컴퓨터가 이해 할 수 있는 컴퓨터 언어로 변환하는 과정이 필요하다. Encoding이란, 문자를 이진수로 변화하는 것이고, Decoding은 이진수를 문자로 변환하는 것이다. en은 ~되게 하다라는 의미이고, de 역방향이다. 
 
-![image2](/assets/img/posts/6/02.png)
+![ASCII](/assets/img/posts/6/02.png)
 
 ---
 
@@ -37,7 +39,7 @@ ASCII는 영어권 기준이며, 문자(Character)를 인코딩(Encoding) 디코
 
 Parity Bit가 어떻게 동작하는지 알기 위해, 먼저 어원을 알아야한다. Parity란 한국말로 동등이란 뜻이다. Parity Bit를 포함하여 1의 개수가 짝수(짝수 패리티비트)나 홀수(홀수 패리티비트) 개가 되도록 한다. 
 
-![image3](/assets/img/posts/6/03.png)
+![Parity Bit](/assets/img/posts/6/03.png)
 
 통신이 시작될 때 송신자와 수신자 간에 **hand-shake 과정**에서 **짝수 패리티 비트**와 **홀수 패리티 비트**중 어떤 방식을 선택할지 결정된다.
 
@@ -59,11 +61,11 @@ UTF-8은 ASCII 문자 코드 값을 그대로 보존하는 유니코드 **가변
 
 아래의 코드포인트 범위(Code Point Range)로 몇바이트로 인코딩 할건지를 결정하는 것이다. U+0080는 16진수 표기이며, 16진수 0080은 10진수로 128이다. UTF-8로 인코딩한 결과의 크기는 1~ 4 byte 까지 나올 수 있다. 한의 경우에는 D55C이라서 UTF-8로 인코딩하면, 3byte로 표현된다. 
 
-![image4](/assets/img/posts/6/04.png)
+![Unicode](/assets/img/posts/6/04.png)
 
 아래의 표는 유니코드에서 한글 문자와 문자마다 붙여 놓은 번호를 코드 포인트를 볼 수 있다. '가' 의 코드포인트는 AC00 이고, 코드 포인트는 U+AC00 으로 표현한다. 
 
-![image5](/assets/img/posts/6/05.png)
+![Unicode](/assets/img/posts/6/05.png)
 
 자바에서는 내부적으로 UTF-16을 쓴다. UTF-16은 모든 문자를 2byte의 고정 크기로 표현한다. UTF-8처럼 문자의 크기가 가변적으로 다루는 것보다, 모든 문자를 동일한 크기로 다루어서 편리하다.
 

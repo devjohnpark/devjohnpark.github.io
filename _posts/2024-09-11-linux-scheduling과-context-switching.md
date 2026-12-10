@@ -5,6 +5,8 @@ categories: ["Linux"]
 tags: ["Context-Switching", "PCB", "Scheduler", "Scheduling", "Web Application Server", "cpu-bound", "i/o-bound", "multi tasking"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/76/thumb.png
+description: "Multi Tasking와 Multi Processing에서 언급한 OS의 Scheduling을 이해를 위한 글이다. Scheduling 대해서 보기전에 Multi Tasking을 살펴보자. 예제는 CPU의 core는 1개이고, process는 2개이다."
+image: /assets/img/posts/76/thumb.png
 ---
 
 [Multi Tasking와 Multi Processing](/posts/linux-multi-tasking와-multi-processing/)에서 언급한 OS의 Scheduling을 이해를 위한 글이다.
@@ -19,15 +21,15 @@ thumbnail: /assets/img/posts/76/thumb.png
 
 1. CPU의 Core가 Process A에 있는 Thread A1를 실행한다.
 
-![image1](/assets/img/posts/76/01.png)
+![Multi Tasking](/assets/img/posts/76/01.png)
 
 2. Process A에 있는 Thread A1의 실행을 잠시 멈추고 Process B에 있는 Thread B1를 실행한다.
 
-![image2](/assets/img/posts/76/02.png)
+![Multi Tasking](/assets/img/posts/76/02.png)
 
 3. Process B에 있는 Thread B1의 실행을 잠시 멈추고 Process B에 있는 Thread B2를 실행한다.
 
-![image3](/assets/img/posts/76/03.png)
+![Multi Tasking](/assets/img/posts/76/03.png)
 
 **이렇게 OS의 Multi Tasking은 여러 프로세스 내의 여러 스레드가 번걸아 실행되는 사이클로 수행된다.**
 
@@ -43,7 +45,7 @@ OS는 번갈아 혹은 동시에 수행되는 각 프로세스(스레드 포함)
 
 PCB의 구조는 다음 그림과 같으며, 주요 정보는 아래에 설명하였다. 
 
-![image4](/assets/img/posts/76/04.png)
+![PCB](/assets/img/posts/76/04.png)
 
 #### 레지스터 값
 
@@ -64,7 +66,7 @@ PCB의 구조는 다음 그림과 같으며, 주요 정보는 아래에 설명�
 
 #### 프로세스 상태
 
-![image5](/assets/img/posts/76/05.png)
+![프로세스 상태](/assets/img/posts/76/05.png)
 
 - New: 스레드를 생성중인 상태이며, PCB를 할당 받은 상태
 - Ready: CPU를 할당받아서 실행할 준비를 마친 상태
@@ -88,19 +90,19 @@ OS는 스레드를 스케줄링 하기 위해서 스케줄링 큐 자료구조�
 
 1. 스레드 A1, 스레드 B1, 스레드 B2가 스케줄링 큐에서 대기한다.
 
-![image6](/assets/img/posts/76/06.png)
+![Muti Core Scheduling](/assets/img/posts/76/06.png)
 
 2. 스레드 A1과 스레드 B1이 병렬(parallel)로 실행되고 스레드 B2는 스케줄링 큐에서 대기한다.
 
-![image7](/assets/img/posts/76/07.png)
+![Muti Core Scheduling](/assets/img/posts/76/07.png)
 
 3. 스레드 A1의 수행을 잠시 멈추고 스케쥴링 큐에 다시 PUSH 한다.
 
-![image8](/assets/img/posts/76/08.png)
+![Muti Core Scheduling](/assets/img/posts/76/08.png)
 
 4. 대기하던 스레드 B2의 CPU Core 1에서 실행한다.
 
-![image9](/assets/img/posts/76/09.png)
+![Muti Core Scheduling](/assets/img/posts/76/09.png)
 
 이러한 사이클이 프로세스가 종료될때까지 반복된다.
 
@@ -114,7 +116,7 @@ OS는 스레드를 스케줄링 하기 위해서 스케줄링 큐 자료구조�
 
 Ready Queue에는 CPU를 사용하고 싶은 스레드들이 줄을 서는 곳이고, Waiting Queue에는 I/O 장치를 사용하기 위해 스레드들이 줄을 서는 곳을 의미한다. 
 
-![image10](/assets/img/posts/76/10.png)
+![Scheduling Queue](/assets/img/posts/76/10.png)
 
 - Ready Queue: 언제든지 CPU를 할당받아서 쓸수 있지만, 아직 자신의 차례가 되진 않는 스레드를 나타내는 PCB가 관리된다.
 - Waiting Queue: 지금 당장은 CPU 쓸 필요가 없어서, 대기 상태인 접어든 스레드를 나타내는 PCB가 관리된다.
@@ -152,7 +154,7 @@ Linux에서는 [CFS(Completely Fair Scheduler)](https://documentation.ubuntu.com
 
 CFS는 Red-Black 트리를 사용하여 자료 구조를 사용하여 스레드를 관리한다. 이 트리는 가상 실행 시간을 기준으로 스레드를 오름차순으로 정렬한다. Red-Black Tree는 균형 잡힌 이진 탐색 트리(self-balancing binary search tree)로 트리의 균형을 자동으로 유지하여 성능을 일정하게 유지하도록한다. 이는 **CPU를 덜 사용한 스레드순으로 정렬되도록 보장하는 것이다.** 삽입과 삭제 연산을 포함한 여러 연산이 O(logn)시간 복잡도로 수행되고 정렬 시간은 O(nlogn)이 걸려서 효율적으로 스레드의 실행 시간을 관리할수 있다.
 
-![image11](/assets/img/posts/76/11.png)
+![Scheduling Algorithms](/assets/img/posts/76/11.png)
 
 #### Scheduler의 역할
 
@@ -179,7 +181,7 @@ CFS는 Red-Black 트리를 사용하여 자료 구조를 사용하여 스레드�
 
 그러므로 **실행하던 스레드의 PCB를 백업**하고, 실행할 스레드의 PCB에 저장된 **레지스터 값**을 **CPU의 코어(명령어를 실행시키는 부품)로 복구**시켜야한다. 따라서 이 과정은 약간의 시간이 지체된다. 
 
-![image12](/assets/img/posts/76/12.png)
+![Context Switching이란?](/assets/img/posts/76/12.png)
 
 #### CPU 코어와 스레드의 개수에 따른 Context Switching
 

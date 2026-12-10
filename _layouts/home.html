@@ -27,7 +27,8 @@ layout: default
         <a href="{{ post.url | relative_url }}" class="tt-post-link">
           <div class="tt-post-text">
             <h3 class="tt-post-title">{{ post.title }}</h3>
-            <p class="tt-post-summary">{% include post-summary.html max_length=300 %}</p>
+            {%- capture summary -%}{% include post-summary.html full_text=true %}{%- endcapture -%}
+            <p class="tt-post-summary">{{ summary | truncate: 300 }}</p>
             <div class="tt-post-meta">
               {% include datetime.html date=post.date lang=lang %}
               {% if post.categories.size > 0 %}

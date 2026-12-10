@@ -4,6 +4,7 @@ date: 2026-01-19 14:18:49 +0900
 categories: ["Coding Test", "Exhaustive search"]
 tags: ["Backtracking"]
 render_with_liquid: false
+description: "문제 링크: 문제 정의: n자리수애서 각 자리수의 조합으로 만드는 모든 소수를 판별해서 카운팅 문제의 제약 파악 (입력값 크기, 상수 조건) numbers는 길이 1 이상 7 이하인 문자열 numbers는 0~9까지 숫자만으로 이루어져 있습니다."
 ---
 
 ## 1. 문제 파악

@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Exception", "Instance Variable", "Override", "access modifier", "super", "super()", "vtable"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/33/thumb.png
+description: "Override는 말그 대로 메서드 위에 올라타는 것이며, 상위 클래스의 메서드를 하위 클래스의 맞게 변경해야하는 경우에 메서드를 오버라이딩(Overiding)한다."
+image: /assets/img/posts/33/thumb.png
 ---
 
 ## 오버라이딩의 역할

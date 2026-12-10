@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Instance Variable", "LinkedList", "Polymorphism", "arraylist", "instanceof", "list", "reference variable", "type casting", "vector", "참조변수"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/36/thumb.png
+description: "다형성(Polymorphism)은 상속과 깊은 관계가 있으며, 하나의 참조변수로 다양한 형태의 타입을 객체를 참조할 수 있도록 한것이다. 정확하게는 상위 클래스 타입의 참조변수로 하위클래스의 인스턴스를 참조할 수 있다는 것이다."
+image: /assets/img/posts/36/thumb.png
 ---
 
 ## 다형성이란?
@@ -62,7 +64,7 @@ p.printStudentInfo() // compile error
 
 따라서 부모 클래스 타입의 참조변수 p는 자식 클래스의 멤버 major와 printStudentInfo()에 참조할 수 없다. **이처럼 참조변수의 타입에 따라 참조할 수 있는 객체의 종류와 사용할수 있는 멤버의 수가 결정된다.** **그러나 인스턴스의 타입이 참조변수의 타입과 일치하지 않아도, 인스턴스의 실제 타입에 포함된 멤버는 동일하다.** 참고로 모든 참조변수는 null 또는 4byte의 주소값이 저장된다. 
 
-![image1](/assets/img/posts/36/01.png)
+![참조변수의 접근 범위](/assets/img/posts/36/01.png)
 
  
 

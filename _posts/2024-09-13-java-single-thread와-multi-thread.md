@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Lock", "Multi Threading", "Process", "Web Application Server", "multi core", "multi thread", "single thread", "thread"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/78/thumb.png
+description: "Multi Threading은 하나의 프로세스 내에서 여러 스레드가 동시에 작업을 수행하는 것이다. 그러나 Multi Threading에서 스레드들은 번갈아가면서 실행되는 경우가 더 일반적이다. 보통 스레드의 수는 언제나 코어의 개수보다 훨씬 많은 환경이기 때문이다."
+image: /assets/img/posts/78/thumb.png
 ---
 
 ## Multi Threading 개념
@@ -27,7 +29,7 @@ Multi Threading은 하나의 프로세스 내에서 여러 스레드가 동시�
 
 각 스레드는 함수의 **실행 컨텍스트를 위한 고유한 stack**을 가지고 있으며, 여러 스레드가 하나의 프로세스 내에서 **자원(코드, 열린 파일, static 변수 등)을 공유**함으로써 **메모리 사용을 최소화**한다. 그리고 이전까지 진행했던 스레드의 작업을 그대로 이어서 실행하기 위해서, 스레드를 나타내는 PCB에 **CPU 코어의 레지스터값(PC, registers)**들을 저장한다. 
 
-![image1](/assets/img/posts/78/01.png)
+![Multi Threading의 역할](/assets/img/posts/78/01.png)
 
 그러나 Multi Threading에서 스레드간의 공유하는 자원 때문에 **synchronization**과 **deadlock**이 발생할 수 있다. 따라서 Multi Thread를 사용해서 개발할때는 신중하게 프로그래밍 해야한다.
 
@@ -49,7 +51,7 @@ Multi Threading은 하나의 프로세스 내에서 여러 스레드가 동시�
 
 SingleThread와 MultiThread의 차이를 비교해보기 위해서, **싱글 코어**에서 2개의 작업(A, B)을 하나의 스레드(th1)로 처리하는 경우와 두 개의 스레드(th1, th2)로 처리하는 경우를 살펴보자. 
 
-![image2](/assets/img/posts/78/02.png)
+![Single Core에서 Single Thread와 Multi Thread의 비교](/assets/img/posts/78/02.png)
 
 하나의 스레드(th1)로 2개의 작업을 처리하면, A 작업을 마친 후에 B 작업을 시작한다. 두 개의 스레드(th1, th2)는 2개의 작업을 처리하면, 짧은 시간동안 A와 B 작업을 번갈아가면서 수행한다.
 
@@ -130,7 +132,7 @@ Java가 OS 독립적이라고 하지만, Java API는 OS library를 통해 파일
 
 왼쪽이 멀티코어에서 싱글 스레드 그래프이고, 오른쪽이 멀티 스레드 그래프이다. 
 
-![image3](/assets/img/posts/78/03.png)
+![Multi Core에서 Single Thread와 Multi Thread의 비교](/assets/img/posts/78/03.png)
 
 두개의 스레드로 작업을 수행하는 것이 하나의 스레드로 작업을 수행하는 것보다 느린 이유는 다음 두가지 원인이 발생할수 있다.
 
@@ -183,7 +185,7 @@ public class PrintStream extends FilterOutputStream
 
 **두 스레드가 서로 다른 자원을 사용하는 작업의 경우에는 싱글 스레드 프로세스보다 멀티스레드 프로세스가 더 효율적이다.** 예를들어, **사용자로부터 데이터를 입력 받는 작업, 네트워크로 파일을 주고받는 작업, 프린터로 파일을 출력하는 작업과 같이 외부기기와의 입출력을 필요로 하는 경우**가 그렇다. 
 
-![image4](/assets/img/posts/78/04.png)
+![Multi Thread에서 스레드간에 서로 다른 자원을 사용하는 경우](/assets/img/posts/78/04.png)
 
 만일, 사용자로 부터 입력받는 작업 A와 화면에 출력하는 작업 B를 하나의 스레드로 처리한다면, 왼쪽 그래프처럼 사용자가 입력할때까지 다른 작업을 수행하지 못하고 대기를 해야한다. 반면에, **두개의 스레드로 처리한다면 사용자 입력을 기다리는 동안에 다른 작업을 처리할수 있어서 보다 효율적으로 CPU를 쓸수있다**. 따라서 작업 A와 B가 모두 종료되는 시간은 멀티 스레드 프로세스의 경우가 더 빨리 마치게된다.
 

@@ -4,6 +4,7 @@ date: 2025-07-16 11:44:45 +0900
 categories: ["Coding Test", "Array"]
 tags: ["HashMap", "LeetCode", "Sort", "array", "list"]
 render_with_liquid: false
+description: "문제 링크: 문제: 주어진 배열의 요소값중에서 빈도수가 가장 높은 요소를 k개 저장한 배열을 반환해라. 시간복잡도 파악: 입력크기가 100000이라서 O(NlogN) 이내어야한다."
 ---
 
 #### 1. 문제 파악

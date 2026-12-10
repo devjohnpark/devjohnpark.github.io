@@ -5,6 +5,8 @@ categories: ["Java", "JVM"]
 tags: ["bytecode", "cds", "class data", "class file", "class loader", "constant pool", "dynamic linking", "rumtime data area", "runtime constant pool", "symbolic reference"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/29/thumb.png
+description: "Java 프로그램이 실행되면서 JVM의 메모리 구조는 어떻게 변화할까 궁금하였다. 해당 과정을 이해하기 위해, 바이트 코드를 명령어와 JVM의 Runtime Data Area와 맵핑시키면서 분석하였다."
+image: /assets/img/posts/29/thumb.png
 ---
 
 ## Overview
@@ -182,7 +184,7 @@ SourceFile: "Main.java"
 
 **Contant Pool이란 이름에 걸맞게 여러 상수가 저장되어 있으며, 상수 값(constant values)과 심볼릭 참조(Symbolic References)을 위한 상수(Class/Super Class Name, Interface Names, Field/Method Data)로 나뉜다.** 
 
-![image1](/assets/img/posts/29/01.png)
+![Constatnt pool](/assets/img/posts/29/01.png)
 
 상수 값에는 정수/문자열 상수 값 등이 저장되고, 심볼릭 참조는 클래스명, 부모 클래스명, 인터페이스명, 메서드 정보, 필드 정보등의 상수를 식별자로 사용하여 각 데이터에 간접 참조하는 방식이다.
 
@@ -230,7 +232,7 @@ SourceFile: "Main.java"
 
 아래 그림은 위의 과정에 대한 누적된 JVM의 Runtime Datat Area에 대한 스냅샷이다. 
 
-![image2](/assets/img/posts/29/02.png)
+![Symbolic Reference와 Resolution](/assets/img/posts/29/02.png)
 
 main 메서드가 호출되어 Stack에 해당 메서드를 수행하기 위한 메모리 공간인 static main method frame생성된다. 그리고 해당 프레임 내의 Reference to Runtime Constant Pool을 통하여, Method Area에 저장된 Main Class Data의 Run-time Constant Pool을 참조하고 있다. Main Class Data는 메모리에 로드된 Main.class이다.
 
@@ -246,7 +248,7 @@ public class Main {
 }
 ```
 
-![image3](/assets/img/posts/29/03.png)
+![Symbolic Reference와 Resolution](/assets/img/posts/29/03.png)
 
  
 

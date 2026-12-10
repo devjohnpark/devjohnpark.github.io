@@ -5,6 +5,8 @@ categories: ["Spring"]
 tags: ["Connection Pool", "Dependency Injection", "H2", "JDBC", "OCP", "connection", "db 접근 기술", "hikariCP", "transaction"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/62/thumb.png
+description: "전반적인 Spring 생태계 이해 (5) - DB 접근과 JDBC 글에서 java 애플케이션 서버에서 DB 서버로의 접근에 대한 중요 내용을 다루었다. 이제는 JDBC를 사용하여 웹 애플레케이션 계층의 Reposotiory에서 DB 접근 로직을 작성할 것이다."
+image: /assets/img/posts/62/thumb.png
 ---
 
 [전반적인 Spring 생태계 이해 (5) - DB 접근과 JDBC](/posts/전반적인-spring-생태계-이해-5-db-접근과-jdbc/) 글에서 java 애플케이션 서버에서 DB 서버로의 접근에 대한 중요 내용을 다루었다. 이제는 JDBC를 사용하여 웹 애플레케이션 계층의 Reposotiory에서 DB 접근 로직을 작성할 것이다. 그 다음 기존의 메모리 용 Repository를 사용했던것을 실제 DB용 Repository로 객체를 변경을 한다.
@@ -23,17 +25,17 @@ thumbnail: /assets/img/posts/62/thumb.png
 
 OS에다가 h2.sh파일에 대한 접근 권한 설정을 주어야한다. root는 모든 권한을 주고, 나머지 그룹이나 사용자는 읽고 실행할 수 있도록 chmod 755 h2.sh 명령어를 실행시킨다. 
 
-![image1](/assets/img/posts/62/01.png)
+![H2 데이터베이스 설치 가이드](/assets/img/posts/62/01.png)
 
 ~/은 h2를 다운받아 실행시킨 계정의 home 경로이다.
 
-![image2](/assets/img/posts/62/02.png)
+![H2 데이터베이스 설치 가이드](/assets/img/posts/62/02.png)
 
 #### H2 데이터베이스 작업 가이드
 
 다음 jdbc:h2:~/test 파일 경로로 직접 접근하면 동시에 웹 콘솔과 애플리케이션이 접근이 안되어 오류가 날수 있다. 따라서 TCP 소켓을 통하여 접속할수 있도록 jdbc:h2:tcp://localhost/~/test 으로 접속한다. 
 
-![image3](/assets/img/posts/62/03.png)
+![H2 데이터베이스 작업 가이드](/assets/img/posts/62/03.png)
 
 DB에서 member 테이블을 생성하기 위해서 아래의 SQL문을 실행시킨다.
 
@@ -49,7 +51,7 @@ create table member
 
 h2 웹콘솔에서 SQL statement에서 shift + enter로 쿼리 실행이 가능하다. 
 
-![image4](/assets/img/posts/62/04.png)
+![H2 데이터베이스 작업 가이드](/assets/img/posts/62/04.png)
 
 SQL로 생성한 테이블 관리를 위해 프로젝트 루트에 sql/ddl.sql 파일을 생성하여 sql을 저장한다. (ddl: Data Definition Language)
 
@@ -63,11 +65,11 @@ create table member
 );
 ```
 
-![image5](/assets/img/posts/62/05.png)
+![H2 데이터베이스 작업 가이드](/assets/img/posts/62/05.png)
 
 위에서 H2 DB에서 SQL를 실행시켜 저장된 데이터는 home 경로에 [데이터 저장 파일명].mv.db으로 저장된다. 이러한 파일들은 데이터베이스의 테이블, 인덱스, 트랜잭션 로그 등을 포함한다. 데이터베이스 엔진은 파일 시스템을 통해 데이터를 읽고 쓰며, 이를 통해 데이터를 관리하고 유지한다. 
 
-![image6](/assets/img/posts/62/06.png)
+![H2 데이터베이스 작업 가이드](/assets/img/posts/62/06.png)
 
 이렇게 데이터베이스 관리 시스템(DBMS)은 결국 데이터를 디스크에 영구적으로 저장하기 위해서, 파일 시스템을 사용하여 디스크에 데이터를 저장을 한다.
 
@@ -298,7 +300,7 @@ close 메서드를 실행하는 주요 이유는 클라이언트(애플리케이
 
 데이터베이스 커넥션을 해제하여야 애플리케이션 서버와 DB 서버 양쪽의 I/O 자원을 해제 한다. 스프링 기반 애플리케이션이 JDBC를 통해 연결을 시도하여 접속 정보가 일치한다면 애플리케이션 서버와 DB 서버의 소켓(파일)이 열리게 된다. I/O 자원은 제한적이므로, 양측의 소켓을 해제하여 파일 디스크립터가 참조하는 I/O 자원이 해제되어야한다. 
 
-![image7](/assets/img/posts/62/07.png)
+![클라이언트와 데이터베이스 서버 소켓 해제](/assets/img/posts/62/07.png)
 
 JVM 프로세스와 MySQL 프로세스에 의해서 파일 디스크립터가 참조하는 열린 파일의 참조 카운터가 0이 되지 않으면, 이 파일을 참조하는데 필요한 여러 데이터들이 메모리의 커널 영역에 로드된 상태로 남아있어 자원 누수(Resource Leak)가 될수있다. 자세한 내용은 [Linux의 IO 자원 관리](/posts/linux-리눅스의-파일-io-자원-관리/) 설명하였다.
 
@@ -361,7 +363,7 @@ Spring Boot에 내장된 HikariCP 커넥션 풀 라이브러리를 사용하여,
 
 기존의 MemberRepository 인터페이스를 구현한 MemoryMemberRepository 객체에서JdbcMemberRepository 객체로 변경하였다. 
 
-![image8](/assets/img/posts/62/08.png)
+![메모리 저장소에서 데이터베이스 저장소로 변경](/assets/img/posts/62/08.png)
 
 **이로써, 구현 클래스의 코드를 수정하지 않고 빈 구성 파일의 코드만 수정해주어서 다른 객체로 변경이 가능했다**.
 

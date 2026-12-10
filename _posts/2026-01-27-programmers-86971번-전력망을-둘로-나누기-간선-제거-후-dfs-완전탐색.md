@@ -4,6 +4,7 @@ date: 2026-01-27 14:42:50 +0900
 categories: ["Coding Test", "Exhaustive search"]
 tags: ["dfs"]
 render_with_liquid: false
+description: "문제 링크: 문제 정의: 트리에서 간선을 하나 끊고 두개로 나눠진 트리의 가장 작은 개수 차이를 구해라. 문제의 제약 파악 (입력값 크기, 상수 조건) n은 2 이상 100 이하인 자연수 일단, 양방향 그래프를 분할했을때의 분할된 두 트래의 개수차가 가장 적은 차를 구…"
 ---
 
 ## 1. 문제 파악

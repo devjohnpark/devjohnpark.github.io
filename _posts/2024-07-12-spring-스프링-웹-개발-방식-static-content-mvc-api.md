@@ -5,6 +5,8 @@ categories: ["Spring"]
 tags: ["API", "MVC", "Spring Boot", "Static Content", "http", "json", "template engine"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/49/thumb.png
+description: "Spring 웹 개발 방식은 크게 3가지 방식으로 나눌수있다. 정적 컨텐츠(Static Content), MVC(Model-View-Controller) 그리고 API(Application Programming Interface)가 있다."
+image: /assets/img/posts/49/thumb.png
 ---
 
 Spring 웹 개발 방식은 크게 3가지 방식으로 나눌수있다. 정적 컨텐츠(Static Content), MVC(Model-View-Controller) 그리고 API(Application Programming Interface)가 있다.
@@ -37,7 +39,7 @@ Hello
 
 위처럼 hello-static.html 정적 파일을 요청하기 위해 http://localhost:8080/hello-static으로 url을 날리면, tomcat이 먼저 요청을 받고 스프링에 요청을 전달한다. 먼저, 스프링는 hello-static과 맵핑된 컨트롤러(Controller)의 요청을 찾는다. 
 
-![image1](/assets/img/posts/49/01.png)
+![1. 정적 컨텐츠(Static Content)](/assets/img/posts/49/01.png)
 
 **만일, 요청받은 리소스가 컨트롤러의 정의된 요청과 일치하는 것이 있다면, 컨트롤러가 요청을 처리한다. 그러나 컨트롤러에서 요청 받은 리소스가 정의되지 않았을 경우에는/resource/static에서 정적 파일을 찾는다.**
 
@@ -111,13 +113,13 @@ JSP는 HTML 내에 JAVA 코드를 삽입하여 웹서버에서 동적으로 웹�
 
 이어서, HelloController에서 리턴값으로 문자열(hello-template)을 반환하면, ViewResolver 클래스가 hello-template.html를 찾고 템플릿 엔진이 렌더링 후에 리턴하는 역할을 한다.
 
-![image2](/assets/img/posts/49/02.png)
+![Controller](/assets/img/posts/49/02.png)
 
 스프링 부트의 템플릿 엔진은 기본적으로 컨트롤러의 반환값이 ViewName과 맵핑이 된다. 위의 예제에서 ViewName은 hello-template이다. 그래서 ViewResolver 클래스의 객체는/resource/templates/{ViewName}.html에 일치하는 리소스를 찾는다.
 
 컨트롤러 반환값이 hello-template 문자열이므로 찾는 리소스는 /resource/templates/hello-mvc.html을 가리킨다. 이렇게 ViewResolver 객체는 HTML 파일을 찾은 후 thymeleaf의 template 엔진이 렌더링을한다. 이후, 렌더링 된 HTML 파일을 클라언트에게 응답 할 수 있게 된다.
 
-![image3](/assets/img/posts/49/03.png)
+![Controller](/assets/img/posts/49/03.png)
 
 이러한 방식은 클라이언트가 name 파라메터에 다른 값을 할당하여 URL(http://localhost:8080/hello-mvc?name=spring-boot!! 혹은 http://localhost:8080/hello-mvc?name=spring!!)을 날릴때마다 model 객체의 데이터도 변경된다. 그리고 model에서 데이터를 가져와 HTML 파일에 삽입하고 렌더링하여, 클라이언트에게 dynamic content를 전송 가능하다.
 
@@ -205,19 +207,19 @@ public class HelloController {
 
 위의 helloString 메서드에서 String 타입의 값인 문자열 그대로 응답을 해준다. 
 
-![image4](/assets/img/posts/49/04.png)
+![스프링에서 API 호출에 대한 요청 처리](/assets/img/posts/49/04.png)
 
 그러나 컨트롤러에서 반환하는 값이 객체일 경우에는 디폴트로 JSON 형식으로 데이터를 변환하여 응답한다.
 
 helloApi 메서드에서는 내부 클래스([Inner Class](/posts/java-inner-class-내부-클래스/))인 Hello 클래스의 객체를 반환한다. 이때 객체는 기본적으로 JSON 형식으로 변환하여 응답하게 된다. 
 
-![image5](/assets/img/posts/49/05.png)
+![스프링에서 API 호출에 대한 요청 처리](/assets/img/posts/49/05.png)
 
 **이렇게 반환되는 데이터의 포맷에 맞게 HttpMessageConverter가 데이터를 변환하여 HTTP Message의 body에 데이터를 저장한다.**
 
 HttpMessageConverter에는 크게 두가지 분류로 나뉘는데, 문자열 포맷으로 변환을 위한 StringConverter와 JSON 포맷으로 변환을 위한 JsonConverter가 있다. 
 
-![image6](/assets/img/posts/49/06.png)
+![스프링에서 API 호출에 대한 요청 처리](/assets/img/posts/49/06.png)
 
 **컨트롤러가 반환하는 값의 타입이 String이면, StringConverter인 StringHttpMessageConverter가 동작하여 문자열로 응답을 한다. 반면, 컨트롤러가 반환하는 값의 타입이 객체(Object이거나 하위 클래스)이면, JsonConverter인 MappingJackson2HttpConverter가 동작하여 JSON 형식으로 변환하여 응답하게 된다.**
 

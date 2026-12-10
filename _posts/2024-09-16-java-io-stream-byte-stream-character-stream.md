@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["I/O", "Stream", "byte stream", "character stream"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/79/thumb.png
+description: "I/O(Input/Output)는 컴퓨터 내부 또는 외부 장치와 프로그램간의 데이터를 주고 받는 것을 말한다."
+image: /assets/img/posts/79/thumb.png
 ---
 
 ## I/O란?
@@ -21,7 +23,7 @@ Java에서 입출력(I/O)을 수행할려면, 어느 한쪽에서 다른 쪽으�
 
 **스트림은 연속적인 데이터의 흐름이다. 그리고 단방향 통신만 가능하기에 입출력을 동시에 하지 못한다. 따라서 입출력을 모두 하기 위해서는 입력 스트림(Input stream)과 출력 스트림(Output Stream)이 2개의 스트림이 필요하다.** 
 
-![image1](/assets/img/posts/79/01.png)
+![I/O Stream](/assets/img/posts/79/01.png)
 
 위의 그림에서 알수 있듯이 **Input Stream은 읽기이고, Ouput Stream은 쓰기이다.** **또한 스트림은 연속적으로 데이터를 전송하여, 먼저 보낸 데이터를 먼저 받게된다.** 마치 큐(Queue)와 같은 FIFO(First In First Out) 구조로 되어 있다고 생각하면된다.
 
@@ -219,7 +221,7 @@ public class FileReadExample {
 
 BufferedInputStream는 내부적으로 버퍼(buffer)를 사용해서 데이터를 한 번에 큰 블록(예를 들어, 8KB)으로 읽어와 메모리의 임시 공간에 저장해 둔다. 이를 '버퍼링(buffering)'이라고한다. 이를 통해 데이터가 필요할 때마다 디스크에 접근하는 대신, **미리 읽어온 데이터를 메모리에서 빠르게 처리**할 수 있게 된다. 
 
-![image2](/assets/img/posts/79/02.png)
+![보조 스트림 (FilterInputStream, FilterOutputStream)](/assets/img/posts/79/02.png)
 
 1. BufferedInputStream이 처음 데이터를 읽으면, **바이트 배열인 버퍼**를 사용해서 **디스크에서 8KB 정도의 데이터를 FileInputStream을 통해 가져와서 메모리의 버퍼에 저장**한다. 이 작업은 **한 번만 디스크에 접근**하여 이루어진다.
 2. 이후 사용자가 데이터를 읽을 때마다, BufferedInputStream은 **디스크가 아닌 메모리 버퍼에서 데이터를 바이트 단위로 하나씩 제공**한다. 이는 **디스크 접근 없이 빠르게 데이터를 가져올수 있는것이다.**
@@ -319,7 +321,7 @@ FilterInputStream는 InputStream을 상속하고 BurfferedInputStream의 생성�
 
 다음은 바이트기반 스트림 클래스들의 의존성을 나타낸것이다. 
 
-![image3](/assets/img/posts/79/03.png)
+![보조 스트림 (FilterInputStream, FilterOutputStream)](/assets/img/posts/79/03.png)
 
 정리하자면, 보조스트림(Auxiliary Stream)은 기반 스트림(Base Stream)의 기능을 향상 시키거나 새로운 기능을 추가하기위해서 구현된 클래스이다. 보조 스트림은 자체적으로 입출력을 수행할 수 없기때문에 생성자를 통해 전달받은 기반 스트림을 참조해서 특정 I/O 자원을 대상으로 read나 write를 수행할수 있다.
 
@@ -345,7 +347,7 @@ FilterInputStream는 InputStream을 상속하고 BurfferedInputStream의 생성�
 
 위에서 문자기반 스트림의 의존성을 표현한것이며, 바이트기반 스트림과 유사한것을 알수있다. 
 
-![image4](/assets/img/posts/79/04.png)
+![문자기반 스트림 (Reader, Writer)](/assets/img/posts/79/04.png)
 
 아래서 부터는 바이트 기반 스트림과 문자기반 스트림의 메서드 비교이다. 바이트 기반 스트림과 문자기반 스트림의 byte 배열 대신 char 배열을 사용하는 것과 추상메서드가 달라졌다. Reader와 Writer에서도 추상 메서드가 아닌 메서드들은 추상메서드를 이용해서 작성되어 있지만, int read(char[] cbuf, int off, int len)메서드가 추상메서드이다. 결국, 바이트 기반 스트림과 문자 기반 스트림의 메서드 사용 목적과 방식은 거의 동일하다.
 

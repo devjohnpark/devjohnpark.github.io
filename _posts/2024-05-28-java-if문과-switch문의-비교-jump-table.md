@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["branch table", "jump table", "switch"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/13/thumb.png
+description: "if문에서는 어떠한 조건이 true을 만족할때까지 순차적으로 조건식을 확인해야한다. 그러므로 경우의 수가 많아질수록 조건식(if-else)이 많아져서, 조건식에 대한 처리시간이 많이 걸린다. switch문에서는 하나의 조건식으로 많은 경우의 수를 처리할 수 있다."
+image: /assets/img/posts/13/thumb.png
 ---
 
 if문에서는 어떠한 조건이 true을 만족할때까지 순차적으로 조건식을 확인해야한다. 그러므로 경우의 수가 많아질수록 조건식(if-else)이 많아져서, 조건식에 대한 처리시간이 많이 걸린다.

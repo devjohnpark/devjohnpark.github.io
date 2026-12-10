@@ -4,6 +4,7 @@ date: 2025-07-21 16:30:11 +0900
 categories: ["Coding Test", "LinkedList"]
 tags: ["LinkedList", "Stack", "find mind node", "reverse"]
 render_with_liquid: false
+description: "문제 링크: 문제: L0 → L1 → … → Ln - 1 → Ln 수열인 연결 리스트를 L0 → Ln → L1 → Ln - 1 → L2 → Ln - 2 → …로 재정렬해라. 시간복잡도 파악: 입력크기가 50000이라서 O(nlogn) 이내어야한다."
 ---
 
 #### 1. 문제 파악

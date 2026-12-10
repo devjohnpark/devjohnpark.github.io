@@ -4,6 +4,8 @@ date: 2026-07-26 22:57:35 +0900
 categories: ["Spring"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/182/01.png
+description: "Tomcat의 요청 처리는 크게 2개의 레이어, 네트워크/프로콜 처리(Coyote)와 서블릿 컨테이너(Catalina)로 나뉜다. 요청을 처리하기 위해서는 네트워크단의 처리와 애플리케이션단의 처리가 필요하다."
+image: /assets/img/posts/182/01.png
 ---
 
 ## 전체 아키텍처: Coyote와 Catlina 2개의 레이어
@@ -157,7 +159,7 @@ public void doFilter(ServletRequest request, ServletResponse response) {
 ### Coyote에서 Catailna 사이의 주요 연결 작업 흐름
 
 다음은 Catalina의 구조이며, 서블릿 컨테이너 파이프라인(Egine ~ Context) 이전에 Service와 Connector가 객체가 더 있다. `CoyoteAdapter`와 `Connector` 객체는 `catalina.connector` 패키지에 포함된다.  
-![image2](/assets/img/posts/2026-07-26-tomcat-coyote부터-catlina까지-동작-흐름과-원리/wWxPOaP.png)
+![Coyote에서 Catailna 사이의 주요 연결 작업 흐름](/assets/img/posts/2026-07-26-tomcat-coyote부터-catlina까지-동작-흐름과-원리/wWxPOaP.png)
 
 1. `Service`: `Connector`들과 서블릿 컨테이너의 엔진인 `Engine`을 묶고 라이프사이클을 관리하는 서비스이다. 하나의 `Service`가 AJP, HTTP, HTTPS(SSL) 등 여러 프로토콜을 동시에 열어 같은 `Engine`을 공유시킬 수 있으므로 `Connector` 객체는 배열로 저장된다.
 2. `Connector`: 어떤 포트/프로토콜로 받을지 설정되며, Service를 들고 있어서 저수준의 요청을 서블렛 컨테이너로 위임되어 서블렛 컨테이너에 도달할수있다.
@@ -285,7 +287,7 @@ public class MyAuthFilter implements Filter {
 
 ### 3. 스프링에서의 서블릿과 필터체인 동작 흐름
 
-![image3](/assets/img/posts/2026-07-26-tomcat-coyote부터-catlina까지-동작-흐름과-원리/i3v88Do.png)
+![3. 스프링에서의 서블릿과 필터체인 동작 흐름](/assets/img/posts/2026-07-26-tomcat-coyote부터-catlina까지-동작-흐름과-원리/i3v88Do.png)
 
 > Spring에서는 서블릿을 어떻게 사용할까?
 

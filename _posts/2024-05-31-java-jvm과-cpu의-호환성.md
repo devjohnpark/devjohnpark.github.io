@@ -5,6 +5,8 @@ categories: ["Java", "JVM"]
 tags: ["CISC", "CPU", "RISC", "arm", "computer architecture", "cpu architecture", "instruction", "jvm interpreter", "jvm jit compiler", "x86"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/18/thumb.png
+description: "Java로 작성한 프로그램의 독립성을 위해서는 JVM 역할이 필요하다. 결국, JVM은 CPU와 OS에 종속되기 때문이다. 그렇다면 그중 CPU의 어떤 부분이 JVM과의 호환이 필요한지를 알아보고, 어떻게 JVM으로 해결했는지 자세하게 파헤쳐볼것이다."
+image: /assets/img/posts/18/thumb.png
 ---
 
 Java로 작성한 프로그램의 독립성을 위해서는 JVM 역할이 필요하다. 결국, JVM은 CPU와 OS에 종속되기 때문이다. 그렇다면 그중 CPU의 어떤 부분이 JVM과의 호환이 필요한지를 알아보고, 어떻게 JVM으로 해결했는지 자세하게 파헤쳐볼것이다.
@@ -17,19 +19,19 @@ Java로 작성한 프로그램의 독립성을 위해서는 JVM 역할이 필요
 
 컴퓨터는 연산을 수행하는 기계이며, 프로그램은 명령어(Instruction)들의 연속된 연산으로 실행된다. 명령어는 +/-과 같은 연산과, 1 + 2의 식에서 연산할 대상인 1과 2 처럼 데이터가 있을 것이다. 그리하여 폰노이만은 **명령을 내리는 놈**인 제어장치(Control Unit), **연산을 하는 놈**인 산술/논리 장치(Arithmetic Logic Unit), **데이터를 저장하는 놈**인 메모리(Memory)으로 역할을 분리하여, 아래의 폰노이만 구조를 생각해낸 것이 아닌가 싶다. 
 
-![image1](/assets/img/posts/18/01.png)
+![명령어와 폰노이만 구조](/assets/img/posts/18/01.png)
 
 그러므로 명령어는 어떤 종류의 연산인지, 해당 연산에는 어떤 데이터가 필요한지 알아야한다. 따라서 **명령어 실행에 필요한 데이터**가 메모리의 어느 위치에 있는지 알아야할 것이다. 또한 **실행할 명령어**도 메모리의 어느 위치에 있는지도 필요할 것이다. 프로그램의 코드는 실행되면, 명령어가 되어 메모리에 올라가기 때문이다.
 
 이러한 프로그램의 실행 호름 상태(명령어와 데이터)를 어디에 위치하는지를 저장하는 것이 레지스터(Register)의 역할이다. 레지스터에는 일반적으로 PC(Program Counter), AC(Accumulator), MAR(Memory Addresss Reigser), IR(Intruction Register), MBR(Memory Buffer Register)가 있다. 
 
-![image2](/assets/img/posts/18/02.png)
+![명령어와 폰노이만 구조](/assets/img/posts/18/02.png)
 
 #### 명령어 구조
 
 명령어 구조를 살펴보자. 명령어(Instruction)은 크게 연산 코드(Operation Code, Opcode), 오퍼랜드(Operand), 주소 모드(Addressing Mode)로 이루어져있다. 
 
-![image3](/assets/img/posts/18/03.png)
+![명령어 구조](/assets/img/posts/18/03.png)
 
 - 연산 코드: LOAD, ADD 등 수행할 연산을 뜻한다.
 - 오퍼랜드: 연산을 수행할 대상(2, 3과 같은 숫자)이나 대상이 저장된 메모리나 레지스터의 주소이다.
@@ -57,7 +59,7 @@ Java로 작성한 프로그램의 독립성을 위해서는 JVM 역할이 필요
 
 명령어 집합 구조(ISA)에 따라 명령어를 어떻게 이해하고 수행해야하는지 다르기 때문에, **명령어를 해석하는 방식**도 달라질것이다. CPU 내부의 제어 장치(Control Unit)는 명령어를 해석하고 제어 신호를 보낸다. 그러므로 **명령어 집합 구조(ISA)에 따라 제어 장치도 다르게 설계한다는 것**을 의미한다. 
 
-![image4](/assets/img/posts/18/04.png)
+![명령어 차이에 따른 해석 방식의 차이](/assets/img/posts/18/04.png)
 
 #### 명령어 복잡성에 따른 파이프라인의 차이
 
@@ -65,11 +67,11 @@ Java로 작성한 프로그램의 독립성을 위해서는 JVM 역할이 필요
 
 명령어의 수행은 인출(Fetch) -> 해석(Decode) -> 실행(Excute) -> 저장(Write Back) 같은 과정으로 진행된다. 명령어 집합 구조(ISA) 따라서 각 단계(인출, 해석, 실행, 저장)의 수행 시간(클럭 주기)이 달라진다. 여러개의 명령어가 지체 없이 일괄 수행되는 것을 명령어 파이프라인(Pipeline)이라 한다. 
 
-![image5](/assets/img/posts/18/05.png)
+![명령어 복잡성에 따른 파이프라인의 차이](/assets/img/posts/18/05.png)
 
 명령어 집합 구조(ISA) 따라 **명령어의 길이와 연산의 복잡성**에 다르기 때문에, 명령어 파이프라인 과정도 최적화가 필요하다. 
 
-![image6](/assets/img/posts/18/06.png)
+![명령어 복잡성에 따른 파이프라인의 차이](/assets/img/posts/18/06.png)
 
 이렇게 명령어 집합 구조(ISA)에 맞게 레지스터 종류 및 개수와 레지스터와 메모리 접근 방식, 제어 장치의 명령어 해석 방식과 명령어 파이프라인 등을 고려하여 CPU 아키텍처를 설계해야한다.
 
@@ -122,7 +124,7 @@ RET               // Return
 
 이로써, 바이트 코드는 JVM에서 CPU 아키텍처의 명령어로 변환되어야 CPU에서 실행이 가능하다는 것을 알 수 있었다. 이제는 JVM의 Interpreter와 JIT Compiler가 어떻게 바이트 코드를 실행시키는지에 대해서 알아보자. 
 
-![image7](/assets/img/posts/18/07.png)
+![JVM과 CPU의 호환](/assets/img/posts/18/07.png)
 
 #### Interpreter
 

@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["exception rethrowing", "exception throwing", "method throws declaration"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/43/thumb.png
+description: "키워드 throw을 사용하여 프로그래머가 고의로 예외를 발생 시킨 후에 던질수 있다. throw란 키워드는 Error나 Exception 던져서 catch 한다는 의미이다. 그리고 Error와 Exception 클래스의 최상위 계층은 Throwable 클래스이다."
+image: /assets/img/posts/43/thumb.png
 ---
 
 ## 예외 던지기 (Exception Throwing)

@@ -85,3 +85,6 @@
 #sidebar > nav { min-height: 0; display: flex; flex-direction: column; }
 #sidebar .profile-wrapper { margin-bottom: 1rem; } /* 프로필과 분류 전체보기 사이를 좁게 */
 #sidebar .ctg-tree--sidebar > .ctg-all { font-size: 1.02rem; margin-bottom: 0.2rem; } /* 분류 전체보기 줄만 조금 더 크게 */
+
+/* front matter 의 image 는 구글 구조화 데이터, 공유 미리보기용. 글 위쪽 큰 이미지로는 보이지 않게 한다 */
+article div:has(> .preview-img), article div:has(> a > .preview-img) { display: none; }

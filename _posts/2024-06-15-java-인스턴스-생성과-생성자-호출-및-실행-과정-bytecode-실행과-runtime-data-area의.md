@@ -5,6 +5,8 @@ categories: ["Java", "JVM"]
 tags: ["Constructor", "instance", "local variable area", "runtime data are", "this"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/30/thumb.png
+description: "앞선, 1. 클래스 파일(.class)의 메모리 로드 과정 내용에 이어서 인스턴스(Instance) 생성과 생성자(Constructor) 호출 및 실행 과정을 다룰것이다. 생성자에 대한 내용은 Constructor에 설명되어있다. [[Java] 1."
+image: /assets/img/posts/30/thumb.png
 ---
 
 앞선, [1. 클래스 파일(.class)의 메모리 로드 과정](/posts/java-클래스-파일의-메모리-로드-과정-bytecode-실행과-runtime-data-area의-변화-1/) 내용에 이어서 인스턴스(Instance) 생성과 생성자(Constructor) 호출 및 실행 과정을 다룰것이다. 생성자에 대한 내용은 [Constructor](/posts/java-생성자-constructor/)에 설명되어있다.
@@ -32,7 +34,7 @@ SourceFile: "Main.java"
 
 이후에 인스턴스 변수를 초기화 하기 위해서, 생성자가 호출된다. 이를 수행하기 위해, 그전에 dup 명령어가 실행되어 Operand Stack의 top에 저장된 값인 인스턴스 참조 값(Instance reference value)을 duplicate하여서 push 된다. 
 
-![image1](/assets/img/posts/30/01.png)
+![Instance 생성](/assets/img/posts/30/01.png)
 
 ---
 
@@ -85,7 +87,7 @@ SourceFile: "AddExample.java"
 
 aload_0 명령어는 Local Variable Array의 0번 slot의 값을 Operand Stack에 로드하라는 명령어이다. 인스턴스 메서드에서의 this 참조 변수에 저장된 값(Value of this)은 Local Variable Array의 0번 slot에 자동으로 저장된다. 아 값을 Operand Stack에 로드하는 것이다. 
 
-![image2](/assets/img/posts/30/02.png)
+![생성된 인스턴스의 생성자 실행](/assets/img/posts/30/02.png)
 
 여러 지역 변수(local variable)에 저장된 값을 지역 변수 배열(Local Variable Array)의 각 슬롯(slot)에 저장된다. 이후 지역 변수 배열로부터 연산에 필요한 값을 피연산자 스택(Operand Stack)에 push하는 동작 방식이다.
 

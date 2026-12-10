@@ -3,6 +3,7 @@ title: "ORM(JPA)으로 RDB 관점을 흐리지 않고 개발하는 법"
 date: 2026-06-25 16:57:11 +0900
 categories: ["Database", "설계"]
 render_with_liquid: false
+description: "이 글은 \"ORM을 쓰되 관계형 DB의 관점을 잃지 말자\"는 생각을 JPA와 Spring 환경에 맞춰 정리한 내용이다. ORM(Object Relational Mapping)은 객체와 관계형 데이터베이스를 연결해 주는 기술이다."
 ---
 
 ## 개요

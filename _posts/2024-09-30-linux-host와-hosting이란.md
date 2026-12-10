@@ -5,6 +5,8 @@ categories: ["Linux"]
 tags: ["Hosting", "host", "localhost"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/84/thumb.png
+description: "에어비엔비에서 집주인을 host라 하고, 그 집에 잠시 상주 하는 사람을 guest라 부른다. 집주인은 집을 일정기간 빌려주어 사람들에게 서비스를 제공한다."
+image: /assets/img/posts/84/thumb.png
 ---
 
 ## Host와 Hosting
@@ -27,7 +29,7 @@ thumbnail: /assets/img/posts/84/thumb.png
 
 아래는 Linux(ubuntu) 서버의 host들을 조회한 결과이다. /etc/hosts 경로에 해당 파일이 존재한다. 
 
-![image1](/assets/img/posts/84/01.png)
+![OS에서 host 조회](/assets/img/posts/84/01.png)
 
 localhost와 ubuntutestserver 두 개의 hostname이 존재하는 것을 볼 수 있다. Host는 통신을 하기 위해 각 IP를 갖는 것을 볼 수 있다. localhost는 127.0.0.1를 갖는다.
 
@@ -39,11 +41,11 @@ ubuntutestserver은 내가 지정해준 호스트 서버의 이름이며, **원�
 
 아래의 그림은 ip addr 명령어로 ip 및 네트워크 정보들을 조회한 결과이다. 
 
-![image2](/assets/img/posts/84/02.png)
+![OS에서 host 조회](/assets/img/posts/84/02.png)
 
 localhost는 컴퓨터 네트워크에서 사용하는 loopback이란 이름의 이더넷(네트워크 인터페이스)의 주소를 갖는다. loopback은 OS가 **자기 자신에게 보내는 데이터를 처리하기 위한 물리 포트가 존재하지 않는 가상의 이더넷**이다. 만일 80 포트로 localhost에 대한 세션 연결시, 아래 그림 처럼 loopback을 형상화 시킨다. 
 
-![image3](/assets/img/posts/84/03.png)
+![OS에서 host 조회](/assets/img/posts/84/03.png)
 
 **따라서 해당 서버에서 localhost의 대한 네트워크 작업 요청시, 위의 그림처럼 네트워크 스택에서 Application layer에서 Ethernet의 계층인, Data link layer에 도달후에 다시 Application layer로 순회하기 때문에, loopback이라 부른다.**
 
@@ -80,7 +82,7 @@ server.listen(port, host, () => {
 
 이제 웹서버를 실행시켜. 리눅스에서 netstat(network statics) 명령어로 Listen 상태에 있는 모든 네트워크 소켓의 목록을 출력할수 있다. 
 
-![image4](/assets/img/posts/84/04.png)
+![Localhost 관점에서 웹서버 살펴보기](/assets/img/posts/84/04.png)
 
 127.0.0.1와 3000번 포트가 맵핑된 소켓이 Listen 상태이므로 정상 실행중이다.
 
@@ -92,7 +94,7 @@ server.listen(port, host, () => {
 
  /etc/hosts에 hosname과 ip가 맵핑된 파일이 존재한다.
 
-![image5](/assets/img/posts/84/05.png)
+![1. Hostname을 보는 방법](/assets/img/posts/84/05.png)
 
 아래의 명령어를 사용하면 현재 내 컴퓨터의 Hostname 을 볼 수 있다.
 

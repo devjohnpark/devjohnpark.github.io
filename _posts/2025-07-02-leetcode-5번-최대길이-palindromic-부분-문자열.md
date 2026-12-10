@@ -4,6 +4,7 @@ date: 2025-07-02 12:49:43 +0900
 categories: ["Coding Test", "String"]
 tags: ["LeetCode", "Palindromic", "String", "substring"]
 render_with_liquid: false
+description: "문제 링크: 문제를 나눠서 정의: 주어진 문자열의 substring 중에서 대칭되는 것중에서 가장 긴것 찾기 주어진 문자열에서 좌우 대칭되는 \bsubstring 찾기 좌우 대칭되는 substring 중에서 제일 긴 것 찾기 시간복잡도 파악: 1 <= s.length <…"
 ---
 
 문제 링크: <https://leetcode.com/problems/longest-palindromic-substring/description/>

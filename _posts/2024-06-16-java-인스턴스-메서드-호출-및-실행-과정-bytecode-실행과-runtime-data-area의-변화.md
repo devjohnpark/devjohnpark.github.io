@@ -5,6 +5,8 @@ categories: ["Java", "JVM"]
 tags: ["Resolution", "Runtime Data Area", "constant pool", "instance method", "pc register", "runtime constant pool", "string constant pool", "symbolic reference", "virtual method", "vtable"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/31/thumb.png
+description: "2. Instance 생성과 Constructor 호출 및 실행 과정 내용에 이어서 인스턴스 메서드(Instance Method) 호출 및 실행 과정을 다룰것이다. [[Java] 2."
+image: /assets/img/posts/31/thumb.png
 ---
 
 [2. Instance 생성과 Constructor 호출 및 실행 과정](/posts/java-인스턴스-생성과-생성자-호출-및-실행-과정-bytecode-실행과-runtime-data-area의/) 내용에 이어서 인스턴스 메서드(Instance Method) 호출 및 실행 과정을 다룰것이다.
@@ -44,7 +46,7 @@ iconst_5 는 정수 상수 값 5을 Operand Stack에 push하라는 명령어이�
 
 iconst_5 명령어에서 operand가 따로 없고 opcode에 상수 5가 포함되어 있다. 이는 5는 작은 정수라서 런타임 상수풀에 저장하지 않고, 컴파일러가 opcode에 정수를 저장하는 최적화를 하였다. 그리하여 JVM이 PC Register가 가리키던 바이트 코드 명령어을 읽고 Operand Stack에 5를 즉각 push한다. 반면에, 32768는 큰 값이기 때문에 Runtime Constant Pool 참조를 통하여 가져온다. 
 
-![image1](/assets/img/posts/31/01.png)
+![인스턴스 인자 값 로드](/assets/img/posts/31/01.png)
 
 정수, 부동 소수점의 상수 값(리터럴)은 심볼릭 참조를 하지 않고 모두 Runtime Constant Pool 내에 저장된다. 정수 리터럴과 다르게, 문자열 리터럴은 Runtime Constant Pool에서 심볼릭 참조를 통해 문자열 리터럴이 저장된 실제 주소로 resolution한다. 문자열 리터럴은 힙영역의 String Constant Pool에 해당 문자열 객체가 저장되어 있다.
 
@@ -128,7 +130,7 @@ a메서드가 처음 호출된 이후 부터는, 자식 클래스(child)에도 a
 
 자식 클래스의 vtable에는 해당 클래스에서 정의된 메서드 외, 오버라이드 되지 않은 상위 클래스들의 메서드와 오버라이드된 메서드의 주소가 저장된다. 
 
-![image2](/assets/img/posts/31/02.png)
+![인스턴스 메서드 호출](/assets/img/posts/31/02.png)
 
 이제 보다 자세하게 인스턴스 메서드가 어떻게 호출되는지 알아보자. invokevirtual #11 명령어가 수행되면 Run-time Constant Pool의 #11인덱스를 참조한다. 해당 인덱스를 참조하여 add메서드를 호출하기 위한 정보들을 알아내기 위해서이다.
 
@@ -165,7 +167,7 @@ Constant pool:
 
 만일, 심볼릭 참조를 하던 메서드가 상위 클래스의 메서드라면, 상위 클래스로 올라가며 동일한 클래스의 메서드를 찾을 때까지 반복적으로 수행된다. 일치하는 메서드를 찾으면, 인스턴스의 실제 클래스 타입에 해당하는 클래스 데이터의 vtable에 찾은 메서드의 주소를 저장한다. 
 
-![image3](/assets/img/posts/31/03.png)
+![인스턴스 메서드 호출](/assets/img/posts/31/03.png)
 
 vtable에는 해당 클래스의 메서드 뿐만 아니라, 상위 클래스의 모든 메서드를 상속을 받아서 메서드 코드의 위치를 저장한다. 이 저장 방식은 하위 클래스에 없는 가상의 메서드를 생성하고 상위 클래스의 메서드 코드 주소와 맵핑시시킨다. 그리하여 인스턴스 메서드를 호출하는 invokevirtual 명령어에서 virtual이란 의미는, virtual method라는 것을 의미하는 것이다.
 
@@ -173,11 +175,11 @@ vtable에는 아직 호출되지 않은 메서드의 주소값은 null로 초기
 
 인스턴스 메서드의 첫번째 호출 이후 부터는 인스턴스 메서드가 속한 실제 클래스 타입을 확인 후, vtable로 접근하여 포인터를 통해 즉시 메서드를 실행시킨다. 그리하여 상위 클래스로 올라가며 동일한 클래스의 메서드를 찾는 과정은 필요하지 않아, 메서드 호출 속도를 크게 증가시킨다. 
 
-![image4](/assets/img/posts/31/04.png)
+![인스턴스 메서드 호출](/assets/img/posts/31/04.png)
 
 이어서, add 메서드가 호출되면서 argument(5, 32768)를 parameter로 넘겨서 add 메서드의 스택 프레임의 Local Array Variable에 저장된다. 
 
-![image5](/assets/img/posts/31/05.png)
+![인스턴스 메서드 호출](/assets/img/posts/31/05.png)
 
 vtable에 add 메서드 코드가 저장된 메모리 주소를 저장했으므로, 다음 호출부터는 vtable에서 즉시 호출이 가능하다. 이제 해당 포인터를 사용하여 add 메서드를 호출한다.
 
@@ -202,7 +204,7 @@ public int add(int, int);
 
 메서드 호출시 전달 받은 argument(5, 32768)를 parameter로 넘겨받아 Local Array Variable에 저장된다. iload_1와 iload_2를 통하여, Local Array Variable 1, 2번 slot에 저장된 5와 32768를 Operand Stack에 로드한다. 그리고 iadd 명령어를 통해 Operand Stack에 로드된 5와 32768를 pop하면서 더한 값(32773)을 반환한다. 
 
-![image6](/assets/img/posts/31/06.png)
+![Instance Method 실행](/assets/img/posts/31/06.png)
 
 ---
 
@@ -222,7 +224,7 @@ public int add(int, int);
         line 7: 0
 ```
 
-![image7](/assets/img/posts/31/07.png)
+![반환값 전달과 메서드 복귀](/assets/img/posts/31/07.png)
 
 istore_2 명령어에 의하여 Operand Stack에서 top이 가리키는 값(32773)이 pop되어 Local Variable Array의 2번 slot에 저장된다.
 
@@ -239,7 +241,7 @@ istore_2 명령어에 의하여 Operand Stack에서 top이 가리키는 값(3277
 SourceFile: "Main.java"
 ```
 
-![image8](/assets/img/posts/31/08.png)
+![반환값 전달과 메서드 복귀](/assets/img/posts/31/08.png)
 
 이후, return 명령어가 실행되면 main 메서드 스택에 제거되고 프로그램이 종료된다.
 

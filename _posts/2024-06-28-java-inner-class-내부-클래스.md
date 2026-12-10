@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Anonymous class", "instance class", "local class", "static class"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/39/thumb.png
+description: "내부 클래스는 클래스 내부에 선언된다는 점을 제외하고는 일반적인 클래스와 다르지 않다. 내부 클래스는 사용 빈도가 높지 않아서 내부 클래스의 기본 원리와 특징을 이해하는 정도면 충분할 것이다."
+image: /assets/img/posts/39/thumb.png
 ---
 
 ## 내부 클래스란?

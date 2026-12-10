@@ -5,6 +5,8 @@ categories: ["Spring"]
 tags: ["EntityManager", "Java Reflection", "annotation", "dynamic proxy", "jpa", "proxy pattern", "spring", "transaction"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/70/thumb.png
+description: "JDK Dynamic Proxy로 EntityManager 생명주기 자동 관리 원리 구현에서 프록시 객체를 통해 EntityManager 인터페이스의 메서드가 호출될때마다, 런타임에 EntityManager 구현체를 지연 생성 후 메서드 호출이 가능하도록 구현하였다."
+image: /assets/img/posts/70/thumb.png
 ---
 
 [JDK Dynamic Proxy로 EntityManager 생명주기 자동 관리 원리 구현](/posts/spring-jdk-dynamic-proxy로-entitymanager-생명주기-자동-관리-원리-구현/)에서 프록시 객체를 통해 EntityManager 인터페이스의 메서드가 호출될때마다, 런타임에 EntityManager 구현체를 지연 생성 후 메서드 호출이 가능하도록 구현하였다.
@@ -185,7 +187,7 @@ public class MemberController {
 
 MemberController 클래스의 생성자로부터 주입된 MemberService 객체의 타입을 출력해보면, MemberService$$SpringCGLIB$$0을 출력되는 것을 확인할 수 있다. 이는 CGLIB을 사용하여 동적으로 생성된 프록시 객체이다.
 
-![image1](/assets/img/posts/70/01.png)
+![클래스 기반의 CGLIB](/assets/img/posts/70/01.png)
 
 #### CGLIB를 사용한 프록시 패턴
 
@@ -225,7 +227,7 @@ public class Enhancer extends AbstractClassGenerator {
 
 이로써, 서브 클래싱된 프록시 객체는 부모 클래스의 타입으로 참조할수 있게된다. 이 프록시 객체는 클라이언트(Client)로부터의 실제 객체(Real Subject Action)의 접근을 대신해서 실제 객체의 메서드 호출 전후(Pre-Action/Pos-Action)로 로직을 수행할수 있다. 
 
-![image2](/assets/img/posts/70/02.png)
+![CGLIB를 사용한 프록시 패턴](/assets/img/posts/70/02.png)
 
 **프록시 객체를 통해, 실제 객체의 DB 접근 메서드 호출 전에 트랜잭션을 시작하고, 실제 객체의 DB 접근 메서드 실행 이후에 트랜잭션을 커밋할 수 있다. 이를 통해, 트랜잭션 스코프 설정과 트랜잭션 처리(시작, 커밋, 롤백)가 자동으로 가능해진다.**
 
@@ -235,13 +237,13 @@ public class Enhancer extends AbstractClassGenerator {
 
 JDK Dynamic Proxy와 마찬가지로 CGLIB를 사용한 프록시 패턴에도 java의 reflection을 사용해야한다. 런타임에 프록시 객체로 메서드를 호출 하면 메서드의 메타데이터를 통해 실제 객체의 메서드를 호출해야하기 때문이다. 
 
-![image3](/assets/img/posts/70/03.png)
+![Reflection](/assets/img/posts/70/03.png)
 
 #### MethodInterceptor
 
 CGLIB을 통해 생성한 프록시 객체에서 실제 객체의 메서드 호출을 런타임에 결정하기 위해, 프록시 객체는 MethodInterceptor 인터페이스를 구현한 객체가 필요하다. 그러므로 프록시 객체를 생성할때, MethodInterceptor 구현체를 주입해주어야한다. 
 
-![image4](/assets/img/posts/70/04.png)
+![MethodInterceptor](/assets/img/posts/70/04.png)
 
 MethodInterceptor 구현체에서 넘겨받은 Method 객체로, java의 reflection을 통해 실제 객체의 메서드를 호출할수 있다. 이 객체에는 메서드에 대한 메타데이터가 저장되어 있기 때문이다.
 
@@ -277,7 +279,7 @@ Exception in thread "main" java.lang.ExceptionInInitializerError at proxy.dynami
 
 이 옵션은 java.lang 패키지를 모든 이름 없는 외부 모듈에 대해 열어주겠다는 뜻이다. CGLIB을 사용하는 클래스에서 위의 JVM 옵션을 추가한다. 
 
-![image5](/assets/img/posts/70/05.png)
+![CGLIB 라이브러리 가져오기](/assets/img/posts/70/05.png)
 
 IntelliJ 상단바 -> Run -> Edit Configurations -> Modify options -> Add VM options -> 위의 JVM 옵션을 추가한다.
 

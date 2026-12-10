@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Variable", "primitive type"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/7/thumb.png
+description: "수학에서 변수는 변하는 수이지만, 프로그래밍에서는 데이터을 저장할 수 있는 메모리 공간이고 데이터는 변경이 가능하다. 하나의 변수에 단 하나의 값만 저장이 가능하므로, 새로운 값을 저장하면 기존의 값을 없어진다."
+image: /assets/img/posts/7/thumb.png
 ---
 
 ## 변수(Variable)란?

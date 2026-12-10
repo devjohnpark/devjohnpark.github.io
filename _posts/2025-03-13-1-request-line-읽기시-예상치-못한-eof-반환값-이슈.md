@@ -5,6 +5,8 @@ categories: ["Dochi WAS 구조와 성능 개선", "5. HTTP부터 TCP까지 문�
 tags: ["http", "socket", "tcp", "tcp 4 way handshake"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/92/thumb.png
+description: "SocketInputStream이 주입된 BufferedReader의 readLine() 메서드로 HTTP/.1.1 요청 메세지의 첫줄인 request line을 읽었을때 null값이 발생했다. null값이 왜 오는지 대해 Java API에서 유추해보았다."
+image: /assets/img/posts/92/thumb.png
 ---
 
 ## HTTP/1.1 Request line 읽기시, 예상치못한 EOF 반환값 발생
@@ -40,7 +42,7 @@ null값이 왜 오는지 대해 Java API에서 유추해보았다. 다음은 rea
 
 TCP 통신에서 연결 종료는 4-way handshake를 통해 이루어진다. 먼저, 패킷을 캡처해서 분석하기전에 애플리케이션단의 동작과 함께 매칭시켜서 4-way handshake 과정을 정리해보았다. (참고: <http://www.tcpipguide.com/free/t_TCPConnectionEstablishmentProcessTheThreeWayHandsh-4.htm>)
 
-![image1](/assets/img/posts/92/01.png)
+![1. 발생한 문제의 경로 파악](/assets/img/posts/92/01.png)
 
 다음은 TCP 4-way handshake에서 서버 위주로 정리한 것이다.
 
@@ -95,12 +97,12 @@ public HttpRequest(InputStream in) {
 
 - Client -> FIN -> Server
 - Server -> ACK -> Client  
-  ![image2](/assets/img/posts/92/02.png)
+  ![2. 애플리케이션에서의 로깅과 TCP 패킷 캡처로 검증: 클라이언트의 연결 끊기](/assets/img/posts/92/02.png)
 
 **13:20:27**
 
 - Server -> FIN -> Client  
-  ![image3](/assets/img/posts/92/03.png)
+  ![2. 애플리케이션에서의 로깅과 TCP 패킷 캡처로 검증: 클라이언트의 연결 끊기](/assets/img/posts/92/03.png)
 
 ### 3. 비교 검증: 서버에서 먼저 연결 끊기
 
@@ -115,7 +117,7 @@ Connection: keep-alive
 
 결과적으로 클라이언트 요청에 대한 응답을 보내고 서버가 먼저 TCP 연결을 끊도록 시도했다. 이는 클라이언트의 요청에 대해 응답 이후에 클라이언트가 연결을 끊는 요청을 보내지 않아서 한번더 read()메서드를 호출되지않게된다. 따라서 한번더 request line을 읽어들이지 않아서 null값 또한 발생하지 않았다.
 
-![image4](/assets/img/posts/92/04.png)
+![3. 비교 검증: 서버에서 먼저 연결 끊기](/assets/img/posts/92/04.png)
 
 ### 4. 결론: request line을 읽을때 소켓의 파일 디스크립터가 EOF 상태이면, 소켓 닫기
 

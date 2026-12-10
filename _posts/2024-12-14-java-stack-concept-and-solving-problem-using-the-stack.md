@@ -5,6 +5,8 @@ categories: ["Data Structure"]
 tags: ["data structure"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/91/thumb.png
+description: "A stack data structure is much like an actual stack of plates. The last plate you put on top of plates. That's going to be the first one you removed."
+image: /assets/img/posts/91/thumb.png
 ---
 
 ## Stack
@@ -13,12 +15,12 @@ thumbnail: /assets/img/posts/91/thumb.png
 
 A stack data structure is much like an actual stack of plates.
 
-![image1](/assets/img/posts/91/01.png)
+![What is Stack?](/assets/img/posts/91/01.png)
 
 The last plate you put on top of plates. That's going to be the first one you removed.  
 So the stack called LIFO(Last In First Out) data structure. 
 
-![image2](/assets/img/posts/91/02.png)
+![What is Stack?](/assets/img/posts/91/02.png)
 
 So the stack called LIFO(Last In First Out) data structure. The stack is linear data structures in that add element then another element sequentially. It has flexible size so it don’t need to allocate a fixed size like 50 initially. Also it can shrink it down when remove element.
 
@@ -194,7 +196,7 @@ class StackTest {
 
 Here is an example of how a human might intuitively determine whether parentheses are balanced:
 
-![image3](/assets/img/posts/91/03.png)
+![2. Intuitive Understanding of the Problem](/assets/img/posts/91/03.png)
 
 **As shown, balanced parentheses occur when each pair of parentheses matches correctly.** Initially, we rely on intuition to predict the output based on the input. This intuitive approach is often the fastest way for humans to grasp a problem.
 
@@ -207,7 +209,7 @@ To do this, we can create a data structure to hold opening brackets. Then, as we
 - Store opening brackets.
 - Compare closing brackets with the most recently stored opening bracket to see if they form a pair. If so, remove the opening bracket.
 
-![image4](/assets/img/posts/91/04.png)
+![3. Transitioning from Intuitive to Logical Problem-Solving](/assets/img/posts/91/04.png)
 
 At the end of the string, if all stored opening brackets are removed, the parentheses are balanced.
 

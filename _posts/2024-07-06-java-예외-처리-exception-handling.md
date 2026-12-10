@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["AutoCloseable", "Try-catch-finally", "try-with-resources"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/42/thumb.png
+description: "프로그램에서 실행 도중 발생하는 예외는 프로그래머가 사전에 처리해주어야한다. 예외 처리(exception handling)란, 프로그램 실행 시 발생할 수 있는 예기치 못한 예외의 발생에 대비한 코드를 작성하는 것이다."
+image: /assets/img/posts/42/thumb.png
 ---
 
 ## 예외 처리 유무에 따른 프로그램 실행 상태

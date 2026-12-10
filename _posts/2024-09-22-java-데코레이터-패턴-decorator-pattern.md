@@ -5,6 +5,8 @@ categories: ["Design Pattern"]
 tags: ["Compression", "Decorator pattern", "ENCRYPT", "I/O Stream"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/83/thumb.png
+description: "데코레이터 패턴(Decorator Pattern)은 객체의 기존 코드를 수정하지 않고 확장하면서 기능을 동적으로 추가하고 싶을 때 쓰는 디자인 패턴이다. 이 패턴은 상속을 사용하는 대신 객체를 \"감싸는\" 방식으로, 기존 객체의 기능을 더 유연하게 확장할 수 있다."
+image: /assets/img/posts/83/thumb.png
 ---
 
 ## 데코레이터 패턴이란?
@@ -152,7 +154,7 @@ Compressed Message: Hello,World!
 
 #### 구조
 
-![image1](/assets/img/posts/83/01.png)
+![구조](/assets/img/posts/83/01.png)
 
 1. **Component 인터페이스/추상 클래스**: 보통 인터페이스로, 기본 기능을 나타내며, 기본 객체와 데코레이터는 해당 인터페이스를 구현해야 한다.
    - 예: Message 인터페이스

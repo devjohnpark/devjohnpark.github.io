@@ -4,6 +4,7 @@ date: 2025-07-23 13:15:35 +0900
 categories: ["Coding Test", "LinkedList"]
 tags: ["LinkedList", "Stack", "two pointer"]
 render_with_liquid: false
+description: "문제 링크: 문제: 마지막 노드로부터 n번째 노드를 삭제하고 head를 반환해라. 시간복잡도 파악: 연결리스트의 입력 크기가 30이라서 O(\bN) 이내어야한다."
 ---
 
 #### 1. 문제 파악

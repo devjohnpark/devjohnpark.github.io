@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["overloading"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/26/thumb.png
+description: "하나의 클래스 내에 메서드 이름이 같아도, 매개 변수가 다르면 메서드를 구별할수 있다. 컴파일러(Compiler)는 메서드를 호출할때, 메서드 이름과 매개변수로 분류하기 때문이다."
+image: /assets/img/posts/26/thumb.png
 ---
 
 ## 오버로딩의 개념과 예제

@@ -35,13 +35,16 @@ jobs:
           # If using the 'assets' git submodule from Chirpy Starter, uncomment above
           # (See: https://github.com/cotes2020/chirpy-starter/tree/main/assets)
 
-      # 새 글 정리: '# 제목'을 title로, 올린 시각을 date로 넣고 파일 이름을 날짜-제목.md로 바꾼다(tools/prepare_posts.py).
-      # 이어서 외부 이미지를 assets/img/posts/<글 파일 이름>/에 받아 경로를 바꾸고, mermaid 블록이 있으면 켠다(tools/localize_images.py).
+      # 새 글 자동 정리 (이미 정리된 글은 건드리지 않는다)
+      # 1) tools/localize_images.py: 외부 이미지를 저장소로 받아 경로를 바꾸고, mermaid 블록이 있으면 켠다
+      # 2) tools/prepare_posts.py: '# 제목'을 title로, 올린 시각을 date로, 파일 이름을 날짜-제목.md로, 새 카테고리를 트리에 추가
+      # 3) tools/seo_posts.py: 설명문(description), 대표 이미지(image/thumbnail), 이미지 대체 텍스트를 채운다
       # 바뀐 것은 커밋한다. GITHUB_TOKEN 으로 한 push 는 이 워크플로를 다시 실행하지 않는다.
       - name: Prepare new posts
         run: |
-          python3 tools/prepare_posts.py
           python3 tools/localize_images.py || echo "::warning::일부 외부 이미지를 내려받지 못했습니다. 그 이미지는 원래 주소로 남습니다"
+          python3 tools/prepare_posts.py
+          python3 tools/seo_posts.py --new-only
           if [ -n "$(git status --porcelain _posts assets/img/posts _data/category_tree.yml)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

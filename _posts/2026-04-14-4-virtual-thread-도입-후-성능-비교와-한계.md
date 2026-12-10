@@ -4,6 +4,8 @@ date: 2026-04-14 16:15:13 +0900
 categories: ["Dochi WAS 구조와 성능 개선", "2. 스레드 풀과 IO 모델 개선"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/159/thumb.png
+description: "3. Blocking 병목 해소에서 BIO 모델 WAS의 동접자 증가에도 커널 스레드 풀의 확장없이 요청순으로 처리하기위해서 Virtual Thread를 도입하였다. 다음은 1."
+image: /assets/img/posts/159/thumb.png
 ---
 
 ## 1. 개요
@@ -16,9 +18,9 @@ thumbnail: /assets/img/posts/159/thumb.png
 
 Blocking I/O가 발생해도 커널 스레드가 blocking 되지않도록 Virtual Thread를 도입하였다. 그 결과 클라이언트 연결 수가 늘어도 P99 latency의 그래프 기울기는 수평이고 531ms까지 낮아져서 약 6.95배 대폭 향상되었다.
 
-![image1](/assets/img/posts/159/01.png)
+![2. Virtual Thread 도입 후 성능 비교](/assets/img/posts/159/01.png)
 
-![image2](/assets/img/posts/159/02.png)
+![2. Virtual Thread 도입 후 성능 비교](/assets/img/posts/159/02.png)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -35,7 +37,7 @@ Blocking I/O가 발생해도 커널 스레드가 blocking 되지않도록 Virtua
 
 그러나 위에서 Virtual Thread를 도입한 Dochi WAS는 꼬리 응답 지연 최대값(Max)이 많이 튀고 20000ms 이내이다. 처음 약 5분 동안(08:00 - 08:04)은 동접자수가 3000명까지 증가됨에따라 MAX값도 높아졌다. 이후 동일한 동접자수인 구간(08:04 - 08:08)에서는 MAX가 낮아지고 동접자 연결 해제 구간(08:08-08:09)에서는 높아졌다. 반면에 NIO 모델인 Tomcat은 시간에 따른 응답 시간 백분위 그래프에서 MAX 값이 튀지 않고 3500ms 이내이다.
 
-![image3](/assets/img/posts/159/03.png)
+![3. Thread Per Connection 모델에서 Virtual Thread의 한계](/assets/img/posts/159/03.png)
 
 이를 보아 연결 수가 증가될때 가상 스레드의 생성과 실행 시점에서 병목이 발생할것이라 판단하였다. 따라서 다음 **두가지** 영역에서 응답 지연이 발생할것이라고 판단했다.
 
@@ -48,11 +50,11 @@ Virtual Thread 생성 후 소멸로 인한 GC를 측정하기 위해서 VisualVM
 
 #### Dochi WAS
 
-![image4](/assets/img/posts/159/04.png)
+![Dochi WAS](/assets/img/posts/159/04.png)
 
 #### Tomcat
 
-![image5](/assets/img/posts/159/05.png)
+![Tomcat](/assets/img/posts/159/05.png)
 
 #### 결론
 

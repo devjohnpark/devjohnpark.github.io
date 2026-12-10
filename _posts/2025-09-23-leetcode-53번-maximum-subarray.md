@@ -4,6 +4,7 @@ date: 2025-09-23 10:54:53 +0900
 categories: ["Coding Test", "Greedy"]
 tags: ["Dynamic Programming", "Greedy"]
 render_with_liquid: false
+description: "문제 링크: 문제 정의: 배열 요소의 총합이 제일큰 subarray의 총합을 구해라. 시간복잡도: 입력크기가 10^5 이기 때문에 시간복잡도는 O(nlogn)이햐여야한다. 처음에 subarray에서 최대값을 구하는 문제라 슬라이딩 윈도우로 접근했다."
 ---
 
 ## 1. 문제 파악

@@ -5,6 +5,8 @@ categories: ["Design Pattern"]
 tags: ["Template method pattern"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/63/thumb.png
+description: "템플릿이란, 정해진 폼 혹은 틀이란 뜻이다. 템플릿 메서드 패턴은 반복적인 로직을 제거하기 위해, 중복된 로직(알고리즘)을 템플릿화 시켜서 템플릿 클래스로 만든다. 그리하여 이 템플릿 클래스만 사용하면 중복을 제거할 수 있도록하는 것이다."
+image: /assets/img/posts/63/thumb.png
 ---
 
 ## 템플릿과 템플릿 메서드 패턴
@@ -68,7 +70,7 @@ class CardPaymentOrder extends OrderProcessTemplate {
 
 **이처럼 템플릿 메서드 패턴은 알고리즘의 변하지 않는 부분(template method)을 상위 클래스(추상 클래스)에 두고, 변할 수 있는 부분(protected abstract method)을 각 서브클래스에서 구현함으로써 중복코드를 제거하면서 유연성을 높이도록하는 패턴이다.**
 
-![image1](/assets/img/posts/63/01.png)
+![템플릿 메서드 패턴의 예제](/assets/img/posts/63/01.png)
 
 ---
 

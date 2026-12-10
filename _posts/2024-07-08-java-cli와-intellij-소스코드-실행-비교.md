@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["IntelliJ", "JAVA API", "JAVA_HOME", "JDK", "build tool", "classfile", "classpath", "gradle"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/45/thumb.png
+description: "Java 소스코드를 작성하고 실행하기 위해서는 특정 경로에 컴파일된 클래스 파일을 저장하고, 클래스 파일을 올바르게 참조하여 실행하도록 클래스 경로(CLASSPATH)를 설정한다."
+image: /assets/img/posts/45/thumb.png
 ---
 
 Java 소스코드를 작성하고 실행하기 위해서는 특정 경로에 컴파일된 클래스 파일을 저장하고, 클래스 파일을 올바르게 참조하여 실행하도록 클래스 경로(CLASSPATH)를 설정한다. 이 글에서는 CLI(Command Line Interface) 환경에서 소스코드를 컴파일하고 실행하는 방법과 IntelliJ IDEA와 같은 통합 개발 환경(IDE)에서 소스코드 실행 버튼만 누르면, 어떻게 자동으로 실행되는지에 대해 설명한다.
@@ -67,7 +69,7 @@ CLASSPATH에 **패키지의 루트 디렉터리 경로**와 **라이브러리 �
 
 Java 8까지는 Java API인 표준 라이브러리 클래스 rt.jar 파일로 압축되어 제공되었다. 그러나 Java 9부터 모듈 시스템이 도입되어서 여러 모듈로 나뉘어 관리되며, 모듈은 .jmod 형식으로 제공된다. 이 모듈들은 JAVA_HOME/jmods 디렉터리에 모듈화되어 포함된다. 
 
-![image1](/assets/img/posts/45/01.png)
+![클래스 경로(CLASSPATH) 지정](/assets/img/posts/45/01.png)
 
 아래는 리눅스에서 설정하는 환경변수이다.
 
@@ -136,7 +138,7 @@ IntelliJ IDEA는 프로젝트의 설정에 따라서 빌드 툴이자 빌드 시
 
 Settinggs > Build, Execution, Deployment에 들어가면, 어떠한 빌드 시스템으로 빌드할지 선택할 수 있다.
 
-![image2](/assets/img/posts/45/02.png)
+![4. Class Path 설정](/assets/img/posts/45/02.png)
 
 IntelliJ IDEA 빌드 시스템을 사용하면, 자동화된 CLASSPATH 설정은 개발자가 복잡한 CLASSPATH 설정을 수동으로 할 필요 없이 빠르게 개발에 집중할 수 있도록 도와준다. 따라서, 대부분의 경우 IntelliJ IDEA가 자동으로 설정하는 CLASSPATH를 사용하면 된다.
 
@@ -148,11 +150,11 @@ File > Project Structure > Platform Settings > SDKs 으로 들어가면, JDK 디
 
 **Sourcepath**
 
-![image3](/assets/img/posts/45/03.png)
+![4. Class Path 설정](/assets/img/posts/45/03.png)
 
 **Classpath**
 
-![image4](/assets/img/posts/45/04.png)
+![4. Class Path 설정](/assets/img/posts/45/04.png)
 
 #### 5. 실행할 클래스
 

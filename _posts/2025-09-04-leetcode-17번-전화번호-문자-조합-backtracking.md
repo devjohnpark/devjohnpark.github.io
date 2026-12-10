@@ -4,6 +4,7 @@ date: 2025-09-04 10:29:37 +0900
 categories: ["Coding Test", "Exhaustive search"]
 tags: ["Backtracking", "dfs", "graph"]
 render_with_liquid: false
+description: "문제 링크: 문제 정의: 주어진 문자열 digits의 문자와 매칭되는 String 문자열을 digits의 길이만큼 조합한 문자열을 반환해라."
 ---
 
 ## 1. 문제 파악

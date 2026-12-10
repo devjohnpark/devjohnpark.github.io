@@ -5,6 +5,8 @@ categories: ["Design Pattern"]
 tags: ["DI(Dependency Injection)", "ioc(inversion of control)", "proxy pattern"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/51/thumb.png
+description: "DI(Dependency Injection)와 IoC(Inversion of Control) 글에 이어서, 프록시 패턴(proxy pattern)에 대해서 설명하려고한다. 아래의 프록시 패턴의 코드 예제는 이 링크에 이어서 작성을 한다."
+image: /assets/img/posts/51/thumb.png
 ---
 
 [DI(Dependency Injection)와 IoC(Inversion of Control)](/posts/java-didependency-injection와-iocinversion-of-control/) 글에 이어서, 프록시 패턴(proxy pattern)에 대해서 설명하려고한다. 아래의 프록시 패턴의 코드 예제는 이 링크에 이어서 작성을 한다.
@@ -19,7 +21,7 @@ thumbnail: /assets/img/posts/51/thumb.png
 
 기존의 객체들의 의존성 관계 구조는 이랬다. 
 
-![image1](/assets/img/posts/51/01.png)
+![프록시 패턴 적용 예제](/assets/img/posts/51/01.png)
 
 만일, 각 Authenticator에서 IAuthenticator 인터페이스에서 정의한 authenticate 메서드의 실행시간을 측정하고 싶다면 어떻게 해야할까?
 
@@ -121,13 +123,13 @@ public class Client {
 
 이로써, 객체들의 의존성 관계도는 AuthenticatorProxy가 IAuthenticator의 추상 메서드 구현으로 인해 의존성이 역전된 상태이고, AuthenticatorProxy는 생성자의 매개변수로 IAuthenticator 타입의 객체인 Authenticator(AppleAuthenticator, FacebookAuthticator, GoogleAuthenticator )를 참조한다. 
 
-![image2](/assets/img/posts/51/02.png)
+![프록시 패턴 적용 예제](/assets/img/posts/51/02.png)
 
 이로써, 예제에서는 Authenticator의 메서드 실행 시간을 측정 작업을 여러 객체에 한번에 적용하기 위해서 AuthenticatorProxy 클래스를 추가하였다.
 
 **이러한 방식을 프록시 패턴(Proxy Pattern)이라 하며, 실제 객체(RealSubject)와 동일한 인터페이스(Subject)를 구현하여 실제 객체에 대한 접근을 제어하거나 추가적인 기능을 제공하기 위해 대리 객체(Proxy)를 사용하는 패턴이다.** 
 
-![image3](/assets/img/posts/51/03.png)
+![프록시 패턴 적용 예제](/assets/img/posts/51/03.png)
 
 여기서는 실제 객체는 여러 Authenticator들이고, 실제 객체와 동일한 인터페이스는 IAuthenticator, 대리 객체는 AuthenticatorProxy이며, 메서드 실행 시간 측정 작업기능을 추가하였다.
 
@@ -137,7 +139,7 @@ public class Client {
 
 위의 그림을 좀 더 구체적으로 표현하면 다음과 같다. 
 
-![image4](/assets/img/posts/51/04.png)
+![프록시 패턴 일반화](/assets/img/posts/51/04.png)
 
 **위의 그림처럼 프록시(Proxy)가 클라이언트(Client)로부터의 실제 객체(Real Subject)의 접근을 대신해서 실제 객체의 메서드 호출 전후(Pre/Pos)로 로직을 수행할수 있다.**
 

@@ -5,6 +5,8 @@ categories: ["Spring"]
 tags: ["Spring Boot", "Spring Web", "Thymeleaf", "Tomcat", "gradle", "jarlauncher", "spring", "spring initializr"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/47/thumb.png
+description: "먼저, Spring Boot 프로젝트를 생성전에 java를 설치해줘야한다. Spring initializr은 spring boot 프로젝트를 생성하는 웹 기반 도구이다. 해당 사이트 주소이다."
+image: /assets/img/posts/47/thumb.png
 ---
 
 ## Spring Boot 프로젝트 생성
@@ -13,7 +15,7 @@ thumbnail: /assets/img/posts/47/thumb.png
 
 Spring initializr은 spring boot 프로젝트를 생성하는 웹 기반 도구이다. 해당 사이트 주소이다. <https://start.spring.io/> 
 
-![image1](/assets/img/posts/47/01.png)
+![Spring Boot 프로젝트 생성](/assets/img/posts/47/01.png)
 
 옛날에는 spring 프로젝트를 밑바닥부터 만들었지만, 현재는 spring boot로 프로젝트를 생성한다. 그리고 Spring Initiallizer로 프로젝트를 생성하면 해당 프로젝트에 gradle이 자동으로 설치되지만, 원래는 수동으로 해줘야했었다.
 
@@ -46,7 +48,7 @@ Spring initializr은 spring boot 프로젝트를 생성하는 웹 기반 도구�
 
 다음은 빌드된 spring 프로젝트의 디렉터리 구조이다. 
 
-![image2](/assets/img/posts/47/02.png)
+![Spring Boot 프로젝트 디렉터리 구조](/assets/img/posts/47/02.png)
 
 - **.idea**: intellij IDEA의 설정 파일
 - **src** (source code)
@@ -76,11 +78,11 @@ Spring initializr은 spring boot 프로젝트를 생성하는 웹 기반 도구�
 
 과거에는 tomcat WAS(Web Application Server)를 설치하여, java 코드를 넣는 방식으로 하여서 웹서버와 라이브러리와 완전히 분리된 방식이었다. 그리나 현재는 소스 라이브러리(spring-boot-starter-web)에서 tomcat을 embed되어있어서, spring boot 애플리케이션을 실행만하여도 웹서버가 실행된다. 
 
-![image3](/assets/img/posts/47/03.png)
+![Spring Boot Library](/assets/img/posts/47/03.png)
 
 spring-boot-starter 라이브러리를 가져오면, 의존성에 의하여 logging 라이브러리인 logback와 slf4까지 땡겨온다. println을 쓰는 것이 아닌, 로그를 저장하고 관리하기 위하여 해당 라이브러리들을 쓴다. 
 
-![image4](/assets/img/posts/47/04.png)
+![Spring Boot Library](/assets/img/posts/47/04.png)
 
 #### Test Library
 
@@ -90,7 +92,7 @@ spring-boot-starter 라이브러리를 가져오면, 의존성에 의하여 logg
   - assertj: 테스트 코드를 좀 더 편하게 작성하게 도와주는 라이브러리
   - spring-test: spring 통합 테스트 (integration test) 지원
 
-![image5](/assets/img/posts/47/05.png)
+![Test Library](/assets/img/posts/47/05.png)
 
 ---
 
@@ -114,11 +116,11 @@ public class HelloApplication {
 
 Tomcat started on port 8080 (http) with context path '/'을 보면, tomcat이 실행되면서 8080 port 열리고 웹서버 실행되는 것을 확인할 수 있다. 
 
-![image6](/assets/img/posts/47/06.png)
+![IDE에서 Spring Boot로 웹 서버 실행](/assets/img/posts/47/06.png)
 
 현재 로컬(컴퓨터)에서 웹 서비스를 제공하는 호스트 역할을 하므로, 브라우저에서 통해 [http://localhost:8080으로](http://localhost:8080%EC%9C%BC%EB%A1%9C/) 접속하여 웹 서버가 실행되고 있는지 확인이 가능하다. 
 
-![image7](/assets/img/posts/47/07.png)
+![IDE에서 Spring Boot로 웹 서버 실행](/assets/img/posts/47/07.png)
 
 ---
 
@@ -146,7 +148,7 @@ java 프로그램은 자바 애플리케이션을 실행하기 위해 자바 가
 
 JVM이 JAR 파일을 열고 META-INF/MANIFEST.MF 파일을 읽어서, JAR 파일에서 실행해야 할 클래스를 결정한다. 
 
-![image8](/assets/img/posts/47/08.png)
+![1. META-INF/MANIFEST.MF 파일에서 실행할 클래스 결정](/assets/img/posts/47/08.png)
 
 #### 2. JarLauncher 클래스 로드
 
@@ -160,7 +162,7 @@ JarLauncher는 META-INF/MANIFEST.MF 파일에서 Start-Class 속성에 지정된
 
 JarLauncher는 com.hello_spring.hello_spring.HelloSpringApplication 클래스의 main 메서드를 실행하여, Spring Boot 애플리케이션이 시작되면서 Spring Web에 내장된 tomcat 웹 서버를 로드하고 실행시킨다.
 
-![image9](/assets/img/posts/47/09.png)
+![4. 메인 메서드 실행](/assets/img/posts/47/09.png)
 
 ---
 
@@ -170,7 +172,7 @@ VMWare 가상 머신을 띄어놓고 우분투 서버를 설치 후에 temurin-2
 
 로컬에서 우분투 서버의 /usr/local/src 경로에 hello-spring-0.0.1-SNAPSHOT.jar 파일을 전송하였다. 
 
-![image10](/assets/img/posts/47/10.png)
+![가상 머신 띄워서 웹 서버 실행하기](/assets/img/posts/47/10.png)
 
 간단하게 로컬에서 SCP (Secure Copy Protocol)을 통하여 원격 컴퓨터(서버)에 파일을 전송할 수 있다. SCP는 파일을 원격 호스트 간에 안전하게 전송하기 위해 SSH(Secure Shell)를 사용하는 네트워크 프로토콜이다.
 
@@ -186,11 +188,11 @@ hello-spring-0.0.1-SNAPSHOT.jar 파일을 실행만시키면 배포된다. 그�
 java -jar hello-spring-0.0.1-SNAPSHOT.jar
 ```
 
-![image11](/assets/img/posts/47/11.png)
+![가상 머신 띄워서 웹 서버 실행하기](/assets/img/posts/47/11.png)
 
 `http://[ip]:8080`으로 접속하여 웹서버 정삭 작동 확인 
 
-![image12](/assets/img/posts/47/12.png)
+![가상 머신 띄워서 웹 서버 실행하기](/assets/img/posts/47/12.png)
 
 서버가 외부에서 통신할 수만 있도록 호스팅만 한다면, Spring Boot 애플리케이션은 패키징된 단일 JAR 파일만 서버에 저장시키고  명령어로 JAR 파일만 실행시키면 매우 간편하게 배포되는 것을 알 수 있다.
 

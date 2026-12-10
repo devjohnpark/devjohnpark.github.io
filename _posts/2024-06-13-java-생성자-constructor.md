@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Constructor", "this", "this()"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/27/thumb.png
+description: "생성자(Constructor)는 인스턴스가 생성될때 호출 되는 인스턴스 초기화 메서드이다. 주로 인스턴스 변수의 초기화 작업에 사용되며, 인스턴스 생성시에 실행되어야 할 작업을 위해서도 사용된다."
+image: /assets/img/posts/27/thumb.png
 ---
 
 ## 생성자(Constructor) 개념과 하는일

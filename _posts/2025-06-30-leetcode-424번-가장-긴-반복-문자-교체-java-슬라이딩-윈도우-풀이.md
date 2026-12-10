@@ -4,6 +4,7 @@ date: 2025-06-30 11:53:44 +0900
 categories: ["Coding Test", "String"]
 tags: ["String", "sliding window"]
 render_with_liquid: false
+description: "문제 링크: 424. Longest Repeating Character Replacement 목표: 주어진 문자열 s에서 k번 이하의 문자 변경을 통해, 같은 문자로만 이루어진 가장 긴 부분 문자열의 길이를 구하라."
 ---
 
 문제 링크: [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)

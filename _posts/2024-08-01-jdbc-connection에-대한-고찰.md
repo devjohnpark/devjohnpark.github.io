@@ -5,6 +5,8 @@ categories: ["JDBC"]
 tags: ["Database", "JDBC", "Linux", "TCP/IP", "jdbc connection", "network", "socket", "tcp", "tcp connection", "transaction"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/66/thumb.png
+description: "자바 애플리케이션 서버와 DB 서버와의 연결을 위해 JDBC Driver로부터 Connection 구현체를 반환받는다. 과면 이 구현체는 무엇이며, 어떠한 연결인지 알아보고자하였다. 아래의 내용부터는 연결이 성립되는 과정을 순차적으로 작성하였다."
+image: /assets/img/posts/66/thumb.png
 ---
 
 자바 애플리케이션 서버와 DB 서버와의 연결을 위해 JDBC Driver로부터 Connection 구현체를 반환받는다. 과면 이 구현체는 무엇이며, 어떠한 연결인지 알아보고자하였다. 아래의 내용부터는 연결이 성립되는 과정을 순차적으로 작성하였다.
@@ -52,7 +54,7 @@ public class Driver implements java.sql.Driver, JdbcDriverBackwardsCompat {
 
 TCP/IP 통신은 소켓을 통해 클라이언트의 프로세스와 서버의 프로세스간에 데이터를 주고받는다. 소켓은 클라이언트 프로세스와 서버 프로세스를 통신을 위한 TCP 계층의 추상화된 인터페이스이다. 그리하여 TCP 소켓이라 부르며, 프로세스(User Sapce)와 OS의 네트워크 스택(Kernel Space)간에 데이터 입출력을 위해 Transport 계층과 Application 계층사이에 소켓이 존재한다. 
 
-![image1](/assets/img/posts/66/01.png)
+![TCP Connection](/assets/img/posts/66/01.png)
 
 이로써 TCP 소켓을 통한 클라이언트와 서버간의 연결을 TCP 커넥션이라고 한다. 자바 애플케이션 서버(클라이언트)와 DB 서버는 TCP 커넥션(TCP/IP 커넥션)을 통해 연결된 것이다.
 
@@ -191,13 +193,13 @@ struct sock {
 
 TCP 헤더와 Application의 데이터를 하나로 합치면 세크먼트(Segment) 단위로 목적지 호스트의 TCP 계층까지 도달한다. TCP 계층에 도착하면 TCP 헤더가 처리되고 데이터는 TCP 수신 버퍼(receive buffer)에 임시 저장된다. 프로세스는 이 버퍼로부터 데이터의 스트림(stream)을 읽는다.
 
-![image2](/assets/img/posts/66/02.png)
+![소켓과 연결된 TCP 송수신 버퍼 (TCP 소켓 버퍼)](/assets/img/posts/66/02.png)
 
 스트림은 데이터의 연속적인 흐름이다. TCP 버퍼에 데이터를 추가(append)하고, 이를 바이트(byte) 단위로 전송 및 전달하여 스트림을 처리한다.
 
 다음 그림은 TCP 소켓을 통한 프로세스와 네트워크 스택간에 스트림 처리이다.
 
-![image3](/assets/img/posts/66/03.png)
+![소켓과 연결된 TCP 송수신 버퍼 (TCP 소켓 버퍼)](/assets/img/posts/66/03.png)
 
 프로세스에서 소켓을 생성하면 소켓이 커널 영역에 생성되며 파일 디스크립터의 고유 번호를 반환한다. 또한 TCP Send Buffer와 TCP Recieve Buffer가 할당된다. 이 버퍼들은 메모리의 커널 영역에 할당되며, 네트워크에서 송신하거나 수신할 스트림을 임시로 저장한다.
 
@@ -219,7 +221,7 @@ recv()와 send()는 모두 소켓 혹은 파일 I/O 자원을 사용하므로 �
 
 TCP 커넥션은 소켓 프로그래밍을 통해 구현된다. 그러므로 DB 벤더사의 Driver 구현체의 로직에서 소켓 프로그래밍에 대한 코드가 있어야한다. 또한 DB 벤더사의 서버 측 코드에서도 소켓 프로그래밍을 해야한다. 소켓을 생성하고, 통신하고, 소켓을 없애는 과정을 소켓 프로그래밍이라 한다. 아래의 그림은 클라이언트 소켓(Client Socket)과 서버 소켓(Server Socket)의 실행 흐름이다. 
 
-![image4](/assets/img/posts/66/04.png)
+![클라이언트 소켓과 서버 소켓의 실행 흐름](/assets/img/posts/66/04.png)
 
 위의 socket, bind, listen, accept, recv, send, close 은 모두 입출력 자원(소켓)을 사용하는 시스템 호출(System Call)이다.
 
@@ -565,7 +567,7 @@ Connection 인터페이스 구현체는 데이터베이스 연결을 관리하�
 
 **사용자의 요청에 의해 애플리케이션 서버(클라이언트)와 데이터베이스 서버가 커넥션이 생기고, 이 커넥션으로부터 세션을 통하여 SQL 실행, 트랜잭션을 시작하고, 커밋 또는 롤백을 통해 트랜잭션을 종료한다. 그리고 이후에 새로운 트랜잭션을 다시 시작할 수 있다. 이후, 사용자가 커넥션을 닫거나 DBA(DB 관리자)가 세션을 강제로 종료하면 세션은 종료된다.** 
 
-![image5](/assets/img/posts/66/05.png)
+![JDBC Connection 구현체](/assets/img/posts/66/05.png)
 
 ---
 
@@ -579,7 +581,7 @@ Connection 인터페이스 구현체는 데이터베이스 연결을 관리하�
 
 그리하여 동일한 클라이언트(애플리케이션 서버)에서 DB 서버와 연결된 여러개의 Connection 구현체를 가지고 있을 수 있다. 
 
-![image6](/assets/img/posts/66/06.png)
+![두 프로세스간의 다수의 TCP 커넥션과 Connection 구현체](/assets/img/posts/66/06.png)
 
 DB 서버에서는 다수의 클라이언트 연결을 관리하고, 각 연결에 대한 세션 정보를 유지할 수 있다. 이를 통해 클라이언트의 요청을 처리하고 결과를 반환한다.
 

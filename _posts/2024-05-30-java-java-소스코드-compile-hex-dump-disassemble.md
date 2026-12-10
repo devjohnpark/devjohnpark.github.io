@@ -5,6 +5,8 @@ categories: ["Java", "JVM"]
 tags: ["ASCII", "UTF-8", "constant pool", "java bytecode", "java compile", "java disassemble", "local variable array"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/15/thumb.png
+description: "javac [sourcecodename].java 명령어를 실행 시켜, 아래의 자바 소스 코드를 바이트 코드로 컴파일하였다.. 컴파일한 클래스 파일(.class)을 vim 텍스트 편집기로 열어보면, 다음과 같이 사람이 읽기 어려운 바이너리 형태로 저장되어있다."
+image: /assets/img/posts/15/thumb.png
 ---
 
 ## 컴파일 (Compile)

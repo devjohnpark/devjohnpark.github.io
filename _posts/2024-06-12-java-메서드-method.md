@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Call by value", "Method", "class method", "instance method", "recursive call", "static method"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/25/thumb.png
+description: "클래스(Class) 내의 함수(function)를 메서드(method)라고 부른다. method의 사전적의미는 어떤 결과물을 내기 위한, systematic procedure(절차)이다. 예를 들면, 카페의 알바생이 블루베리 스무디를 만들려고 한다."
+image: /assets/img/posts/25/thumb.png
 ---
 
 ## Method란?

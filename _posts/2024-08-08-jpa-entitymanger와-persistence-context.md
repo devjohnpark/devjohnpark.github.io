@@ -5,6 +5,8 @@ categories: ["JPA"]
 tags: ["Database", "entityManagerFactory", "entitymanger", "jpa", "persistence context", "transactioin"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/68/thumb.png
+description: "앞서 JPA(Java Persistence API)의 간략하게 개념과 적용하는 것에 대해 설명하였다. 이번엔 JPA에서 중요한 개념인 EntityManger와 Persistence Context에 대해서 알아보았다."
+image: /assets/img/posts/68/thumb.png
 ---
 
 앞서 [JPA(Java Persistence API)](/posts/전반적인-spring-생태계-이해-9-jpa/)의 간략하게 개념과 적용하는 것에 대해 설명하였다. 이번엔 JPA에서 중요한 개념인 EntityManger와 Persistence Context에 대해서 알아보았다.
@@ -61,11 +63,11 @@ jakarta.persistence는 Jakarta Persistence API(JPA)를 나타내며, 자바 객�
 
 그래서 JPA의 구현체 Hiberante ORM에서 EntityManager 인터페이스를 extends하여 Session 인터페이스로 표현하였다. 
 
-![image1](/assets/img/posts/68/01.png)
+![EntityManager](/assets/img/posts/68/01.png)
 
 Spring Boot 애플리케이션이 시작될 때, 하나의 EntityManagerFactory를 생성해서 애플리케이션 전체에서 공유하며, 사용자가 DB의 데이터를 요청할때마다 EntityManagerFactory를 통해 세션(EntityManager)이 생성되고 응답을 반환하면 세션을 닫는다. 
 
-![image2](/assets/img/posts/68/02.png)
+![EntityManager](/assets/img/posts/68/02.png)
 
 Spring Boot 애플리케이션에서 EntityManagerFactory를 생성되는 과정에서 DB 커넥션 정보와 함께 DataSource가 주입되고, EntityManager는 EntityManagerFactory를 통해 생성된다. 결국, EntityManager는 내부적으로 DataSource를 통하여 커넥션 풀로 부터 JDBC Connection 객체를 얻어 애플리케이션 서버와 데이터베이스 서버와 연결한다.
 
@@ -122,7 +124,7 @@ finally {
 
 다음은 Entity 객체의 상태 변화 사이클이다. Entity는 transient, persistent, detached 3개의 상태를 갖는다. 
 
-![image3](/assets/img/posts/68/03.png)
+![Persistence Context의 Entity 객체 상태 정의](/assets/img/posts/68/03.png)
 
 1. transient: 1차 캐시에 저장된적이 없는 entity 객체
 2. persistent: 1차 캐시에 저장중인 entity 객체
@@ -186,7 +188,7 @@ finally {
 
 EntityManger 구현체를 통하여 persist 메서드를 실행시켜 member entity를 Persistence Context(1차 캐시)에 저장하였다. 이러한 entity의 상태를 persistent라고 한다. 이는 영구적으로 DB에 반영할 객체인것이며, 아직 DB에 반영되지 않은 상태이다. 허나, DB 반영 이후에도 세션(EntityManger)을 닫지(close()) 않으면 1차 캐시에 남아있다. 
 
-![image4](/assets/img/posts/68/04.png)
+![1차 캐시](/assets/img/posts/68/04.png)
 
 #### 1차 캐시에서 조회
 
@@ -220,7 +222,7 @@ finally {
 }
 ```
 
-![image5](/assets/img/posts/68/05.png)
+![1차 캐시에서 조회](/assets/img/posts/68/05.png)
 
 #### DB에서 조회
 
@@ -252,7 +254,7 @@ finally {
 }
 ```
 
-![image6](/assets/img/posts/68/06.png)
+![DB에서 조회](/assets/img/posts/68/06.png)
 
 Persistence Context는 DB 접근 최적화 효과도 있겠지만, 트랜잭션을 마쳐서 세션(EntityManager)이 닫히면 Persistence Context에서 EntityManager의해 관리되던 enttity 객체가 제거되기 때문에 속도 측면에서의 약간의 이점만 있을뿐이다.
 
@@ -321,11 +323,11 @@ transaction.commit(); // [트랜잭션] 커밋
 
 위의 코드에서 트랙잭션 내에 entity 객체 memberA와 memberB에 대한 쓰기 작업(persist)이 두개가 존재한다. persist메서드가 실행되어 memberA에 대한 INSERT SQL을 생성하고 persistence context 내의 쓰기 지연 SQL 저장소(Write-Behind Buffer)에 적재된다. 그 다음 동일한 방식으로 memberB에 대한 INSERT SQL문이 적재된다. 
 
-![image7](/assets/img/posts/68/07.png)
+![트랜잭션을 지원하는 쓰기 지연 (Transactional Write-Behind)](/assets/img/posts/68/07.png)
 
 이후, EntityTransaction 구현체의 commit()이 호출되면, JPA 구현체는 자동으로 flush()를 호출하여, 즉각적으로 세션(EntityManger)에서 트랜잭션 범위에서 entity 객체의 모든 변경 사항을 포함해서 쓰기 지연 SQL 저장소의 SQL문을 데이터베이스에 전달한다. 그런 다음 JDBC Connection 구현체의 commit()를 호출되어 데이터베이스 트랜잭션을 커밋하여 변경 사항을 확정한다. 
 
-![image8](/assets/img/posts/68/08.png)
+![트랜잭션을 지원하는 쓰기 지연 (Transactional Write-Behind)](/assets/img/posts/68/08.png)
 
 만일, 애플리케이션 서버에서 트랜잭션 내의 여러 SQL문을 데이터베이스 서버에 각각 전달하여 실행하게 되면, 여러 차례 데이터베이스와 왕복해야하므로 네트워크 비용(시간, 돈)이 발생한다. 그러므로 Persistence Context의 버퍼에 트랜잭션 내의 여러 SQL 문을 적재했다가 한번에 데이터 베이스 서버에 전달하면, 데이터베이스와의 네트워크 왕복 횟수를 줄일 수 있다.
 
@@ -357,7 +359,7 @@ Persistence Context에서 entity 객체의 변경 사항에 대해서 자동으�
 
 Entity 객체의 필드 변경 이후에, EntityTransaction 구현체의 commit 메서드 실행되면 내부적으로 flush 메서드가 호출된다. 그러면 기존의 1차 캐시에 저장된 entity 객체와 저장된 스냅샷을 비교하여, 두 상태가 다르면 entity 객체가 변경된 것으로 감지하고 적절한 SQL UPDATE 문이 생성되어 쓰기 지연 SQL 저장소(Write-Behind Buffer)에 적재된다. 그 다음 SQL 문을 실행하도록 데이터베이스에 전송되고, JDBC Connection 구현체의 commit()가 호출되어, 데이터베이스에서 트랜잭션이 커밋되고 변경 사항을 반영한다. 
 
-![image9](/assets/img/posts/68/09.png)
+![Dirty Checking (변경 감지)](/assets/img/posts/68/09.png)
 
 Persistence Context는 entity 객체의 변경 사항을 자동으로 감지하므로 세션에서 트랜잭션 커밋 시점에 자동으로 데이터베이스에 반영될수 있다. 이는 개발자가 entity의 변경 사항에 대해 직접 관리할 필요 없이 JPA가 자동으로 처리해 주어 개발 편의성을 높여준다.
 

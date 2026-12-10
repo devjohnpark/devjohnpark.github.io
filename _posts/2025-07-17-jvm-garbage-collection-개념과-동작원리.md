@@ -5,6 +5,8 @@ categories: ["Java", "JVM"]
 tags: ["garbage collection"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/105/thumb.png
+description: "C나 C++로 작성하는 프로그램은 개발자가 직접 동적으로 할당된 메모리 영역에 대한 해제를 해줘야했다. 이렇게 런타임중에 할당한 메모리 영역을 사용하고 필요없어졌을때 정상해제가 안된다면, 메모리 누수가 발생해서 프로세스가 OS로부터 할당받은 메모리 영역이 고갈된다."
+image: /assets/img/posts/105/thumb.png
 ---
 
 ## 개요
@@ -42,7 +44,7 @@ GC는 프로그램에서 더 이상 사용하지 않는 객체를 자동으로 �
 
 GC 루트(Root)에서 시작하여 **도달할 수 있는(reachable) 객체만 살아있다고 간주**해서, 그래프 순회를 통해 **도달 가능한 객체에 표시(mark)**를 하고 **도달 불가능한 객체(unreachable)는 제거(sweep)**하는 알고리즘이다.
 
-![image1](/assets/img/posts/105/01.png)
+![Mark and Sweep](/assets/img/posts/105/01.png)
 
 이 알고리즘은 객체간의 참조 관계가 B → C, C → B이어도 B와 C를 참조하는 객체가 없으면 해제되기 때문에 순환 참조 문제가 해결된다.
 
@@ -50,11 +52,11 @@ GC 루트(Root)에서 시작하여 **도달할 수 있는(reachable) 객체만 �
 
 **JVM의 GC는 기본적으로 Mark and Sweep 방식**이다. 그러므로 JVM의 GC의 Root Space는 Heap 영역을 참조하는 영역이다. 메서드가 실행되면 stack의 local 변수나 native method stack의 C/C++로 작성된 JNI 조가 heap 영역을 참조할수있다. 또한 method area의 static 변수도 heap 영역의 객체를 참조할수있다. 
 
-![image2](/assets/img/posts/105/02.png)
+![Mark and Sweep](/assets/img/posts/105/02.png)
 
 **JVM의 GC가 동작할때는 어떠한 객체가 해제의 대상이 될지 탐색하고 해제해야하기 때문에, 이때 동안은 프로그램의 실행중 해제하는 메모리 영역을 참조하면 안된다. 따라서 이구간은 애플리케이션 실행을 멈춰야하며, 이를 STW(Stop-The-World)라고한다.** 
 
-![image3](/assets/img/posts/105/03.png)
+![Mark and Sweep](/assets/img/posts/105/03.png)
 
 **STW는 GC 과정 중 일부 구간에서 발생하며, 이 시점에는 GC 관련 스레드를 제외한 모든 애플리케이션 스레드가 일시 중단된다. 이로 인해 해당 시간 동안 애플리케이션 로직은 실행시킬수없다.**
 
@@ -122,7 +124,7 @@ public class OldExample {
 
 따라서 JVM 설계자들은 효율적인 메모리 관리를 위해 객체의 생존기간에 따라 힙영역을 크게 Young/Old generation 영역으로 나눴다. 
 
-![image4](/assets/img/posts/105/04.png)
+![Young Generation와 Old Generation 설계의 원인](/assets/img/posts/105/04.png)
 
 **객체의 생존기간에 따라 메모리 영역을 분리**시켜서, **생존 기간이 짧은 객체는 비교적 자주 메모리 해제**를 시키고 **생존 기간이 긴 객체는 비교적 가끔 메모리 해제**를 시킬수있다.
 
@@ -158,34 +160,34 @@ Young 영역의 객체들은 GC를 자주 수행해서 금방 메모리 해제�
 
 ## GC 동작 과정
 
-![image5](/assets/img/posts/105/05.png)
+![GC 동작 과정](/assets/img/posts/105/05.png)
 
 #### Generational Garbage Collection 과정
 
 **1.** 새로운 객체가 생성되면 Eden Space에 할당한다. [
 
-![image6](/assets/img/posts/105/06.png)
+![Generational Garbage Collection 과정](/assets/img/posts/105/06.png)
 
 **2.** Eden space가 가득차면, Minor GC가 시작된다. Reachable 객체들은 첫 번째 S0 survivor space로 복사되고, eden 영역에서 복사되었던 객체는 추후 새로 할당되는 객체에 의해 덮어씌워진다. S0 survivor space로 복사된 객체들은 age-bit가 1 증가한다. 
 
-![image7](/assets/img/posts/105/07.png)
+![Generational Garbage Collection 과정](/assets/img/posts/105/07.png)
 
 **3.** 다음 Minor GC 때, S0 survivor space로 복사된 객체들은 age-bit가 1 증가하고 S1 survivor space으로 복사되게된다. 그리고 Eden space에서는 동일한 작업을 수행하고 Reachable 객체는 S1 survivor space로 복사된다.
 
-![image8](/assets/img/posts/105/08.png)
+![Generational Garbage Collection 과정](/assets/img/posts/105/08.png)
 
 **4.** 다음 minor GC 때는 같은 과정이 반복된다. 그러나 이번엔 Reachable 객체들은 S1 survivor space에서 S0 survivor space로 복사된다. 이렇게 살아남은 객체들은 동일하게 age-bit가 1 증가한다. 
 
-![image9](/assets/img/posts/105/09.png)
+![Generational Garbage Collection 과정](/assets/img/posts/105/09.png)
 
 **5.** Minor GC 이후, age-bit가 임계치를 넘으면 Young Generation에서 Old Generation으로 복사된다. 아래의 예는 임계치가 8일떄이다. 
 
-![image10](/assets/img/posts/105/10.png)
+![Generational Garbage Collection 과정](/assets/img/posts/105/10.png)
 
 **6.** Minor GC가 지속되어 Young Generation의 Reachable 객체들이 Old Generation으로 복사된다. 이를 Promotion이라한다. 
 
-![image11](/assets/img/posts/105/11.png)
+![Generational Garbage Collection 과정](/assets/img/posts/105/11.png)
 
 **8.** Old Generation이 가득 차면 Major GC가 수행되어서 Unreachble 객체를 정리(sweep)한다. 많은 GC는 메모리 단편화(Memory Fragmentation) 방지를 위해 Compact(압축)까지도 수행한다. 
 
-![image12](/assets/img/posts/105/12.png)
+![Generational Garbage Collection 과정](/assets/img/posts/105/12.png)

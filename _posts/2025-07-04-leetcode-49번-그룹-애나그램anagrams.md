@@ -4,6 +4,7 @@ date: 2025-07-04 11:28:34 +0900
 categories: ["Coding Test", "String"]
 tags: ["String", "anagram"]
 render_with_liquid: false
+description: "문제 링크: 애나그램(Anagram): 동일한 문자의 조합으로 이루어진 문자열이면 동일한 값으로 치부 문제를 나눠서 정의: 주어진 문자열 배열에서 애나그램인 문자열 끼리 리스트로 묶어서 반환해라."
 ---
 
 문제 링크: <https://leetcode.com/problems/group-anagrams/description/>

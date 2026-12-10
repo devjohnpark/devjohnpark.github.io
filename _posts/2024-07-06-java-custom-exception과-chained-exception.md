@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Multi Threading", "chained exception", "checked exception를 unchecked exception으로 변환", "custom exception", "상속 없이 하나의 예외로 묶기"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/44/thumb.png
+description: "기존의 정의된 예외 클래스 외에 필요에 따라 프로그래머가 새로운 예외 클래스를 정의할 수 있다. 보통 Exception 클래스 또는 RutimeException 클래스로부터 상속받아 클래스를 만든다. 그러나 필요에 따라 알맞은 예외 클래스를 선택하여 상속하면된다."
+image: /assets/img/posts/44/thumb.png
 ---
 
 ## 사용자정의 예외 (Custom Exception)
@@ -311,7 +313,7 @@ public class BankSystemTest {
 
 위의 코드 실행시. 예외가 발생한 콜 스택에 있었던 메서드의 정보와 예외 메세지를 한번에 출력하며, printStackTrace메서드를 overriding하여서 Error Code와 Error Message까지도 출력한 것을 볼 수 있다. 이러한 입출금시애 사용자의 잘못된 입력으로 인한 Exception 자손 예외는 1000번 에러 코드도 출력되었다. 
 
-![image1](/assets/img/posts/44/01.png)
+![사용자정의 예외의 활용](/assets/img/posts/44/01.png)
 
 다음은 여러 스레드가 동시에 performDeposit과 performWithdraw 메서드를 동시에 실행시키도록 하여서거래가 진행되고 있는 와중에 거래를 시도를 하여 Unchecked Exception인 RuntimeException을 발생시켰다.
 
@@ -363,7 +365,7 @@ public class BankSystemTest {
 
  위의 코드 실행시, 계좌 거래 시도할때 발생되는 Unchecked Exception은 6000번대의 에러 코드가 발생하는 것을 볼수 있다. 
 
-![image2](/assets/img/posts/44/02.png)
+![사용자정의 예외의 활용](/assets/img/posts/44/02.png)
 
 멀티스레딩시에 예외를 발생시키도록 작성한 performDeposit와 performWithdraw 메서드에 synchronized 키워드를 붙여주면 두 메서드가 동일한 객체에 대해 동기화된다. 이는 객체 수준에서 lock을 걸기 때문에, 서로 다른 스레드에서 동일한 synchronized method를 실행시키거나 서로 다른 스레드에서 서로 다른 synchronized method를 실행시칼수 없다.
 

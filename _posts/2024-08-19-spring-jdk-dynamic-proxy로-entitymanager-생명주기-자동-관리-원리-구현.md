@@ -5,6 +5,8 @@ categories: ["Spring"]
 tags: ["EntityManager", "Interface", "Java Reflection", "dynamic proxy", "java", "jpa", "persistencecontext", "proxy pattern", "spring", "transaction"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/69/thumb.png
+description: "이전에 EntityManger와 Persistence Context 내용에 이어서, JPA를 사용한 스프링 부트 애플리케이션(전반적인 Spring 생태계 이해 (9) - JPA)에서 트랜잭션을 시작하면, 런타임 시점에 어떻게 주입했던 EntityManager 구현체를…"
+image: /assets/img/posts/69/thumb.png
 ---
 
 이전에 [EntityManger와 Persistence Context](/posts/jpa-entitymanger와-persistence-context/) 내용에 이어서, JPA를 사용한 스프링 부트 애플리케이션([전반적인 Spring 생태계 이해 (9) - JPA](/posts/전반적인-spring-생태계-이해-9-jpa/))에서 트랜잭션을 시작하면, **런타임 시점**에 어떻게 주입했던 EntityManager 구현체를 다시 생성해서 주입하는지 알아보기 위해서 작성한 내용이다. 그리하여 JPA에서는 이를 java로 어떻게 구현했는지 알아보았다.
@@ -110,7 +112,7 @@ persist 메서드의 실제 로직 수행
 
 EntityManagerProxy, RealEntityManager는 EntityManager 인터페이스를 구현하였으므로, 클라이언트(EntityManagerClient)에서 실제 객체(RealEntityManager)의 접근을 EntityManagerProxy 프록시 객체가 대신할수있다. 
 
-![image1](/assets/img/posts/69/01.png)
+![인터페이스로 동적으로 EntityManager 구현체 생성 및 주입](/assets/img/posts/69/01.png)
 
 **이렇게 프록시 객체와 실제 객체는 공통 인터페이스(인터페이스 또는 추상 클래스)를 구현하고 이 인터페이스를 통해 프록시 객체와 실제 객체에 접근할 수 있다.**
 
@@ -118,7 +120,7 @@ EntityManagerProxy, RealEntityManager는 EntityManager 인터페이스를 구현
 
 **프록시 패턴은 실제 객체의 접근을 대신하여, 실제 객체의 기능에다가 공통적인 기능을 추가하기 위한 디자인 패턴이다.** 
 
-![image2](/assets/img/posts/69/02.png)
+![프록시 패턴 일반화](/assets/img/posts/69/02.png)
 
 **위의 그림처럼 프록시(Proxy)가 클라이언트(Client)로부터의 실제 객체(Real Subject)의 접근을 대신해서 실제 객체의 메서드 호출 전후(Pre/Pos)로 로직을 수행할수 있다.**
 
@@ -272,13 +274,13 @@ public class EntityManagerProxy implements EntityManager {
 
 프록시 객체(Proxy)와 실제 객체(RealSubject)의 공통 인터페이스(Subject)의 메서드를 프록시 객체에서 호출하면, 실제 객체의 메서드 호출을 결정하는 메서드(invoke)가 호출되도록 할수 있다. 이러한 실행의 흐름은 그림과 같이 반사되는 형태여서 Reflection이라 부른다.
 
-![image3](/assets/img/posts/69/03.png)
+![Reflection](/assets/img/posts/69/03.png)
 
 invoke 메서드에서 실제 객체의 메서드를 런타임에 호출하도록 결정하고 객체 생성 및 초기화 지연과 같은 추가적인 기능을 수행한다.
 
 구제적인 Reflection 동작은 다음 그림과 같다. 위의 그림에서 invoke 메서드가 정의된 인터페이스가 InvocationHandler이다. 
 
-![image4](/assets/img/posts/69/04.png)
+![Reflection](/assets/img/posts/69/04.png)
 
 InvocationHandler 인터페이스는 프록시가 대리하는 실제 객체의 메서드 호출을 처리한다. 이는 런타임에 실제 객체의 메서드 호출을 결정하는 역할을 수행한다.
 
@@ -623,7 +625,7 @@ public class Client {
 
 위의 코드와 아래의 그림과 함께 실행의 흐름을 설명해보겠다. 
 
-![image5](/assets/img/posts/69/05.png)
+![JDK Dynamic Proxy 일반화와 실행 흐름](/assets/img/posts/69/05.png)
 
 1. Client 객체에서 **InvocationHandler 구현체**와 **Proxy와 RealSubject 객체의 공통 인터페이스(Subject)** 를 인자로 전달하여 Proxy 객체의 static newProxyInstance 메서드를 호출한다.
 2. 동적으로 생성된 Proxy 객체를 반환받고, 이 객체로 공통 인터페이스의 메서드(request)를 호출하면 InvocationHandlerImpl 객체의 invoke 메서드가 호출된다.
@@ -699,6 +701,6 @@ public class SpringConfig {
 
 실제로 주입된 entityManager 객체의 타입을 출력해보면, 아래와 같이 $Proxy101으로 출력된다. 
 
-![image6](/assets/img/posts/69/06.png)
+![Spring과 JPA의 EntityManager 구현체의 생명주기 관리](/assets/img/posts/69/06.png)
 
 이러한 방식으로 스프링은 트랜잭션의 시작과 종료 시점에 따라 EntityManager 구현체를 관리할 수 있다. 프록시 객체는 트랜잭션 경계에서 EntityManager 구현체의 생명주기를 관리하기 위해 사용된다. 트랜잭션이 시작될 때 프록시 객체가 실제 EntityManager 구현체를 생성하고, 트랜잭션이 종료될 때 이를 닫는다. 이를 통해 개발자는 트랜잭션 스코프내에서 EntityManager 구현체의 생명주기 관리를 코드에 직접적으로 구현할 필요 없이 간결하게 데이터베이스 작업을 수행할 수 있다.

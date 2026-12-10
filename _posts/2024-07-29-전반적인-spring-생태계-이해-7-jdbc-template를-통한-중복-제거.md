@@ -4,6 +4,7 @@ date: 2024-07-29 22:57:16 +0900
 categories: ["Spring"]
 tags: ["JDBC TEMPLATE", "Template method pattern", "callback interface", "callback method"]
 render_with_liquid: false
+description: "전반적인 Spring 생태계 이해 (6) - JDBC를 통한 DB 접근 로직 구현 글에서 JDBC를 사용하여 DB 접근 로직을 작성하였다. 하지만 반복되는 중복 코드로 인해 생산성이 떨어졌다. 이를 해결하기 위해 JDBC Template 라이브러리를 도입해보도록한다."
 ---
 
 [전반적인 Spring 생태계 이해 (6) - JDBC를 통한 DB 접근 로직 구현](/posts/전반적인-spring-생태계-이해-5-db-접근과-jdbc/) 글에서 JDBC를 사용하여 DB 접근 로직을 작성하였다. 하지만 반복되는 중복 코드로 인해 생산성이 떨어졌다. 이를 해결하기 위해 JDBC Template 라이브러리를 도입해보도록한다. JDBC Template는 실무에서도 많이 쓰인다고 한다. 참고로 JDBC Template은 Mybatis와 비슷한 라이브러리라고 한다.

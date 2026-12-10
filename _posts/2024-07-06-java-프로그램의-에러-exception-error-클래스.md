@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Exception", "checked exception", "error", "runtimeexception", "unchecked exception"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/41/thumb.png
+description: "프로그램 실행 중에 어떤 원인에 의해서 오작동을 하거나 비정상적으로 종료되는 경우가 있다. 이러한 결과를 초래하는 원인을 프로그램 에러라고 한다. 에러의 발생 시점에 따라 컴파일 에러, 런타임 에러로 나뉜다."
+image: /assets/img/posts/41/thumb.png
 ---
 
 ## 프로그램의 에러란?

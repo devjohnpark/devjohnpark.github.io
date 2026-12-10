@@ -159,6 +159,11 @@ pwa:
 
 paginate: 10
 
+# 구조화 데이터(BlogPosting)의 작성자
+author:
+  name: John Park
+  url: https://devjohnpark.github.io
+
 # The base URL of your site
 baseurl: ""
 

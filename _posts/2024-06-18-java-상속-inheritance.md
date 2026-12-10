@@ -5,6 +5,8 @@ categories: ["Java", "Java Language"]
 tags: ["Single Responsibility Principle", "composition", "inheritance", "single inheritance"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/32/thumb.png
+description: "클래스는 멤버 (멤버 변수, 메서드)의 집합이다. 자식 클래스는 부모 클래스의 모든 멤버를 상속(Inheritance) 받는다. 그리므로 부모 클래스는 자식 클래스의 집합 관계\b로 표현될 수 있다."
+image: /assets/img/posts/32/thumb.png
 ---
 
 ## 클래스간의 상속 관계
@@ -13,7 +15,7 @@ thumbnail: /assets/img/posts/32/thumb.png
 
 클래스는 멤버 (멤버 변수, 메서드)의 집합이다. 자식 클래스는 부모 클래스의 모든 멤버를 상속(Inheritance) 받는다. 그리므로 부모 클래스는 자식 클래스의 집합 관계로 표현될 수 있다. 
 
-![image1](/assets/img/posts/32/01.png)
+![상속의 집합 관계와 타입 선언](/assets/img/posts/32/01.png)
 
  
 
@@ -86,13 +88,13 @@ public class Main {
 
 클래스의 인스턴스는 상위 클래스의 멤버와 해당 클래스의 멤버가 포함된 하나의 인스턴스로 생성된다. 그리하여 클래스의 인스턴스 생성를 생성할때, 상위 클래스의 인스턴스를 생성하지 않고 상위 클래스의 멤버들을 사용할 수 있다. 예시로, 위의 코드에서 Child 클래스가 Parent 클래스와 다른 package에 있을 경우, child 인스턴스 참조 변수가 가리키는 인스턴스의 멤버 집합은 다음과 같다. 
 
-![image2](/assets/img/posts/32/02.png)
+![상속받은 클래스의 인스턴스](/assets/img/posts/32/02.png)
 
 #### 상속의 장점
 
 클래스 Child1과 Child2가 Parent 클래스를 상속받으면, 자식 클래스는 부모 클래스에 의존성이 생겨 다음의 상속계층도를 나타낸다. 
 
-![image3](/assets/img/posts/32/03.png)
+![상속의 장점](/assets/img/posts/32/03.png)
 
 위의 두 자식 클래스(Child1, Child2)에 공통적인 멤버의 추가가 필요할 경우에, 부모 클래스에 추가하여 상속받는 것이 코드 중복과 오류 발생을 최소화한다. 
 

@@ -5,6 +5,8 @@ categories: ["Java", "JVM"]
 tags: ["JAVA API", "LINKING", "Linux", "OS", "System call", "java native interface", "java thread model", "jvm", "os library"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/19/thumb.png
+description: "Java로 작성한 프로그램의 독립성을 위해서는 JVM 역할이 필요하다. 결국, JVM은 CPU와 OS에 종속되기 때문이다. 그렇다면 그중 OS의 어떤 부분이 JVM과의 호환이 필요한지를 알아보고, 어떻게 JVM으로 해결했는지 자세하게 파헤쳐볼것이다."
+image: /assets/img/posts/19/thumb.png
 ---
 
 Java로 작성한 프로그램의 독립성을 위해서는 JVM 역할이 필요하다. 결국, JVM은 CPU와 OS에 종속되기 때문이다. 그렇다면 그중 OS의 어떤 부분이 JVM과의 호환이 필요한지를 알아보고, 어떻게 JVM으로 해결했는지 자세하게 파헤쳐볼것이다.
@@ -57,11 +59,11 @@ Linux는 C Standard Library인 glibc을 쓰고, Windows는 Standard Library로 M
 
 Linux의 커널은 대부분 C언어로 작성되어 있다. Linux에서 표준 C언어 라이브러리인 glibc가 포함되어 있다. glibc는 GNU 프로젝트의 Standard Library C의 준말이다. 
 
-![image1](/assets/img/posts/19/01.png)
+![C Standard Library](/assets/img/posts/19/01.png)
 
 아래는 명령어 실행화면은 ubuntu에서 ldd (list dynamic dependencies) 명령어를 실행시켜서 링킹된 공유 라이브러리(libc.so 등) 확인할 수 있다. 해당 명령어는 OS에 설치된 JVM을 실행시키는 명령줄 도구 프로그램인 java 실행 파일의 의존하는 동적 라이브러리를 나열하라는 것이다.
 
-![image2](/assets/img/posts/19/02.png)
+![C Standard Library](/assets/img/posts/19/02.png)
 
 시스템 콜은 CPU 아키텍처에 종속되어 어셈블리 코드를 사용하여 호출해야한다. 그리하여 OS는 내부적으로 시스템 콜을 호출을 하는 함수를 제공한다. glibc에서는 시스템 콜의 wrapper 함수를 제공한다. 이 함수는 각 아키텍처별로 존재하므로, C언어로 이 함수만 호출하면된다.
 
@@ -130,13 +132,13 @@ Java Standard API는 위와 같은 OS Standard Library를 사용하여 OS한테 
 
 그것을 가능하게 해준 것이 JVM의 JNI(Java Native Interface)이다. JNI는 네이티브 코드(C, C++)로 작성된 함수와 Java로 작성된 메소드의 맵핑된 인터페이스이다. 
 
-![image3](/assets/img/posts/19/03.png)
+![Java Standard API & JNI(Java Native Interface)](/assets/img/posts/19/03.png)
 
 #### Native Method & Native Library
 
 리눅스에서 실행되는 Java Application은 JVM의 JNI를 통해 네이티브 메소드를 호출하여, 링킹된 glibc(native library)의 함수를 호출하고, 그 결과를 Java Application으로 반환한다. 네이티브 메소드는 C나 C++언어로 작성되있기 때문에, 표준 C 라이브러리인 glibc을 호출이 가능한 것이다. 
 
-![image4](/assets/img/posts/19/04.png)
+![Native Method & Native Library](/assets/img/posts/19/04.png)
 
 #### Java의 Method Call에서 OS의 System Call과 작업 수행까지
 
@@ -154,7 +156,7 @@ public static void main(String[] args) {
 
 start() 메서드를 호출하면 유저 스레드 생성을 하고, JVM의 JNI를 통해서 네이티브 메서드을 호출한다. 그러면 커널모드 전환을 위해서 링킹된 glibc 라이브러리에서 시스템 콜의 wrapper 함수를 호출한다. 이후 OS에서 커널 스레드를 생성하고 유저 스레드와 매핑하여 작업을 수행한다. 
 
-![image5](/assets/img/posts/19/05.png)
+![Java의 Method Call에서 OS의 System Call과 작업 수행까지](/assets/img/posts/19/05.png)
 
 ---
 
@@ -172,8 +174,8 @@ Linux는 ELF(Executable and Linkable Format)이며, 확장자명이 없는 바�
 
 **PE(Portable Executable)** 
 
-![image6](/assets/img/posts/19/06.png)
+![OS의 실행 파일의 형식의 차이](/assets/img/posts/19/06.png)
 
 **ELF(Executable and Linkable Format)** 
 
-![image7](/assets/img/posts/19/07.png)
+![OS의 실행 파일의 형식의 차이](/assets/img/posts/19/07.png)

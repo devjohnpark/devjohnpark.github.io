@@ -4,6 +4,7 @@ date: 2025-06-25 15:50:14 +0900
 categories: ["Coding Test", "String"]
 tags: ["HashMap", "LeetCode", "String", "sliding window"]
 render_with_liquid: false
+description: "해당 문제 유형은 단순히 구현이나 자료구조와 알고리즘을 아는 것보다 동작을 추상화해서 수식 또는 알고리즘으로 모델링하는 것이 핵심이다."
 ---
 
 ## 1. 문제 파악
