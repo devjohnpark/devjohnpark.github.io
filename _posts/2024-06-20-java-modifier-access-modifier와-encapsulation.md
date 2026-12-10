@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["Protected", "Public", "Singleton", "abstract", "access modifier", "default", "encapsulation", "final", "private", "static"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/35/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-Modifier-%EC%A0%91%EA%B7%BC-%EC%A7%80%EC%A0%95%EC%9E%90%EC%99%80-%EC%BA%A1%EC%8A%90%ED%99%94"
 ---
 
 ## Modifier란?
@@ -265,7 +264,7 @@ authenticate와 changePassword 메서드들은 public으로 선언되어 외부�
 
 ## 생성자의 접근 제어자
 
-생성자([Constructor](https://devjohnpark.tistory.com/entry/Java-Constructor-this-this))에 접근 제어자를 사용하여 인스턴스의 생성을 제한할 수 있다. **일반적으로 생성자의 접근 제어자는 클래스의 접근 제어자와 동일하게 지정하지만 다르게 지정할수 도 있다.**
+생성자([Constructor](/posts/java-생성자-constructor/))에 접근 제어자를 사용하여 인스턴스의 생성을 제한할 수 있다. **일반적으로 생성자의 접근 제어자는 클래스의 접근 제어자와 동일하게 지정하지만 다르게 지정할수 도 있다.**
 
 만일, 생성자의 접근 제어자를 private로 설정하면 외부에서 해당 클래스의 인스턴스는 생성할 수 없다. 그러나 클래스 내부에서는 인스턴스의 생성이 가능하여, 인스턴스를 생성해서 반환해주는 public 메서드를 호출할 수 있게 하면 외부에서 이 클래스의 인스턴스를 사용하도록 할 수 있다. 그리고 인스턴스를 생성하지 않고도 호출할수 있어야 하므로, 인스턴스를 반환하는 메서드는 static으로 지정해야한다.
 

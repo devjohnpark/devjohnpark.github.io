@@ -5,16 +5,11 @@ categories: ["Java", "JVM"]
 tags: ["Resolution", "Runtime Data Area", "constant pool", "instance method", "pc register", "runtime constant pool", "string constant pool", "symbolic reference", "virtual method", "vtable"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/31/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-3-Instance-Method-%ED%98%B8%EC%B6%9C-%EB%B0%8F-%EC%8B%A4%ED%96%89-%EA%B3%BC%EC%A0%95-Bytecode-%EC%8B%A4%ED%96%89%EA%B3%BC-Runtime-Data-Area%EC%9D%98-%EB%B3%80%ED%99%94"
 ---
 
-[2. Instance 생성과 Constructor 호출 및 실행 과정](https://devjohnpark.tistory.com/entry/Java-2-Instance-%EC%83%9D%EC%84%B1%EA%B3%BC-Constructor-%ED%98%B8%EC%B6%9C-%EB%B0%8F-%EC%8B%A4%ED%96%89-%EA%B3%BC%EC%A0%95-Bytecode-%EC%8B%A4%ED%96%89%EA%B3%BC-Runtime-Data-Area%EC%9D%98-%EB%B3%80%ED%99%94) 내용에 이어서 인스턴스 메서드(Instance Method) 호출 및 실행 과정을 다룰것이다.
+[2. Instance 생성과 Constructor 호출 및 실행 과정](/posts/java-인스턴스-생성과-생성자-호출-및-실행-과정-bytecode-실행과-runtime-data-area의/) 내용에 이어서 인스턴스 메서드(Instance Method) 호출 및 실행 과정을 다룰것이다.
 
-[[Java] 2. Instance 생성과 Constructor 호출 및 실행 과정 - Bytecode 실행과 Runtime Data Area의 변화
-
-앞선, 1. 클래스 파일(.class)의 메모리 로드 과정 내용에 이어서 인스턴스(Instance) 생성과 생성자(Constructor) 호출 및 실행 과정을 다룰것이다. 생성자에 대한 내용은 Constructor에 설명되어있다. [Java]
-
-devjohnpark.tistory.com](https://devjohnpark.tistory.com/entry/Java-2-Instance-%EC%83%9D%EC%84%B1%EA%B3%BC-Constructor-%ED%98%B8%EC%B6%9C-%EB%B0%8F-%EC%8B%A4%ED%96%89-%EA%B3%BC%EC%A0%95-Bytecode-%EC%8B%A4%ED%96%89%EA%B3%BC-Runtime-Data-Area%EC%9D%98-%EB%B3%80%ED%99%94)
+[[Java] 2. Instance 생성과 Constructor 호출 및 실행 과정 - Bytecode 실행과 Runtime Data Area의 변화](/posts/java-인스턴스-생성과-생성자-호출-및-실행-과정-bytecode-실행과-runtime-data-area의/)
 
 ## 인스턴스 참조 값과 인자 값 로드
 

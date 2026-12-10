@@ -4,7 +4,6 @@ date: 2025-09-23 10:54:53 +0900
 categories: ["Coding Test", "Greedy"]
 tags: ["Dynamic Programming", "Greedy"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Leetcode-53%EB%B2%88-Maximum-Subarray"
 ---
 
 ## 1. 문제 파악

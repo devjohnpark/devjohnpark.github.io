@@ -1,4 +1,5 @@
-# 티스토리 카테고리 순서 그대로. 글이 없는 카테고리도 티스토리처럼 (0)으로 보여 준다.
+# 티스토리 카테고리 순서 그대로. 글이 없는 카테고리도 (0)으로 보여 준다.
+# 새 글에 처음 쓰는 카테고리는 tools/prepare_posts.py 가 배포할 때 맨 아래(또는 상위 카테고리 아래)에 추가한다.
 - name: Dochi WAS 구조와 성능 개선
   children:
     - 1. 요청 처리 성능 개선
@@ -7,9 +8,14 @@
     - 4. TCP 연결과 해제 비용 줄이기
     - 5. HTTP부터 TCP까지 문제 해결
 - name: Java
-  children: [Java Language, JVM]
+  children:
+    - Java Language
+    - JVM
 - name: Database
-  children: [RDB, 설계, SQL]
+  children:
+    - RDB
+    - 설계
+    - SQL
 - name: Basic
 - name: Spring
 - name: Linux

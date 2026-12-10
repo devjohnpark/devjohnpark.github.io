@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["Anonymous class", "instance class", "local class", "static class"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/39/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-Inner-Class-%EB%82%B4%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4"
 ---
 
 ## 내부 클래스란?

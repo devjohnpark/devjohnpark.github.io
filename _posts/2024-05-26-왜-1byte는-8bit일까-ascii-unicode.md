@@ -5,7 +5,6 @@ categories: ["Basic"]
 tags: ["ASCII", "Unicode", "parity bit"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/6/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/%EC%99%9C-1byte%EB%8A%94-8bit%EC%9D%BC%EA%B9%8C-ASCII-Unicode"
 ---
 
 ## 문자의 표현

@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["Lock", "Multi Threading", "Process", "Web Application Server", "multi core", "multi thread", "single thread", "thread"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/78/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Single-Thread%EC%99%80-Multi-Thread"
 ---
 
 ## Multi Threading 개념
@@ -54,7 +53,7 @@ SingleThread와 MultiThread의 차이를 비교해보기 위해서, **싱글 코
 
 하나의 스레드(th1)로 2개의 작업을 처리하면, A 작업을 마친 후에 B 작업을 시작한다. 두 개의 스레드(th1, th2)는 2개의 작업을 처리하면, 짧은 시간동안 A와 B 작업을 번갈아가면서 수행한다.
 
-결국, 2개의 작업을 하나의 스레드로 처리한것과 두개의 스레드로 처리한 시간은 거의 비슷할 것이다. 그러나 실제로는 경우에 따라, 두 개의 스레드로 작업한 시간이 싱글스레드로 작업한 시간보다 더 걸릴수도 있다. 그 이유는 스레드간의 전환(Context Switching)이 있었기 때문이다. 자세한 내용은 [Scheduling and Context Switching](https://devjohnpark.tistory.com/entry/PCB%EC%99%80-Scheduling)에서 Context Switching 부분에 있다.
+결국, 2개의 작업을 하나의 스레드로 처리한것과 두개의 스레드로 처리한 시간은 거의 비슷할 것이다. 그러나 실제로는 경우에 따라, 두 개의 스레드로 작업한 시간이 싱글스레드로 작업한 시간보다 더 걸릴수도 있다. 그 이유는 스레드간의 전환(Context Switching)이 있었기 때문이다. 자세한 내용은 [Scheduling and Context Switching](/posts/linux-scheduling과-context-switching/)에서 Context Switching 부분에 있다.
 
 그래서 싱글 코어에서 단순히 CPU을 사용하는 계산작업이라면, 오히려 멀티 스레드보다 싱글스레드로 프로그래밍하는 것이 더 효율적인다. 계산작업은 수행하는 동안 계속 CPU 사용이 필요뿐더러, 싱글코어에서 멀티스레딩은 병렬로 동시에 처리되지 못하기 때문에 스레드간 전환이 발생하기 때문이다.
 

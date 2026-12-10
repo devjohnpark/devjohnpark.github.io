@@ -4,7 +4,6 @@ date: 2025-07-23 13:15:35 +0900
 categories: ["Coding Test", "LinkedList"]
 tags: ["LinkedList", "Stack", "two pointer"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Leetcode-19%EB%B2%88-Remove-Nth-Node-From-End-of-List"
 ---
 
 #### 1. 문제 파악

@@ -5,7 +5,6 @@ categories: ["Build"]
 tags: ["Dependency", "Spring Boot", "build", "gradle", "gradle wrapper", "groovy", "jar", "library"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/46/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Gradle-%EA%B5%AC%EC%84%B1%EC%9A%94%EC%86%8C%EC%99%80-%EB%B9%8C%EB%93%9C-%EA%B3%BC%EC%A0%95"
 ---
 
 먼저 Gradle 구성 요소와 빌드 과정을 보기전에, 이해하기 쉽도록 간략하게 일반적인 빌드 과정에 대해서 설명하였다.
@@ -266,4 +265,4 @@ unzip -l hello-spring-0.0.1-SNAPSHOT.jar
 6. 빌드 스크립트 파일에 정의된대로 스크립트를 읽어 빌드 작업을 수행하고 개발자가 작성한 클래스를 포함시켜, 프로젝트 빌드 결과물은 build 디렉토리에 저장된다. 그리고 빌드된 Spring Boot 기반의 애플리케이션은 단일 JAR 파일로 패키징되어 배포가능한 형태로 build/libs 디렉터리에 저장되며, 이후 서버에서 단일 JAR 파일만 실행시키면 배포된다.
 7. 다운로드한 의존성의 캐싱을 위해서 캐시와, 반복적인 작업을 피하기 위한 빌드 스크립트의 변경 상태 정보를 .gradle 디렉터리에 저장한다.
 
-다음 수행할, 빌드된 Spring Boot 기반의 애플리케이션의 단일 jar 파일의 실행 방법과 과정은 [Spring Boot 프로젝트 생성 및 실행](https://devjohnpark.tistory.com/entry/Spring-Boot-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EC%8B%A4%ED%96%89)에 설명되어있다.
+다음 수행할, 빌드된 Spring Boot 기반의 애플리케이션의 단일 jar 파일의 실행 방법과 과정은 [Spring Boot 프로젝트 생성 및 실행](/posts/spring-spring-boot-프로젝트-생성-및-실행/)에 설명되어있다.

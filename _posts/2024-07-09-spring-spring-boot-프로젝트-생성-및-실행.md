@@ -5,7 +5,6 @@ categories: ["Spring"]
 tags: ["Spring Boot", "Spring Web", "Thymeleaf", "Tomcat", "gradle", "jarlauncher", "spring", "spring initializr"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/47/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Spring-Boot-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EC%8B%A4%ED%96%89"
 ---
 
 ## Spring Boot 프로젝트 생성
@@ -57,7 +56,7 @@ Spring initializr은 spring boot 프로젝트를 생성하는 웹 기반 도구�
   - **test**: 테스트 코드를 저장하는 directory
 - **gitignore**: spring 프로젝트에서 소스코드 파일만 git에 업로드 할수 있게끔 자동으로 설정해준다.
 
-나머지 gradle 관련 파일은 [Gradle 구성요소와 빌드 과정](https://devjohnpark.tistory.com/entry/Gradle-%EA%B5%AC%EC%84%B1%EC%9A%94%EC%86%8C%EC%99%80-%EB%B9%8C%EB%93%9C-%EA%B3%BC%EC%A0%95)에 설명하였다.
+나머지 gradle 관련 파일은 [Gradle 구성요소와 빌드 과정](/posts/gradle-gradle-구성요소와-빌드-과정/)에 설명하였다.
 
 ---
 
@@ -125,7 +124,7 @@ Tomcat started on port 8080 (http) with context path '/'을 보면, tomcat이 �
 
 ## CLI에서 Spring Boot로 웹 서버 실행
 
-Spring Boot 애플리케이션을 빌드 후 실행하는 내용이다. 앞선 빌드 내용은 [Gradle 구성요소와 빌드 과정](https://devjohnpark.tistory.com/entry/Gradle-%EA%B5%AC%EC%84%B1%EC%9A%94%EC%86%8C%EC%99%80-%EB%B9%8C%EB%93%9C-%EA%B3%BC%EC%A0%95)에 설명되어있다.
+Spring Boot 애플리케이션을 빌드 후 실행하는 내용이다. 앞선 빌드 내용은 [Gradle 구성요소와 빌드 과정](/posts/gradle-gradle-구성요소와-빌드-과정/)에 설명되어있다.
 
 **Spring Boot 애플리케이션과 함께 필요한 모든 의존 라이브러리와 리소스 파일 그리고 개발자가 작성한 클래스까지 단일 jar 파일에 포함하여 패키징된다. 이를 통해, 별도의 라이브러리 파일을 설정하거나 배포할 필요 없이, 단일 파일만으로 애플리케이션을 쉽게 배포할 수 있다.**
 

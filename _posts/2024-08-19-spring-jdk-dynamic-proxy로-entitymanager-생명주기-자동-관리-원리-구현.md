@@ -5,10 +5,9 @@ categories: ["Spring"]
 tags: ["EntityManager", "Interface", "Java Reflection", "dynamic proxy", "java", "jpa", "persistencecontext", "proxy pattern", "spring", "transaction"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/69/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Spring-JDK-Dynamic-Proxy%EB%A1%9C-EntityManager-%EC%83%9D%EB%AA%85%EC%A3%BC%EA%B8%B0-%EC%9E%90%EB%8F%99-%EA%B4%80%EB%A6%AC-%EC%9B%90%EB%A6%AC-%EA%B5%AC%ED%98%84"
 ---
 
-이전에 [EntityManger와 Persistence Context](https://devjohnpark.tistory.com/entry/JPA-EntityManger%EC%99%80-Persistence-Context) 내용에 이어서, JPA를 사용한 스프링 부트 애플리케이션([전반적인 Spring 생태계 이해 (9) - JPA](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-9-JPA))에서 트랜잭션을 시작하면, **런타임 시점**에 어떻게 주입했던 EntityManager 구현체를 다시 생성해서 주입하는지 알아보기 위해서 작성한 내용이다. 그리하여 JPA에서는 이를 java로 어떻게 구현했는지 알아보았다.
+이전에 [EntityManger와 Persistence Context](/posts/jpa-entitymanger와-persistence-context/) 내용에 이어서, JPA를 사용한 스프링 부트 애플리케이션([전반적인 Spring 생태계 이해 (9) - JPA](/posts/전반적인-spring-생태계-이해-9-jpa/))에서 트랜잭션을 시작하면, **런타임 시점**에 어떻게 주입했던 EntityManager 구현체를 다시 생성해서 주입하는지 알아보기 위해서 작성한 내용이다. 그리하여 JPA에서는 이를 java로 어떻게 구현했는지 알아보았다.
 
 ---
 

@@ -5,7 +5,6 @@ categories: ["Dochi WAS 구조와 성능 개선", "5. HTTP부터 TCP까지 문�
 tags: ["http", "socket", "tcp", "tcp 4 way handshake"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/92/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-WAS-%EA%B5%AC%ED%98%84-Request-line-%EC%9D%BD%EA%B8%B0%EC%8B%9C-%EC%98%88%EC%83%81%EC%B9%98-%EB%AA%BB%ED%95%9C-EOF-%EB%B0%98%ED%99%98%EA%B0%92-%EC%9D%B4%EC%8A%88"
 ---
 
 ## HTTP/1.1 Request line 읽기시, 예상치못한 EOF 반환값 발생

@@ -4,7 +4,6 @@ date: 2025-07-16 11:44:45 +0900
 categories: ["Coding Test", "Array"]
 tags: ["HashMap", "LeetCode", "Sort", "array", "list"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Leetcode-347%EB%B2%88-Top-K-Frequent-Elements-using-Array"
 ---
 
 #### 1. 문제 파악

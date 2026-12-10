@@ -5,10 +5,9 @@ categories: ["Spring"]
 tags: ["Connection Pool", "Connection Pooling", "DriverManager", "JDBC", "JDBC DRIVER", "datasource", "db 접근 기술", "hikariCP", "transaction", "transaction synchronization"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/61/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-5-DB-%EC%A0%91%EA%B7%BC%EA%B3%BC-JDBC"
 ---
 
-[전반적인 Spring 생태계 이해 (4) - 웹 MVC](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-4-%EC%9B%B9-MVC) 글에서 웹 애플레케이션 계층의 모든 클래스를 구현했다. 다음으로 기존으 메모리 저장용 Reposotiory에서 실제 DB 접근 로직을 작성하기 위해, java 애플케이션 서버에서 DB 서버로의 접근에 대한 중요 내용을 다루었다.
+[전반적인 Spring 생태계 이해 (4) - 웹 MVC](/posts/전반적인-spring-생태계-이해-4-웹-mvc/) 글에서 웹 애플레케이션 계층의 모든 클래스를 구현했다. 다음으로 기존으 메모리 저장용 Reposotiory에서 실제 DB 접근 로직을 작성하기 위해, java 애플케이션 서버에서 DB 서버로의 접근에 대한 중요 내용을 다루었다.
 
 ---
 

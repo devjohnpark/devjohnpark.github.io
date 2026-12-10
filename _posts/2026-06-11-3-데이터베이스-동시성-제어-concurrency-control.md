@@ -4,7 +4,6 @@ date: 2026-06-11 14:12:34 +0900
 categories: ["Database", "RDB"]
 mermaid: true
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/3-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%9C%EC%96%B4-Concurrency-Control"
 ---
 
 ## 동시성 제어 (Concurrency Control)

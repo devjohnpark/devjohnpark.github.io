@@ -5,7 +5,6 @@ categories: ["JDBC"]
 tags: ["Database", "JDBC", "Linux", "TCP/IP", "jdbc connection", "network", "socket", "tcp", "tcp connection", "transaction"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/66/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/JDBC-Connection%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0"
 ---
 
 자바 애플리케이션 서버와 DB 서버와의 연결을 위해 JDBC Driver로부터 Connection 구현체를 반환받는다. 과면 이 구현체는 무엇이며, 어떠한 연결인지 알아보고자하였다. 아래의 내용부터는 연결이 성립되는 과정을 순차적으로 작성하였다.
@@ -130,7 +129,7 @@ TCP 프로토콜은 연결 지향형 프로토콜이기 때문에 TCP 커넥션�
 
 **TCP 커넥션에는 두 엔드 포인트(클라이언트 프로세스와 서버 프로세스)의 파이프라인이 TCP 소켓이다. 이 소켓을 여는 주체는 프로세스이며, 프로세스가 파일 디스크립터(File Descriptor)로 소켓을 참조한다.**
 
-OS에서는 프로세스마다 사용중인 파일을 관리하기 위하여, 커널 영역에 프로세스 테이블 내에 파일 디스크립터 테이블을 생성한다. 이 파일 디스크립터 테이블 내의 파일 디스크립터로 open한 파일에 대한 메타데이터를 참조한다. 즉, 프로세스가 파일 디스크립터를 통해 소켓을 참조하므로 소켓은 파일이다. 파일 참조에 관한 자세한 내용은 [Linux의 IO 자원 관리](https://devjohnpark.tistory.com/entry/Linux%EC%9D%98-IO-%EC%9E%90%EC%9B%90-%EA%B4%80%EB%A6%AC)에 설명되어있다.
+OS에서는 프로세스마다 사용중인 파일을 관리하기 위하여, 커널 영역에 프로세스 테이블 내에 파일 디스크립터 테이블을 생성한다. 이 파일 디스크립터 테이블 내의 파일 디스크립터로 open한 파일에 대한 메타데이터를 참조한다. 즉, 프로세스가 파일 디스크립터를 통해 소켓을 참조하므로 소켓은 파일이다. 파일 참조에 관한 자세한 내용은 [Linux의 IO 자원 관리](/posts/linux-리눅스의-파일-io-자원-관리/)에 설명되어있다.
 
 **C언어에서는 소켓을 생성하면 파일 디스크립터의 고유 번호를 반환하여 소켓을 참조할수 있다.** 반면, Java는 java.net.Socket 패키지를 가져다가 객체 지향적인 접근 방식을 사용하여 소켓 객체를 사용한다.
 

@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["I/O", "Stream", "byte stream", "character stream"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/79/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-IO-Stream-Byte-Stream-Character-Stream"
 ---
 
 ## I/O란?
@@ -316,7 +315,7 @@ public class FilterInputStream extends InputStream {
 
 FilterInputStream는 InputStream을 상속하고 BurfferedInputStream의 생성자로부터 전달받은 FileInputStream 객체를 참조한다. 이를 통해, BurfferedInputStream 객체에서 조상 클래스인 FilterInputStream을 통해 FileInputStream의 메서드를 호출하고, BurfferedInputStream 객체는 fill() 메서드로 자신의 추가 기능(버퍼링)을 수행할수 있게 된다.
 
-결국, FilterInput/OutputStream는 클래스는 **기본 입출력 스트림을 상속**하고, 자식 클래스이자 보조 스트림 클래스로부터 전달받은 **특정 입출력 대상의 스트림 객체**를 참조한다. 그래서 **특정 입출력 대상의 스트림의 데이터 read/write 관련된 메서드를 호출**하고, **자식 클래스가 추가 기능을 수행**한다. 이는 **다양한 필터링 기능**을 구현할 수 있도록 설계되어 있으므로 FilterInput/OutputStream라고 불린다. **즉, 기본 스트림에 추가 기능을 '데코레이션(Decoration)'할수 있도록 데코레이터 패턴([Decorator Pattern](https://devjohnpark.tistory.com/entry/Java-%EB%8D%B0%EC%BD%94%EB%A0%88%EC%9D%B4%ED%84%B0-%ED%8C%A8%ED%84%B4-Decorator-Pattern))으로 구현되어 있다.**
+결국, FilterInput/OutputStream는 클래스는 **기본 입출력 스트림을 상속**하고, 자식 클래스이자 보조 스트림 클래스로부터 전달받은 **특정 입출력 대상의 스트림 객체**를 참조한다. 그래서 **특정 입출력 대상의 스트림의 데이터 read/write 관련된 메서드를 호출**하고, **자식 클래스가 추가 기능을 수행**한다. 이는 **다양한 필터링 기능**을 구현할 수 있도록 설계되어 있으므로 FilterInput/OutputStream라고 불린다. **즉, 기본 스트림에 추가 기능을 '데코레이션(Decoration)'할수 있도록 데코레이터 패턴([Decorator Pattern](/posts/java-데코레이터-패턴-decorator-pattern/))으로 구현되어 있다.**
 
 다음은 바이트기반 스트림 클래스들의 의존성을 나타낸것이다. 
 

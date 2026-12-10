@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["IntelliJ", "JAVA API", "JAVA_HOME", "JDK", "build tool", "classfile", "classpath", "gradle"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/45/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/CLI%EC%99%80-IntelliJ-IDEA-%EC%86%8C%EC%8A%A4%EC%BD%94%EB%93%9C-%EC%8B%A4%ED%96%89-%EB%B9%84%EA%B5%90"
 ---
 
 Java 소스코드를 작성하고 실행하기 위해서는 특정 경로에 컴파일된 클래스 파일을 저장하고, 클래스 파일을 올바르게 참조하여 실행하도록 클래스 경로(CLASSPATH)를 설정한다. 이 글에서는 CLI(Command Line Interface) 환경에서 소스코드를 컴파일하고 실행하는 방법과 IntelliJ IDEA와 같은 통합 개발 환경(IDE)에서 소스코드 실행 버튼만 누르면, 어떻게 자동으로 실행되는지에 대해 설명한다.

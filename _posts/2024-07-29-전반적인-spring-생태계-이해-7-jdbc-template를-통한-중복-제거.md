@@ -4,16 +4,15 @@ date: 2024-07-29 22:57:16 +0900
 categories: ["Spring"]
 tags: ["JDBC TEMPLATE", "Template method pattern", "callback interface", "callback method"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-7-JDBC-Template%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0"
 ---
 
-[전반적인 Spring 생태계 이해 (6) - JDBC를 통한 DB 접근 로직 구현](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-5-DB-%EC%A0%91%EA%B7%BC%EA%B3%BC-JDBC) 글에서 JDBC를 사용하여 DB 접근 로직을 작성하였다. 하지만 반복되는 중복 코드로 인해 생산성이 떨어졌다. 이를 해결하기 위해 JDBC Template 라이브러리를 도입해보도록한다. JDBC Template는 실무에서도 많이 쓰인다고 한다. 참고로 JDBC Template은 Mybatis와 비슷한 라이브러리라고 한다.
+[전반적인 Spring 생태계 이해 (6) - JDBC를 통한 DB 접근 로직 구현](/posts/전반적인-spring-생태계-이해-5-db-접근과-jdbc/) 글에서 JDBC를 사용하여 DB 접근 로직을 작성하였다. 하지만 반복되는 중복 코드로 인해 생산성이 떨어졌다. 이를 해결하기 위해 JDBC Template 라이브러리를 도입해보도록한다. JDBC Template는 실무에서도 많이 쓰인다고 한다. 참고로 JDBC Template은 Mybatis와 비슷한 라이브러리라고 한다.
 
 ---
 
 ## JDBC Template
 
-위에서 순수 JDBC로 DB 변경 작업을 하였을때, JDBC API 호출 코드에서 반복적인 코드를 제거해준다. 메서드마다 Connection, PreparedStatement, ResultSet, close()을 사용한 코드가 반복적으로 작성했었는데, 스프링 프레임워크에서 제공하는 JDBC Temaplate 라이브러리로 이를 제거를 할수 있다. JDBC Temaplate 라이브러리는 [템플릿 메서드 패턴(Template Method Pattern)](https://devjohnpark.tistory.com/entry/%ED%85%9C%ED%94%8C%EB%A6%BF-%EB%A9%94%EC%84%9C%EB%93%9C-%ED%8C%A8%ED%84%B4Template-Method-Pattern)을 사용하여 반복적인 코드를 제거하면서도 유연하게 구현하였기 때문이다. 허나, JDBC Template을 사용하여도 SQL문은 개발자가 직접 작성해야한다.
+위에서 순수 JDBC로 DB 변경 작업을 하였을때, JDBC API 호출 코드에서 반복적인 코드를 제거해준다. 메서드마다 Connection, PreparedStatement, ResultSet, close()을 사용한 코드가 반복적으로 작성했었는데, 스프링 프레임워크에서 제공하는 JDBC Temaplate 라이브러리로 이를 제거를 할수 있다. JDBC Temaplate 라이브러리는 [템플릿 메서드 패턴(Template Method Pattern)](/posts/java-템플릿-메서드-패턴template-method-pattern/)을 사용하여 반복적인 코드를 제거하면서도 유연하게 구현하였기 때문이다. 허나, JDBC Template을 사용하여도 SQL문은 개발자가 직접 작성해야한다.
 
 #### 스프링 부트 애플리케이션에 JDBC 라이브러리 추가 설정
 

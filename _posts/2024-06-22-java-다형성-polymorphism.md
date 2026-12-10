@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["Instance Variable", "LinkedList", "Polymorphism", "arraylist", "instanceof", "list", "reference variable", "type casting", "vector", "참조변수"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/36/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-%EB%8B%A4%ED%98%95%EC%84%B1-Polymorphism"
 ---
 
 ## 다형성이란?
@@ -122,7 +121,7 @@ class Buyer {
 
 #### 참조변수의 타입 캐스팅이 가능한 이유
 
-기본형 변수와 같이 참조변수도 [타입 캐스팅](https://devjohnpark.tistory.com/entry/java-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%86%90%EC%8B%A4%EA%B3%BC-%EC%A0%95%ED%99%95%EC%84%B1%EC%9D%84-%EC%9C%84%ED%95%9C-%ED%83%80%EC%9E%85-%EC%BA%90%EC%8A%A4%ED%8C%85)이 가능하다. 단, 서로 상속관계에 있는 클래스 사이에서만 가능하여, 하위 클래스 타입의 참조변수를 상위 클래스 타입의 참조변수로 타입 캐스팅이 가능하다. 또한 상위 클래스 타입의 참조변수를 하위 클래스 타입의 참조변수로 타입 캐스팅도 가능하다. **상속 관계에 있는 클래스 타입은 동일한 멤버가 있으므로 타입 캐스팅이 가능한 것이다.**
+기본형 변수와 같이 참조변수도 [타입 캐스팅](/posts/java-데이터-손실과-정확성을-위한-타입-캐스팅/)이 가능하다. 단, 서로 상속관계에 있는 클래스 사이에서만 가능하여, 하위 클래스 타입의 참조변수를 상위 클래스 타입의 참조변수로 타입 캐스팅이 가능하다. 또한 상위 클래스 타입의 참조변수를 하위 클래스 타입의 참조변수로 타입 캐스팅도 가능하다. **상속 관계에 있는 클래스 타입은 동일한 멤버가 있으므로 타입 캐스팅이 가능한 것이다.**
 
 하위 클래스 타입에서 상위 클래스 타입으로 타입 캐스팅하는 것을 up-casting이라 한다. 그리고 상위 클래스 타입에서 하위 클래스 타입으로 타입 캐스팅하는 것을 down-casting이라한다.
 

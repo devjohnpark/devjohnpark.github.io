@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["Exception", "checked exception", "error", "runtimeexception", "unchecked exception"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/41/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9D%98-%EC%97%90%EB%9F%AC-Exception-Error-%ED%81%B4%EB%9E%98%EC%8A%A4"
 ---
 
 ## 프로그램의 에러란?

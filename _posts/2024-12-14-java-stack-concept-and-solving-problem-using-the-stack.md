@@ -5,7 +5,6 @@ categories: ["Data Structure"]
 tags: ["data structure"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/91/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-Stack-concept-and-solving-problem-using-the-stack"
 ---
 
 ## Stack

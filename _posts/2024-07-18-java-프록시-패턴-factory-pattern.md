@@ -5,16 +5,11 @@ categories: ["Design Pattern"]
 tags: ["DI(Dependency Injection)", "ioc(inversion of control)", "proxy pattern"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/51/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/%ED%94%84%EB%A1%9D%EC%8B%9C-%ED%8C%A8%ED%84%B4-Factory-Pattern"
 ---
 
-[DI(Dependency Injection)와 IoC(Inversion of Control)](https://devjohnpark.tistory.com/entry/Java-DI-Dependency-Injection%EC%9D%98-%EC%9D%B4%ED%95%B4%EC%99%80-IoC-DIP-Factory-%ED%8C%A8%ED%84%B4) 글에 이어서, 프록시 패턴(proxy pattern)에 대해서 설명하려고한다. 아래의 프록시 패턴의 코드 예제는 이 링크에 이어서 작성을 한다.
+[DI(Dependency Injection)와 IoC(Inversion of Control)](/posts/java-didependency-injection와-iocinversion-of-control/) 글에 이어서, 프록시 패턴(proxy pattern)에 대해서 설명하려고한다. 아래의 프록시 패턴의 코드 예제는 이 링크에 이어서 작성을 한다.
 
-[[Java] DI(Dependency Injection)와 IoC(Inversion of Control)
-
-의존성 주입(Dependency Injection) 및 IoC, DIP, Factory 패턴을 설명하기 위해서, Oauth를 사용한 애플, 구글, 페이스북 로그인 구현시에 필요한 인증(Authentication)을 예시로 들것이다.객체의 내부에서 의존
-
-devjohnpark.tistory.com](https://devjohnpark.tistory.com/entry/Java-DI-Dependency-Injection%EC%9D%98-%EC%9D%B4%ED%95%B4%EC%99%80-IoC-DIP-Factory-%ED%8C%A8%ED%84%B4)
+[[Java] DI(Dependency Injection)와 IoC(Inversion of Control)](/posts/java-didependency-injection와-iocinversion-of-control/)
 
 ---
 

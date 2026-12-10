@@ -5,16 +5,11 @@ categories: ["Java", "JVM"]
 tags: ["Constructor", "instance", "local variable area", "runtime data are", "this"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/30/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-2-Instance-%EC%83%9D%EC%84%B1%EA%B3%BC-Constructor-%ED%98%B8%EC%B6%9C-%EB%B0%8F-%EC%8B%A4%ED%96%89-%EA%B3%BC%EC%A0%95-Bytecode-%EC%8B%A4%ED%96%89%EA%B3%BC-Runtime-Data-Area%EC%9D%98-%EB%B3%80%ED%99%94"
 ---
 
-앞선, [1. 클래스 파일(.class)의 메모리 로드 과정](https://devjohnpark.tistory.com/entry/Java-%ED%81%B4%EB%9E%98%EC%8A%A4-%ED%8C%8C%EC%9D%BCclass%EC%9D%98-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%A1%9C%EB%93%9C-%EA%B3%BC%EC%A0%95-ytecode-%EC%8B%A4%ED%96%89%EA%B3%BC-Runtime-Data-Area%EC%9D%98-%EB%B3%80%ED%99%94) 내용에 이어서 인스턴스(Instance) 생성과 생성자(Constructor) 호출 및 실행 과정을 다룰것이다. 생성자에 대한 내용은 [Constructor](https://devjohnpark.tistory.com/entry/Java-Constructor-this-this)에 설명되어있다.
+앞선, [1. 클래스 파일(.class)의 메모리 로드 과정](/posts/java-클래스-파일의-메모리-로드-과정-bytecode-실행과-runtime-data-area의-변화-1/) 내용에 이어서 인스턴스(Instance) 생성과 생성자(Constructor) 호출 및 실행 과정을 다룰것이다. 생성자에 대한 내용은 [Constructor](/posts/java-생성자-constructor/)에 설명되어있다.
 
-[[Java] 1. 클래스 파일의 메모리 로드 과정 - Bytecode 실행과 Runtime Data Area의 변화
-
-OverviewJava 프로그램이 실행되면서 JVM의 메모리 구조는 어떻게 변화할까 궁금하였다. 해당 과정을 이해하기 위해, 바이트 코드를 명령어와 JVM의 Runtime Data Area와 맵핑시키면서 분석하였다. 또한
-
-devjohnpark.tistory.com](https://devjohnpark.tistory.com/entry/Java-%ED%81%B4%EB%9E%98%EC%8A%A4-%ED%8C%8C%EC%9D%BCclass%EC%9D%98-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%A1%9C%EB%93%9C-%EA%B3%BC%EC%A0%95-ytecode-%EC%8B%A4%ED%96%89%EA%B3%BC-Runtime-Data-Area%EC%9D%98-%EB%B3%80%ED%99%94)
+[[Java] 1. 클래스 파일의 메모리 로드 과정 - Bytecode 실행과 Runtime Data Area의 변화](/posts/java-클래스-파일의-메모리-로드-과정-bytecode-실행과-runtime-data-area의-변화-1/)
 
 ## Instance 생성
 

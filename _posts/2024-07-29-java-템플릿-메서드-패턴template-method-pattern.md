@@ -5,7 +5,6 @@ categories: ["Design Pattern"]
 tags: ["Template method pattern"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/63/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/%ED%85%9C%ED%94%8C%EB%A6%BF-%EB%A9%94%EC%84%9C%EB%93%9C-%ED%8C%A8%ED%84%B4Template-Method-Pattern"
 ---
 
 ## 템플릿과 템플릿 메서드 패턴

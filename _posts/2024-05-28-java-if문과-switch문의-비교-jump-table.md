@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["branch table", "jump table", "switch"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/13/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-if%EB%AC%B8%EA%B3%BC-switch%EB%AC%B8%EC%9D%98-%EB%B9%84%EA%B5%90-Jump-Table"
 ---
 
 if문에서는 어떠한 조건이 true을 만족할때까지 순차적으로 조건식을 확인해야한다. 그러므로 경우의 수가 많아질수록 조건식(if-else)이 많아져서, 조건식에 대한 처리시간이 많이 걸린다.

@@ -5,10 +5,9 @@ categories: ["Spring"]
 tags: ["EntityManager", "Java Reflection", "annotation", "dynamic proxy", "jpa", "proxy pattern", "spring", "transaction"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/70/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Spring-CGLIB%EB%A1%9C-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%9E%90%EB%8F%99-%EA%B4%80%EB%A6%AC-%EC%9B%90%EB%A6%AC-%EA%B5%AC%ED%98%84"
 ---
 
-[JDK Dynamic Proxy로 EntityManager 생명주기 자동 관리 원리 구현](https://devjohnpark.tistory.com/entry/JPA-JDK-Dynamic-Proxy%EB%A1%9C-EntityManager-%EC%83%9D%EB%AA%85%EC%A3%BC%EA%B8%B0-%EC%9E%90%EB%8F%99-%EA%B4%80%EB%A6%AC-%EC%9B%90%EB%A6%AC-%EA%B5%AC%ED%98%84)에서 프록시 객체를 통해 EntityManager 인터페이스의 메서드가 호출될때마다, 런타임에 EntityManager 구현체를 지연 생성 후 메서드 호출이 가능하도록 구현하였다.
+[JDK Dynamic Proxy로 EntityManager 생명주기 자동 관리 원리 구현](/posts/spring-jdk-dynamic-proxy로-entitymanager-생명주기-자동-관리-원리-구현/)에서 프록시 객체를 통해 EntityManager 인터페이스의 메서드가 호출될때마다, 런타임에 EntityManager 구현체를 지연 생성 후 메서드 호출이 가능하도록 구현하였다.
 
 이어서 트랜잭션 스코프를 나타내는 @Transactional 애노테이션을 붙인 메서드 내에서 EntityManager 구현체의 생명주기가 관리될수 있도록 구현할것이다.
 
@@ -406,7 +405,7 @@ public class JpaTransactionManager {
 }
 ```
 
-위의 코드에서 JDK Dynamic Proxy를 사용한 JdkDynamicProxyFactory을 통해 EntityManager 프록시 구현체를 생성한다. 여러 EntityManager 구현체들의 생명주기를 자동으로 관리하기 위해서, JDK Dynamic Proxy를 사용하여 프록시 객체를 생성하는 것이다. 자세한 내용은 [JDK Dynamic Proxy로 EntityManager 생명주기 자동 관리 원리 구현](https://devjohnpark.tistory.com/entry/JPA-JDK-Dynamic-Proxy%EB%A1%9C-EntityManager-%EC%83%9D%EB%AA%85%EC%A3%BC%EA%B8%B0-%EC%9E%90%EB%8F%99-%EA%B4%80%EB%A6%AC-%EC%9B%90%EB%A6%AC-%EA%B5%AC%ED%98%84)에 설명되어 있다.
+위의 코드에서 JDK Dynamic Proxy를 사용한 JdkDynamicProxyFactory을 통해 EntityManager 프록시 구현체를 생성한다. 여러 EntityManager 구현체들의 생명주기를 자동으로 관리하기 위해서, JDK Dynamic Proxy를 사용하여 프록시 객체를 생성하는 것이다. 자세한 내용은 [JDK Dynamic Proxy로 EntityManager 생명주기 자동 관리 원리 구현](/posts/spring-jdk-dynamic-proxy로-entitymanager-생명주기-자동-관리-원리-구현/)에 설명되어 있다.
 
 그리고 이 프록시 객체를 통해 EntityManager 구현체로부터 EntityTransaction 구현체를 가져와서 참조한다.
 

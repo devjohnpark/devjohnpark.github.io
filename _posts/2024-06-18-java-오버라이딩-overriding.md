@@ -5,12 +5,11 @@ categories: ["Java", "Java Language"]
 tags: ["Exception", "Instance Variable", "Override", "access modifier", "super", "super()", "vtable"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/33/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-Overriding"
 ---
 
 ## 오버라이딩의 역할
 
-Override는 말그 대로 메서드 위에 올라타는 것이며, 상위 클래스의 메서드를 하위 클래스의 맞게 변경해야하는 경우에 메서드를 오버라이딩(Overiding)한다. [Overloading](https://devjohnpark.tistory.com/entry/Java-Overloading)과 용어는 비슷하지만, Overloading은 없던 메서드를 새로 구현한 것이고, Overriding은 상속받은 메서드의 구현부를 변경하는 것이다.
+Override는 말그 대로 메서드 위에 올라타는 것이며, 상위 클래스의 메서드를 하위 클래스의 맞게 변경해야하는 경우에 메서드를 오버라이딩(Overiding)한다. [Overloading](/posts/java-오버로딩-overloading/)과 용어는 비슷하지만, Overloading은 없던 메서드를 새로 구현한 것이고, Overriding은 상속받은 메서드의 구현부를 변경하는 것이다.
 
 아래의 Point 클래스를 상속받은 Point3D 클래스에서 getLocation 메서드를 해당 클래스에 맞게 인스턴스 변수 z의 출력이 필요하다. 그리하여 오버라이딩을하여 Point3D 클래스에 맞게 메서드 구현부를 변경하였다. 메서드 선언부(메서드명, 매개변수, 반환 타입)는 오버라이드할 메서드와 동일해야한다.
 

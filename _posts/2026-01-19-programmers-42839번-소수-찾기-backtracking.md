@@ -4,7 +4,6 @@ date: 2026-01-19 14:18:49 +0900
 categories: ["Coding Test", "Exhaustive search"]
 tags: ["Backtracking"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Programmers-42839%EB%B2%88-%EC%86%8C%EC%88%98-%EC%B0%BE%EA%B8%B0-%EB%B0%B1%ED%8A%B8%EB%9E%98%ED%82%B9"
 ---
 
 ## 1. 문제 파악

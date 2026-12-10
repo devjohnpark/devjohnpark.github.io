@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["Call by value", "Method", "class method", "instance method", "recursive call", "static method"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/25/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-Method"
 ---
 
 ## Method란?
@@ -168,7 +167,7 @@ mv.divide(10, 0);
 
 메서드의 종류에는 클래스 메서드(Class Method)와 인스턴스 메서드(Instance Method)있다. static을 붙이면 클래스 메서드이고, 붙이지 않으면 인스턴스 메서드이다.
 
-메서드는 데이터에 대한 동작을 수행하는 기능이다. **인스턴스 메서드는 인스턴스 변수를 사용하여 작업을 수행하기 위한 것이고 클래스 메서드(static method)는 클래스 변수(static variable)를 사용한 작업을 하기 위해서 있다. 그리하여 인스턴스 변수를 사용하지 않으면, 일반적으로 클래스 메서드로 선언한다.** [선언에 따른 변수의 종류](https://devjohnpark.tistory.com/entry/%EB%B3%80%EC%88%98%EC%99%80-%EB%A9%94%EC%84%9C%EB%93%9C%EC%9D%98-%EC%A2%85%EB%A5%98)
+메서드는 데이터에 대한 동작을 수행하는 기능이다. **인스턴스 메서드는 인스턴스 변수를 사용하여 작업을 수행하기 위한 것이고 클래스 메서드(static method)는 클래스 변수(static variable)를 사용한 작업을 하기 위해서 있다. 그리하여 인스턴스 변수를 사용하지 않으면, 일반적으로 클래스 메서드로 선언한다.** [선언에 따른 변수의 종류](/posts/java-선언에-따른-변수의-종류/)
 
 **클래스 파일이 메모리에 로드되는 시점에 클래스 메서드와 인스턴스 메서드의 코드는 모두 동시에 로드되지만, 메서드에 참조 가능한 시점이 다르다.** 클래스 메서드는 클래스 파일이 로드될 때 메서드의 참조를 가지게 되고, 인스턴스 메서드는 각 인스턴스가 생성될 때 해당 메서드의 참조를 가지게 된다. 따라서 인스턴스 메서드는 클래스 메서드를 호출할 수 있지만, 클래스 메서드는 인스턴스 메서드를 호출 할 수 없다.
 
@@ -230,7 +229,7 @@ public class VariablesMethods {
 
 인스턴스 메서드는 인스턴스를 생성하고 인스턴스를 참조하여 호출이 가능하다.
 
-**메서드 내에서 인스턴스 변수를 사용하지 않다면 static을 붙이는 것을 고려하는 것이 좋다. 인스턴스 메서드는 실행시, 호출되어야 할 메서드를 찾는 과정이 추가적으로 필요하다. 해당 인스턴스가 어떤 클래스에 속하는지를 확인하고, 그 클래스의 메서드를 검색해야한다. 그러나 클래스 메서드는 클래스 레벨의 메서드로 검색없이 바로 실행될 수 있다. 이렇게 호출시, 클래스 메서드로 실행 속도면에서 이점을 얻을 수 있다.** 자세한 내용은 뒤의 글들에서 찾아볼수 있다. [메서드의 종류와 호출 과정 및 디스패치](https://devjohnpark.tistory.com/entry/Java-%EC%A2%85%EB%A5%98%EB%B3%84-%EB%A9%94%EC%84%9C%EB%93%9C-%ED%98%B8%EC%B6%9C-%EA%B3%BC%EC%A0%95%EA%B3%BC-Dispatch), [Bytecode 실행 과정에 따른 Runtime Data Area의 변화](https://devjohnpark.tistory.com/entry/Java-Bytecode%EC%99%80-Runtime-Data-Area%EC%9C%BC%EB%A1%9C-%EB%B3%B4%EB%8A%94-%EB%8F%99%EC%9E%91-%EA%B3%BC%EC%A0%95)
+**메서드 내에서 인스턴스 변수를 사용하지 않다면 static을 붙이는 것을 고려하는 것이 좋다. 인스턴스 메서드는 실행시, 호출되어야 할 메서드를 찾는 과정이 추가적으로 필요하다. 해당 인스턴스가 어떤 클래스에 속하는지를 확인하고, 그 클래스의 메서드를 검색해야한다. 그러나 클래스 메서드는 클래스 레벨의 메서드로 검색없이 바로 실행될 수 있다. 이렇게 호출시, 클래스 메서드로 실행 속도면에서 이점을 얻을 수 있다.** 자세한 내용은 뒤의 글들에서 찾아볼수 있다. [메서드의 종류와 호출 과정 및 디스패치](/posts/java-메서드의-종류와-호출-과정-및-디스패치/), [Bytecode 실행 과정에 따른 Runtime Data Area의 변화](/posts/java-클래스-파일의-메모리-로드-과정-bytecode-실행과-runtime-data-area의-변화-1/)
 
 인스턴스 메서드를 검색 과정은 다음과 같으며, 클래스 상속과 관련하여 추가적인 검색 작업으로 인한 오버헤드가 발생할 수 있음을 알 수 있다.
 

@@ -3,7 +3,6 @@ title: "ORM(JPA)으로 RDB 관점을 흐리지 않고 개발하는 법"
 date: 2026-06-25 16:57:11 +0900
 categories: ["Database", "설계"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/RDB%EC%9D%98-%EA%B4%80%EA%B3%84-%EC%A4%91%EC%8B%AC-%EC%82%AC%EA%B3%A0%EB%A5%BC-%ED%95%B4%EC%B9%98%EC%A7%80-%EC%95%8A%EC%9C%BC%EB%A9%B4%EC%84%9C-JPA%EB%A5%BC-%EC%82%AC%EC%9A%A9"
 ---
 
 ## 개요

@@ -5,10 +5,9 @@ categories: ["Spring"]
 tags: ["Repository", "TDD", "gradle", "service", "unit test"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/58/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-2-%EC%9C%A0%EB%8B%9B-%ED%85%8C%EC%8A%A4%ED%8A%B8Unit-Test"
 ---
 
-이전의 [전반적인 Spring 생태계 이해 (1) - 웹 애플리케이션 계층](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-1-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EA%B3%84%EC%B8%B5-%EA%B5%AC%ED%98%84)에서 구현한 Repository와 Service를 구현했던 코드를 검증하기 위한 유닛 테스트 코드를 작성할 것이다.
+이전의 [전반적인 Spring 생태계 이해 (1) - 웹 애플리케이션 계층](/posts/전반적인-spring-생태계-이해-1-웹-애플리케이션-계층-구현/)에서 구현한 Repository와 Service를 구현했던 코드를 검증하기 위한 유닛 테스트 코드를 작성할 것이다.
 
 ---
 
@@ -359,7 +358,7 @@ MemberServiceTest 객체에서는 테스트 케이스가 독립적으로 실행�
 
 그리고 MemberService 객체는 Member 도메인 객체의 처리를 요청하기 위해MemoryMemberRepository 객체의 참조가 필요했다. **그러므로, MemberService 클래스의 생성자 매개변수로 MemoryMemberRepository 객체를 주입시켜주면된다.**
 
-이렇게 클래스 외부에서 의존성을 주입 시키는 것을 [DI(Dependency Injection)](https://devjohnpark.tistory.com/entry/Java-DI-Dependency-Injection%EC%9D%98-%EC%9D%B4%ED%95%B4%EC%99%80-IoC-DIP-Factory-%ED%8C%A8%ED%84%B4)라고한다.
+이렇게 클래스 외부에서 의존성을 주입 시키는 것을 [DI(Dependency Injection)](/posts/java-didependency-injection와-iocinversion-of-control/)라고한다.
 
 ```java
 class MemberServiceTest {  

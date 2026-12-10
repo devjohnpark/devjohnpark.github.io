@@ -4,7 +4,6 @@ date: 2025-07-02 12:49:43 +0900
 categories: ["Coding Test", "String"]
 tags: ["LeetCode", "Palindromic", "String", "substring"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Leetcode-5%EB%B2%88-%EC%B5%9C%EB%8C%80%EA%B8%B8%EC%9D%B4-palindromic-%EB%B6%80%EB%B6%84-%EB%AC%B8%EC%9E%90%EC%97%B4"
 ---
 
 문제 링크: <https://leetcode.com/problems/longest-palindromic-substring/description/>

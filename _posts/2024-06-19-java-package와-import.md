@@ -4,7 +4,6 @@ date: 2024-06-19 23:08:50 +0900
 categories: ["Java", "Java Language"]
 tags: ["Import", "package"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Package%EC%99%80-CLASSPATH"
 ---
 
 #### Package란?

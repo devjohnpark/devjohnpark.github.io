@@ -5,7 +5,6 @@ categories: ["Java", "JVM"]
 tags: ["CISC", "CPU", "RISC", "arm", "computer architecture", "cpu architecture", "instruction", "jvm interpreter", "jvm jit compiler", "x86"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/18/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-JVM%EA%B3%BC-CPU%EC%9D%98-%ED%98%B8%ED%99%98%EC%84%B1"
 ---
 
 Java로 작성한 프로그램의 독립성을 위해서는 JVM 역할이 필요하다. 결국, JVM은 CPU와 OS에 종속되기 때문이다. 그렇다면 그중 CPU의 어떤 부분이 JVM과의 호환이 필요한지를 알아보고, 어떻게 JVM으로 해결했는지 자세하게 파헤쳐볼것이다.

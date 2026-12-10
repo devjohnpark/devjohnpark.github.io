@@ -5,10 +5,9 @@ categories: ["Spring"]
 tags: ["Dependency Injection", "Spring IoC Container", "compenentscan", "configuration", "spring bean"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/59/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-3-Spring-Bean-%EB%93%B1%EB%A1%9D"
 ---
 
-[전반적인 Spring 생태계 이해 (1) - 웹 애플리케이션 계층](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-1-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EA%B3%84%EC%B8%B5-%EA%B5%AC%ED%98%84)과 [전반적인 Spring 생태계 이해 (2) - 유닛 테스트(Unit Test)](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-2-%EC%9C%A0%EB%8B%9B-%ED%85%8C%EC%8A%A4%ED%8A%B8Unit-Test)에 이어서, 스프링 기반의 웹 애플리케이션에서 각 계층에 해당하는 객체를 생성하고 의존관계를 설정하는 스프링 빈(Spring Bean) 등록 방식에 대해서 작성한 글이다.
+[전반적인 Spring 생태계 이해 (1) - 웹 애플리케이션 계층](/posts/전반적인-spring-생태계-이해-1-웹-애플리케이션-계층-구현/)과 [전반적인 Spring 생태계 이해 (2) - 유닛 테스트(Unit Test)](/posts/전반적인-spring-생태계-이해-2-유닛-테스트unit-test/)에 이어서, 스프링 기반의 웹 애플리케이션에서 각 계층에 해당하는 객체를 생성하고 의존관계를 설정하는 스프링 빈(Spring Bean) 등록 방식에 대해서 작성한 글이다.
 
 ---
 
@@ -190,7 +189,7 @@ public class SpringConfigByCGLIB extends SpringConfig {
 
 위의 코드에서 빈 생성은 부모 클래스의 메서드 호출하여 수행하고, 빈이 등록되어있는지는 자식 클래스에서 수행하고 빈을 반환하도록 할 수 있다. 이로써, 싱글 톤으로 어떻게 빈이 생성 가능한지를 알 수 있었다.
 
-이렇게 빈을 구성하는 기존의 객체에대가, 등록된 빈을 확인하는 추가적인 기능을 더해서 수행하는 대리 객체를 생성하여 사용하는 방식은 [Proxy Pattern](https://devjohnpark.tistory.com/entry/%ED%94%84%EB%A1%9D%EC%8B%9C-%ED%8C%A8%ED%84%B4-Factory-Pattern)의 일종이다.
+이렇게 빈을 구성하는 기존의 객체에대가, 등록된 빈을 확인하는 추가적인 기능을 더해서 수행하는 대리 객체를 생성하여 사용하는 방식은 [Proxy Pattern](/posts/java-프록시-패턴-factory-pattern/)의 일종이다.
 
 ---
 

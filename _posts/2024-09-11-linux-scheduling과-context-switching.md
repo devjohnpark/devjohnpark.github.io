@@ -5,10 +5,9 @@ categories: ["Linux"]
 tags: ["Context-Switching", "PCB", "Scheduler", "Scheduling", "Web Application Server", "cpu-bound", "i/o-bound", "multi tasking"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/76/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/PCB%EC%99%80-Scheduling"
 ---
 
-[Multi Tasking와 Multi Processing](https://devjohnpark.tistory.com/entry/Multi-Tasking%EC%99%80-Multi-Processing)에서 언급한 OS의 Scheduling을 이해를 위한 글이다.
+[Multi Tasking와 Multi Processing](/posts/linux-multi-tasking와-multi-processing/)에서 언급한 OS의 Scheduling을 이해를 위한 글이다.
 
 ---
 

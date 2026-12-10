@@ -4,10 +4,9 @@ date: 2024-09-17 23:14:31 +0900
 categories: ["Java", "Java Language"]
 tags: ["File", "buffer", "byte stream"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-Byte-Stream%EC%9D%98-%EC%82%AC%EC%9A%A9%EB%B2%95"
 ---
 
-프로그램이 종료될때, 사용하고 닫지 않는 스트림을 JVM이 자동적으로 닫아 주기는 하지만, 스트림을 사용해서 모든 작업을 마치고 난 후에는 close()을 호출해서 스트림을 반드시 닫아서 사용하던 I/O 자원을 반환해야한다. Java 7 이후로는 **try-with-resources** 문법이 도입되어, 스트림을 명시적으로 닫지 않아도 자동으로 자원이 해제되도록 할 수 있다. 이 문법은 AutoCloseable 인터페이스를 구현하는 클래스(예: 모든 스트림 클래스)에서 지원된다. 자세한 내용은 [예외 처리 (Exception Handling)](https://devjohnpark.tistory.com/entry/%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC-Exception-Handling)에 설명되어있다.
+프로그램이 종료될때, 사용하고 닫지 않는 스트림을 JVM이 자동적으로 닫아 주기는 하지만, 스트림을 사용해서 모든 작업을 마치고 난 후에는 close()을 호출해서 스트림을 반드시 닫아서 사용하던 I/O 자원을 반환해야한다. Java 7 이후로는 **try-with-resources** 문법이 도입되어, 스트림을 명시적으로 닫지 않아도 자동으로 자원이 해제되도록 할 수 있다. 이 문법은 AutoCloseable 인터페이스를 구현하는 클래스(예: 모든 스트림 클래스)에서 지원된다. 자세한 내용은 [예외 처리 (Exception Handling)](/posts/java-예외-처리-exception-handling/)에 설명되어있다.
 
 ---
 

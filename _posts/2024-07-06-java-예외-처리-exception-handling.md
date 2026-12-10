@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["AutoCloseable", "Try-catch-finally", "try-with-resources"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/42/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC-Exception-Handling"
 ---
 
 ## 예외 처리 유무에 따른 프로그램 실행 상태
@@ -419,7 +418,7 @@ public class TryCatchFinallyThrowNonThrow {
 
 자바에서 파일을 read() 후에 close() 메서드를 호출해야 한다. 파일을 열은 후에 닫지 않으면 자원 누수(Resource Leak)가 발생하여 시스템 성능과 안정성에 악영향을 미칠 수 있기 때문이다.
 
-만일, 파일을 열은 후에 닫지 않으면 참조되던 파일 시스템의 자원이 메모리에서 해제되지 않아서 자원 누수(Resource Leak)가 발생할 수 있다. 자원이 누수되면 프로세스나 시스템에 열 수 있는 파일의 수가 줄어들며, 결국 새 파일을 열 수 없게 될수 있다. 자세한 내용은 [리눅스의 I/O 자원 관리](https://devjohnpark.tistory.com/entry/Linux%EC%9D%98-IO-%EC%9E%90%EC%9B%90-%EA%B4%80%EB%A6%AC) 설명하였다.
+만일, 파일을 열은 후에 닫지 않으면 참조되던 파일 시스템의 자원이 메모리에서 해제되지 않아서 자원 누수(Resource Leak)가 발생할 수 있다. 자원이 누수되면 프로세스나 시스템에 열 수 있는 파일의 수가 줄어들며, 결국 새 파일을 열 수 없게 될수 있다. 자세한 내용은 [리눅스의 I/O 자원 관리](/posts/linux-리눅스의-파일-io-자원-관리/) 설명하였다.
 
 #### try-with-resources문의 역할과 필요성
 

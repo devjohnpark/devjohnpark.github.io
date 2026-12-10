@@ -4,7 +4,6 @@ date: 2025-07-21 16:30:11 +0900
 categories: ["Coding Test", "LinkedList"]
 tags: ["LinkedList", "Stack", "find mind node", "reverse"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Leetcode-143%EB%B2%88-Reorder-List"
 ---
 
 #### 1. 문제 파악

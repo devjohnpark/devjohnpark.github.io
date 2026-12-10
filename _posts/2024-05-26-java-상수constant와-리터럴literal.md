@@ -4,7 +4,6 @@ date: 2024-05-26 16:07:11 +0900
 categories: ["Java", "Java Language"]
 tags: ["Constant", "literal"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/java-%EC%83%81%EC%88%98Constant%EC%99%80-%EB%A6%AC%ED%84%B0%EB%9F%B4Literal"
 ---
 
 ## 상수 (Constant)

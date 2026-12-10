@@ -5,10 +5,9 @@ categories: ["Spring"]
 tags: ["Connection Pool", "Dependency Injection", "H2", "JDBC", "OCP", "connection", "db 접근 기술", "hikariCP", "transaction"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/62/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-6-JDBC%EB%A5%BC-%ED%86%B5%ED%95%9C-DB-%EC%A0%91%EA%B7%BC-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84"
 ---
 
-[전반적인 Spring 생태계 이해 (5) - DB 접근과 JDBC](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-5-DB-%EC%A0%91%EA%B7%BC%EA%B3%BC-JDBC) 글에서 java 애플케이션 서버에서 DB 서버로의 접근에 대한 중요 내용을 다루었다. 이제는 JDBC를 사용하여 웹 애플레케이션 계층의 Reposotiory에서 DB 접근 로직을 작성할 것이다. 그 다음 기존의 메모리 용 Repository를 사용했던것을 실제 DB용 Repository로 객체를 변경을 한다.
+[전반적인 Spring 생태계 이해 (5) - DB 접근과 JDBC](/posts/전반적인-spring-생태계-이해-5-db-접근과-jdbc/) 글에서 java 애플케이션 서버에서 DB 서버로의 접근에 대한 중요 내용을 다루었다. 이제는 JDBC를 사용하여 웹 애플레케이션 계층의 Reposotiory에서 DB 접근 로직을 작성할 것이다. 그 다음 기존의 메모리 용 Repository를 사용했던것을 실제 DB용 Repository로 객체를 변경을 한다.
 
 ---
 
@@ -301,7 +300,7 @@ close 메서드를 실행하는 주요 이유는 클라이언트(애플리케이
 
 ![image7](/assets/img/posts/62/07.png)
 
-JVM 프로세스와 MySQL 프로세스에 의해서 파일 디스크립터가 참조하는 열린 파일의 참조 카운터가 0이 되지 않으면, 이 파일을 참조하는데 필요한 여러 데이터들이 메모리의 커널 영역에 로드된 상태로 남아있어 자원 누수(Resource Leak)가 될수있다. 자세한 내용은 [Linux의 IO 자원 관리](https://devjohnpark.tistory.com/entry/Linux%EC%9D%98-IO-%EC%9E%90%EC%9B%90-%EA%B4%80%EB%A6%AC) 설명하였다.
+JVM 프로세스와 MySQL 프로세스에 의해서 파일 디스크립터가 참조하는 열린 파일의 참조 카운터가 0이 되지 않으면, 이 파일을 참조하는데 필요한 여러 데이터들이 메모리의 커널 영역에 로드된 상태로 남아있어 자원 누수(Resource Leak)가 될수있다. 자세한 내용은 [Linux의 IO 자원 관리](/posts/linux-리눅스의-파일-io-자원-관리/) 설명하였다.
 
 #### 클라이언트 리소스 해제
 
@@ -370,7 +369,7 @@ Spring Boot에 내장된 HikariCP 커넥션 풀 라이브러리를 사용하여,
 
 **이렇게 인터페이스를 통해 확장에는 열려있고 수정 에는 닫혀있도록 개방-폐쇄 원칙(OCP, Open-Closed Principle)을 지킬수 있다.**
 
-스프링의 [DI(Dependencies Injection)](https://devjohnpark.tistory.com/entry/Java-DI-Dependency-Injection%EC%9D%98-%EC%9D%B4%ED%95%B4%EC%99%80-IoC-DIP-Factory-%ED%8C%A8%ED%84%B4)을 사용하면 **기존 코드를 전혀 손대지 않고, 설정만으로 구현 클 래스를 변경**할 수 있는 것을 알 수 있었다.
+스프링의 [DI(Dependencies Injection)](/posts/java-didependency-injection와-iocinversion-of-control/)을 사용하면 **기존 코드를 전혀 손대지 않고, 설정만으로 구현 클 래스를 변경**할 수 있는 것을 알 수 있었다.
 
 ---
 

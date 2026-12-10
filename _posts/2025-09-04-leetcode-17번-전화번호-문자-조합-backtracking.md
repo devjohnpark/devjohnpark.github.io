@@ -4,7 +4,6 @@ date: 2025-09-04 10:29:37 +0900
 categories: ["Coding Test", "Exhaustive search"]
 tags: ["Backtracking", "dfs", "graph"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Leetcode-17%EB%B2%88-%EC%A0%84%ED%99%94%EB%B2%88%ED%98%B8-%EB%AC%B8%EC%9E%90-%EC%A1%B0%ED%95%A9"
 ---
 
 ## 1. 문제 파악

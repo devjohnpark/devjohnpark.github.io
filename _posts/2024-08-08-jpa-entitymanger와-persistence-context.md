@@ -5,16 +5,15 @@ categories: ["JPA"]
 tags: ["Database", "entityManagerFactory", "entitymanger", "jpa", "persistence context", "transactioin"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/68/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/JPA-EntityManger%EC%99%80-Persistence-Context"
 ---
 
-앞서 [JPA(Java Persistence API)](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-9-JPA)의 간략하게 개념과 적용하는 것에 대해 설명하였다. 이번엔 JPA에서 중요한 개념인 EntityManger와 Persistence Context에 대해서 알아보았다.
+앞서 [JPA(Java Persistence API)](/posts/전반적인-spring-생태계-이해-9-jpa/)의 간략하게 개념과 적용하는 것에 대해 설명하였다. 이번엔 JPA에서 중요한 개념인 EntityManger와 Persistence Context에 대해서 알아보았다.
 
 ---
 
 ## Entity
 
-Entity는 데이터베이스의 테이블을 모델링한 클래스로서 본질적인 객체를 뜻한다. Entity 는 [Web Application Layer](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-1-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EA%B3%84%EC%B8%B5-%EA%B5%AC%ED%98%84)에서 Domain Layer에 해당하며, 객체 지향 중심으로 설계하는 애플리케이션에서 데이터베이스의 테이블을 객체로 다루기 위해 Domain 객체로 표현한다. 그리하여 Domain을 Entity로 지정하면, 애플리케이션 로직은 Domain을 대상으로 DB에 반영할수 있게된다.
+Entity는 데이터베이스의 테이블을 모델링한 클래스로서 본질적인 객체를 뜻한다. Entity 는 [Web Application Layer](/posts/전반적인-spring-생태계-이해-1-웹-애플리케이션-계층-구현/)에서 Domain Layer에 해당하며, 객체 지향 중심으로 설계하는 애플리케이션에서 데이터베이스의 테이블을 객체로 다루기 위해 Domain 객체로 표현한다. 그리하여 Domain을 Entity로 지정하면, 애플리케이션 로직은 Domain을 대상으로 DB에 반영할수 있게된다.
 
 다음 코드에서 Member 도메인 클래스를 @Entity annotation으로 지정하였다.
 
@@ -58,7 +57,7 @@ jakarta.persistence는 Jakarta Persistence API(JPA)를 나타내며, 자바 객�
 
 ## EntityManager
 
-데이터베이스에서 트랜잭션이 커밋되어야 DB에 반영되기 때문에, entity 객체를 즉각적으로 DB에 반영하는 것은 불가하다. 그리하여 entity 객체의 생성부터 DB 동기화까지의 상태를 관리하는 것이 EntityManager 구현체이다. 이는 entity 객체와 DB 테이블은 서로 연결되어 있는 상태라고 볼수 있으며, EntityManager 구현체는 트랜잭션 동안의 entity 객체와 DB 테이블간의 세션(Session)을 뜻한다. 이 세션은 트랜잭션을 마치기전까지 entity와 DB 테이블간의 상태를 유지해야되므로 stateful session이다. Stateful Session 관련한 내용은 [[JDBC] Connection에 대한 고찰](https://devjohnpark.tistory.com/entry/JDBC-Connection%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0)에서 이해할수 있을것이다.
+데이터베이스에서 트랜잭션이 커밋되어야 DB에 반영되기 때문에, entity 객체를 즉각적으로 DB에 반영하는 것은 불가하다. 그리하여 entity 객체의 생성부터 DB 동기화까지의 상태를 관리하는 것이 EntityManager 구현체이다. 이는 entity 객체와 DB 테이블은 서로 연결되어 있는 상태라고 볼수 있으며, EntityManager 구현체는 트랜잭션 동안의 entity 객체와 DB 테이블간의 세션(Session)을 뜻한다. 이 세션은 트랜잭션을 마치기전까지 entity와 DB 테이블간의 상태를 유지해야되므로 stateful session이다. Stateful Session 관련한 내용은 [[JDBC] Connection에 대한 고찰](/posts/jdbc-connection에-대한-고찰/)에서 이해할수 있을것이다.
 
 그래서 JPA의 구현체 Hiberante ORM에서 EntityManager 인터페이스를 extends하여 Session 인터페이스로 표현하였다. 
 

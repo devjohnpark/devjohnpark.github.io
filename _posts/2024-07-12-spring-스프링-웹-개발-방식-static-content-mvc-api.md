@@ -5,7 +5,6 @@ categories: ["Spring"]
 tags: ["API", "MVC", "Spring Boot", "Static Content", "http", "json", "template engine"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/49/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Spring-%EC%9B%B9-%EA%B0%9C%EB%B0%9C-%EA%B8%B0%EC%B4%88-Static-Content-MVC-API"
 ---
 
 Spring 웹 개발 방식은 크게 3가지 방식으로 나눌수있다. 정적 컨텐츠(Static Content), MVC(Model-View-Controller) 그리고 API(Application Programming Interface)가 있다.
@@ -210,7 +209,7 @@ public class HelloController {
 
 그러나 컨트롤러에서 반환하는 값이 객체일 경우에는 디폴트로 JSON 형식으로 데이터를 변환하여 응답한다.
 
-helloApi 메서드에서는 내부 클래스([Inner Class](https://devjohnpark.tistory.com/entry/Java-Inner-Class-%EB%82%B4%EB%B6%80-%ED%81%B4%EB%9E%98%EC%8A%A4))인 Hello 클래스의 객체를 반환한다. 이때 객체는 기본적으로 JSON 형식으로 변환하여 응답하게 된다. 
+helloApi 메서드에서는 내부 클래스([Inner Class](/posts/java-inner-class-내부-클래스/))인 Hello 클래스의 객체를 반환한다. 이때 객체는 기본적으로 JSON 형식으로 변환하여 응답하게 된다. 
 
 ![image5](/assets/img/posts/49/05.png)
 

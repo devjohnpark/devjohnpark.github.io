@@ -4,7 +4,6 @@ date: 2025-07-14 14:31:31 +0900
 categories: ["Coding Test", "Array"]
 tags: ["LeetCode", "array"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Leetcode-238%EB%B2%88-Product-of-Array-Except-Self"
 ---
 
 ## 1. 문제 파악

@@ -4,7 +4,6 @@ date: 2026-01-23 11:05:46 +0900
 categories: ["Coding Test", "Exhaustive search"]
 tags: ["brute Force"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Programmers-42842-%EC%B9%B4%ED%8E%AB-Brute-Force"
 ---
 
 ## 1. 문제 파악

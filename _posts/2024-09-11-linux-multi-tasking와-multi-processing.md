@@ -5,7 +5,6 @@ categories: ["Linux"]
 tags: ["Multi Processing", "OS", "Process", "multi tasking", "thread"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/75/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Linux-Multi-Tasking%EC%99%80-Multi-Processing"
 ---
 
 ## Multi Tasking
@@ -30,7 +29,7 @@ tistory_url: "https://devjohnpark.tistory.com/entry/Linux-Multi-Tasking%EC%99%80
 
 ![image2](/assets/img/posts/75/02.png)
 
-**정확하게는 CPU에 어떤 프로그램이 얼마만큼 실행될지는 OS가 결정하는데 이를 스케줄링(Scheduling)이라 한다. 이때 단순히 시간만으로 작업을 분할하지 않고, CPU를 최대한 활용할 수 있는 다양한 우선순위와 최적화 기법을 사용한다.** 자세한 설명은 [Scheduling and Context Switching](https://devjohnpark.tistory.com/entry/PCB%EC%99%80-Scheduling)에 기재되어 있다.
+**정확하게는 CPU에 어떤 프로그램이 얼마만큼 실행될지는 OS가 결정하는데 이를 스케줄링(Scheduling)이라 한다. 이때 단순히 시간만으로 작업을 분할하지 않고, CPU를 최대한 활용할 수 있는 다양한 우선순위와 최적화 기법을 사용한다.** 자세한 설명은 [Scheduling and Context Switching](/posts/linux-scheduling과-context-switching/)에 기재되어 있다.
 
 ---
 

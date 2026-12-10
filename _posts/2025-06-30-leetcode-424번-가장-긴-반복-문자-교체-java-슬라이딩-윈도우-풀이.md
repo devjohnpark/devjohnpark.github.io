@@ -4,7 +4,6 @@ date: 2025-06-30 11:53:44 +0900
 categories: ["Coding Test", "String"]
 tags: ["String", "sliding window"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/LeetCode-424%EB%B2%88-%EA%B0%80%EC%9E%A5-%EA%B8%B4-%EB%B0%98%EB%B3%B5-%EB%AC%B8%EC%9E%90-%EA%B5%90%EC%B2%B4-java-%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%94%A9-%EC%9C%88%EB%8F%84%EC%9A%B0-%ED%92%80%EC%9D%B4"
 ---
 
 문제 링크: [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)

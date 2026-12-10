@@ -4,7 +4,6 @@ date: 2025-07-09 10:58:20 +0900
 categories: ["Coding Test", "String"]
 tags: ["Palindromic", "String", "substring"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Leetcode-647%EB%B2%88-palindromic-substring"
 ---
 
 문제 링크: <https://leetcode.com/problems/palindromic-substrings/>

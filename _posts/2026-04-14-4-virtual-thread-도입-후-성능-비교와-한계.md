@@ -4,12 +4,11 @@ date: 2026-04-14 16:15:13 +0900
 categories: ["Dochi WAS 구조와 성능 개선", "2. 스레드 풀과 IO 모델 개선"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/159/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/4-Virtual-Thread-%EB%8F%84%EC%9E%85-%ED%9B%84-%EC%84%B1%EB%8A%A5-%EB%B9%84%EA%B5%90%EC%99%80-%ED%95%9C%EA%B3%84"
 ---
 
 ## 1. 개요
 
-[3. Blocking 병목 해소](https://devjohnpark.tistory.com/entry/3-Blocking-%EB%B3%91%EB%AA%A9-%ED%95%B4%EC%86%8C)에서 BIO 모델 WAS의 동접자 증가에도 커널 스레드 풀의 확장없이 요청순으로 처리하기위해서 Virtual Thread를 도입하였다. 다음은 [1. 부하 테스트 환경과 통과 기준 설정](https://devjohnpark.tistory.com/entry/Custom-WAS-%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%99%98%EA%B2%BD%EA%B3%BC-%ED%86%B5%EA%B3%BC-%EA%B8%B0%EC%A4%80-%EC%84%A4%EC%A0%95)의 테스트 환경과 동일하게 부하테스트를 마친 후 비교한 결과이다.
+[3. Blocking 병목 해소](/posts/3-blocking-병목-해소/)에서 BIO 모델 WAS의 동접자 증가에도 커널 스레드 풀의 확장없이 요청순으로 처리하기위해서 Virtual Thread를 도입하였다. 다음은 [1. 부하 테스트 환경과 통과 기준 설정](/posts/1-부하-테스트-환경과-통과-기준-설정/)의 테스트 환경과 동일하게 부하테스트를 마친 후 비교한 결과이다.
 
 ---
 

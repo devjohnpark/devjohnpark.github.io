@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["Variable", "primitive type"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/7/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/java-%EB%B3%80%EC%88%98Variable-%EA%B8%B0%EB%B3%B8%ED%98%95Primitive-Type"
 ---
 
 ## 변수(Variable)란?
@@ -26,7 +25,7 @@ tistory_url: "https://devjohnpark.tistory.com/entry/java-%EB%B3%80%EC%88%98Varia
 
 ## 기본형 (Primitive Type)
 
-이전에 설명하였지만, 기본형에는 크게 논리형, 문자형, 정수형, 실수형 4가지로 구분되며, 8가지의 타입이 있다. 그 중 할말이 많은 [정수형(Integer)](https://devjohnpark.tistory.com/entry/java-%EC%A0%95%EC%88%98%ED%98%95%EA%B3%BC-%EC%A7%80%EC%97%AD-%EB%B3%80%EC%88%98-%EB%B0%B0%EC%97%B4%EC%9D%98-%EC%A0%80%EC%9E%A5-%EB%B0%A9%EC%8B%9D)과 [실수형(Floating Point)](https://devjohnpark.tistory.com/entry/java-%EB%B6%80%EB%8F%99-%EC%86%8C%EC%88%98%EC%A0%90-%EB%B0%A9%EC%8B%9D%EC%9D%98-%EC%9B%90%EB%A6%AC%EC%99%80-%EC%98%A4%EC%B0%A8)은 따로 블로그에 기재하였다.
+이전에 설명하였지만, 기본형에는 크게 논리형, 문자형, 정수형, 실수형 4가지로 구분되며, 8가지의 타입이 있다. 그 중 할말이 많은 [정수형(Integer)](/posts/java-정수형과-지역-변수-배열의-저장-방식/)과 [실수형(Floating Point)](/posts/java-부동-소수점-방식의-원리와-오차/)은 따로 블로그에 기재하였다.
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -50,7 +49,7 @@ boolean은 조건식와 논리적 계산에 쓰인다. boolean은 true와 false 
 
 문자도 결국엔 숫자로 저장된다. 문자 데이터는 모든 나라 문자 교환 집합인 유니코드(Unicode)를 사용한다. 따라서 정확히는 문자에 해당하는 유니코드(정수)가 저장된다. 그러므로 정수형과 실수형과의 연산도 가능하다.
 
-char ch = 'A'는 char ch = 65와 같다. 값이 같기 때문에, 문자 리터럴('A') 대신에 유니코드(65)로 직접 저장이 가능하다. 그리고 문자로 저장된 변수의 유니코드를 알고 싶다면, int unicode = (int) ch; 같이 정수형 변환을 통해 알 수 있다. 유니코드에 대한 내용은 [왜 1byte는 8bit일까?(ASCII, Unicode)](https://devjohnpark.tistory.com/entry/%EC%99%9C-1byte%EB%8A%94-8bit%EC%9D%BC%EA%B9%8C-ASCII-Unicode) 글에 설명되어있다. 자바는 내부적으로 UTF-16 인코딩 방식을 사용하여 2byte 문자체계를 사용하므로, char 또한 2byte이다.
+char ch = 'A'는 char ch = 65와 같다. 값이 같기 때문에, 문자 리터럴('A') 대신에 유니코드(65)로 직접 저장이 가능하다. 그리고 문자로 저장된 변수의 유니코드를 알고 싶다면, int unicode = (int) ch; 같이 정수형 변환을 통해 알 수 있다. 유니코드에 대한 내용은 [왜 1byte는 8bit일까?(ASCII, Unicode)](/posts/왜-1byte는-8bit일까-ascii-unicode/) 글에 설명되어있다. 자바는 내부적으로 UTF-16 인코딩 방식을 사용하여 2byte 문자체계를 사용하므로, char 또한 2byte이다.
 
 #### 정수형(Integer)
 

@@ -5,7 +5,6 @@ categories: ["Java", "JVM"]
 tags: ["ASCII", "UTF-8", "constant pool", "java bytecode", "java compile", "java disassemble", "local variable array"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/15/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-Compile-Hex-Dump-Disassemble"
 ---
 
 ## 컴파일 (Compile)
@@ -159,4 +158,4 @@ SourceFile: "ByteCode.java"
 
 각 명령어는 JVM이 수행할 연산(opcode)과 데이터 또는 데이터의 위치 혹은 명령어의 위치를 나타내는 피연산자(operand)로 구성되어 있다. 마치 어셈블리어와 비슷한 것을 볼 수 있으며, 바이트 코드도 마찬가지로 저수준의 명령어 단위로 수행되는 작업을 기술하기 때문이다.
 
-바이트 코드 해석에 대한 내용은 [클래스 파일의 메모리 로드과정](https://devjohnpark.tistory.com/entry/Java-%ED%81%B4%EB%9E%98%EC%8A%A4-%ED%8C%8C%EC%9D%BCclass%EC%9D%98-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%A1%9C%EB%93%9C-%EA%B3%BC%EC%A0%95)에 설명되어있다.
+바이트 코드 해석에 대한 내용은 [클래스 파일의 메모리 로드과정](/posts/java-클래스-파일의-메모리-로드-과정-bytecode-실행과-runtime-data-area의-변화-1/)에 설명되어있다.

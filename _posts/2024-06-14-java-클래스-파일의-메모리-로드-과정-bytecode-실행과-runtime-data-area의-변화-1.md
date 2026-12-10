@@ -5,7 +5,6 @@ categories: ["Java", "JVM"]
 tags: ["bytecode", "cds", "class data", "class file", "class loader", "constant pool", "dynamic linking", "rumtime data area", "runtime constant pool", "symbolic reference"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/29/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-%ED%81%B4%EB%9E%98%EC%8A%A4-%ED%8C%8C%EC%9D%BCclass%EC%9D%98-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%A1%9C%EB%93%9C-%EA%B3%BC%EC%A0%95-ytecode-%EC%8B%A4%ED%96%89%EA%B3%BC-Runtime-Data-Area%EC%9D%98-%EB%B3%80%ED%99%94"
 ---
 
 ## Overview
@@ -39,7 +38,7 @@ public class AddExample {
 
 #### Java ByteCode
 
-위의 소스 파일(Main.java, AddExample.java)를 자바 컴파일러(javac)로 컴파일(compile)하여 클래스 파일(Main.class, AddExample.class)로 변환하였다. 이후 바이너리로 구성된 클래스 파일을 자바 디스어셈블러(javap)로 사람이 읽을 수 있는 형태로 변환하였다. 순서대로 Main.class과 AddEample.class의 변환된 코드이다. 컴파일과 디스어셈블 방법은 [Java 소스코드 Compile, Hex Dump, Disassemble](https://devjohnpark.tistory.com/entry/Java-Compile-Hex-Dump-Disassemble)에 설명되어있다.
+위의 소스 파일(Main.java, AddExample.java)를 자바 컴파일러(javac)로 컴파일(compile)하여 클래스 파일(Main.class, AddExample.class)로 변환하였다. 이후 바이너리로 구성된 클래스 파일을 자바 디스어셈블러(javap)로 사람이 읽을 수 있는 형태로 변환하였다. 순서대로 Main.class과 AddEample.class의 변환된 코드이다. 컴파일과 디스어셈블 방법은 [Java 소스코드 Compile, Hex Dump, Disassemble](/posts/java-java-소스코드-compile-hex-dump-disassemble/)에 설명되어있다.
 
 ```java
 public class package_name.Main
@@ -212,7 +211,7 @@ Constant pool:
 
 **package_name/AddExample 클래스의 클래스 파일(.class)이 아직 로딩(loading) 되지않았다면, 클래스 로더(ClassLoader)에게 요청하여 메서드 영역에 로딩을 하도록 한다.** 해당 클래스 파일의 Contant Pool을 참조하여 필요한 만큼의 메모리를 할당한다. 이후 로드가 되고 나면, JVM이 데이터를 알맞게 읽을 수 있도록, 클래스 파일이 JVM 명세와 동일한 구성인지를 검사를 한다.
 
-**이어서, 기존의 Contant Pool에서 클래스명(package_name/AddExample)으로 심볼릭 참조했던 것이, Runtime Constant Pool에서는 메모리 주소(0xXXX)로 변경되어 저장되는 것이다. 이것을 해소(Resolution)라고 한다.** 이로써, 메모리에서 어떤 클래스 데이터가 다른 클래스 데이터로 참조할수 있게되므로 **링킹(linking)** 과정이 모두 끝마치게된다. 그리고 Symbolic Reference을 Resolution 후에, static field가 있다면 타입에 맞는 초기값으로 설정한다. 초기화 내용은 [변수의 초기화](https://devjohnpark.tistory.com/entry/%EB%B3%80%EC%88%98%EC%9D%98-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%B4%88%EA%B8%B0%ED%99%94-%EB%B8%94%EB%A1%9D-Initialization-Block)에 설명되어 있다.
+**이어서, 기존의 Contant Pool에서 클래스명(package_name/AddExample)으로 심볼릭 참조했던 것이, Runtime Constant Pool에서는 메모리 주소(0xXXX)로 변경되어 저장되는 것이다. 이것을 해소(Resolution)라고 한다.** 이로써, 메모리에서 어떤 클래스 데이터가 다른 클래스 데이터로 참조할수 있게되므로 **링킹(linking)** 과정이 모두 끝마치게된다. 그리고 Symbolic Reference을 Resolution 후에, static field가 있다면 타입에 맞는 초기값으로 설정한다. 초기화 내용은 [변수의 초기화](/posts/java-변수의-초기화/)에 설명되어 있다.
 
 위의 Constant pool에서는 클래스명(package_name/AddExample)으로 symbolic reference을 했던것이, **메모리에 로드된 상수 풀을 저장하는 Runtime Constant pool에서는 resolution을 하여 AddExample 클래스가 저장된 메모리의 주소를 가리킨다.**
 
@@ -259,9 +258,9 @@ Runtime Constant Pool에서 static 메서드가 어느 클래스에 구현 되�
 
 클래스가 로드될 때, 해당 클래스의 **부모 클래스에 대한 참조**는 즉시 해소(resolution)된다. **이는 부모 클래스에 참조하여 상속 계층 구조(메서드, 필드 등)를 설정하기 위해 필요하다.** 그리고 인터페이스도 상속되기 때문에, **인터페이스에 대한 참조**도 클래스 파일의 로딩 시점에 해소하여 인터페이스의 구조(메서드, 상수)를 상속받아야한다.
 
-**클래스 파일이 로드되고 나서부터는 다른 클래스에서 해당 클래스의 정적 필드(static field) 를 참조 할 수 있다. 그러므로 클래스 로딩 시점에 심볼릭 참조를 해소하고 값을 초기화하면, 정적 필드에 대한 모든 의존성이 미리 해결되어 런타임 중에 발생할 수 있는 의존성 문제를 줄일 수 있다.** 그리하여 **정적 필드**와 정적 필드의 초기화를 시키는 **정적 초기화 블록(static initializer)** 의 블록에서 필요한 모든 참조가 클래스 파일 로딩 시점에 해소되어야 한다. 정적 필드에 대해서는 해당 글 [선언에 따른 변수의 종류](https://devjohnpark.tistory.com/entry/%EB%B3%80%EC%88%98%EC%99%80-%EB%A9%94%EC%84%9C%EB%93%9C%EC%9D%98-%EC%A2%85%EB%A5%98), 정적 변수 초기화에 대해서는 [변수의 초기화](https://devjohnpark.tistory.com/entry/%EB%B3%80%EC%88%98%EC%9D%98-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%B4%88%EA%B8%B0%ED%99%94-%EB%B8%94%EB%A1%9D-Initialization-Block)에 설명되어있다.
+**클래스 파일이 로드되고 나서부터는 다른 클래스에서 해당 클래스의 정적 필드(static field) 를 참조 할 수 있다. 그러므로 클래스 로딩 시점에 심볼릭 참조를 해소하고 값을 초기화하면, 정적 필드에 대한 모든 의존성이 미리 해결되어 런타임 중에 발생할 수 있는 의존성 문제를 줄일 수 있다.** 그리하여 **정적 필드**와 정적 필드의 초기화를 시키는 **정적 초기화 블록(static initializer)** 의 블록에서 필요한 모든 참조가 클래스 파일 로딩 시점에 해소되어야 한다. 정적 필드에 대해서는 해당 글 [선언에 따른 변수의 종류](/posts/java-선언에-따른-변수의-종류/), 정적 변수 초기화에 대해서는 [변수의 초기화](/posts/java-변수의-초기화/)에 설명되어있다.
 
-**기본 생성자(Default Constructor) 는 클래스의 인스턴스 생성시에 인스턴스 변수를 초기화하는 메서드이며, 부모 클래스의 인스턴스 변수 초기화도 보장한다. 그리하여 인스턴스 생성할 수 있는 시점 전에, 기본 생성자의 심볼릭 참조가 미리 해결이 되어야 빠르게 초기화가 가능하고 런타임 중에 오버헤드를 줄인다.** 따라서 클래스 로딩 시점에 기본 생성자의 심볼릭 참조가 해소되어야한다. 생성자 관련 내용은 [Constructor](https://devjohnpark.tistory.com/entry/Java-Constructor-this-this)에 설명되어있다.
+**기본 생성자(Default Constructor) 는 클래스의 인스턴스 생성시에 인스턴스 변수를 초기화하는 메서드이며, 부모 클래스의 인스턴스 변수 초기화도 보장한다. 그리하여 인스턴스 생성할 수 있는 시점 전에, 기본 생성자의 심볼릭 참조가 미리 해결이 되어야 빠르게 초기화가 가능하고 런타임 중에 오버헤드를 줄인다.** 따라서 클래스 로딩 시점에 기본 생성자의 심볼릭 참조가 해소되어야한다. 생성자 관련 내용은 [Constructor](/posts/java-생성자-constructor/)에 설명되어있다.
 
 #### Lazy Resolution
 

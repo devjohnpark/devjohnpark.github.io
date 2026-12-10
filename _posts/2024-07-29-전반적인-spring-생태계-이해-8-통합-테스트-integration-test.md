@@ -5,10 +5,9 @@ categories: ["Spring"]
 tags: ["Integration Test", "rollback", "transaction", "unit test"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/65/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-8-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-Integration-Test"
 ---
 
-[전반적인 Spring 생태계 이해 (7) - JDBC Template를 통한 중복 제거](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-7-JDBC-Template%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0) 글에서 순수 JDBC 사용에 이어서 JDBC Template을 사용하여 중복을 제거하였다. 이제 자바 애플리케이션에서 DB 접근 로직까지 작성을 완료했으므로, 애플리케이션과 DB까지 연동하여 테스트를 수행하는 통합 테스트 (Integration Test)을 해볼것이다.
+[전반적인 Spring 생태계 이해 (7) - JDBC Template를 통한 중복 제거](/posts/전반적인-spring-생태계-이해-7-jdbc-template를-통한-중복-제거/) 글에서 순수 JDBC 사용에 이어서 JDBC Template을 사용하여 중복을 제거하였다. 이제 자바 애플리케이션에서 DB 접근 로직까지 작성을 완료했으므로, 애플리케이션과 DB까지 연동하여 테스트를 수행하는 통합 테스트 (Integration Test)을 해볼것이다.
 
 ---
 
@@ -110,7 +109,7 @@ delete from member;
 
 #### Unit Test의 장점
 
-**반면에, 순수 자바로만 실행하는 [유닛테스트](https://devjohnpark.tistory.com/entry/%EC%A0%84%EB%B0%98%EC%A0%81%EC%9D%B8-Spring-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%9D%B4%ED%95%B4-7-JDBC-Template%EB%A5%BC-%ED%86%B5%ED%95%9C-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0)는 최소 단위로 테스트 케이스를 쪼개서 한다. 그러므로 테스트 속도가 매우 빠르고 테스트 실패시에 디버깅이 쉬워진다. 그리고 유닛 테스트는 다른 코드나 외부 시스템( 데이터베이스, 네트워크)에 의존하지 않아서 독립적으로 실행되며, 이는 테스트가 실패할 경우 문제를 쉽게 추적하고 해결할 수 있게 해준다. 그리하여 유닛테스트를 잘 짜야하며, 테스트를 하는데 스프링 컨테이너의 로드가 필요한 상황이라면 테스트 설계가 잘못될 확률이 높다.**
+**반면에, 순수 자바로만 실행하는 [유닛테스트](/posts/전반적인-spring-생태계-이해-7-jdbc-template를-통한-중복-제거/)는 최소 단위로 테스트 케이스를 쪼개서 한다. 그러므로 테스트 속도가 매우 빠르고 테스트 실패시에 디버깅이 쉬워진다. 그리고 유닛 테스트는 다른 코드나 외부 시스템( 데이터베이스, 네트워크)에 의존하지 않아서 독립적으로 실행되며, 이는 테스트가 실패할 경우 문제를 쉽게 추적하고 해결할 수 있게 해준다. 그리하여 유닛테스트를 잘 짜야하며, 테스트를 하는데 스프링 컨테이너의 로드가 필요한 상황이라면 테스트 설계가 잘못될 확률이 높다.**
 
 ---
 

@@ -5,7 +5,6 @@ categories: ["Java", "Java Language"]
 tags: ["Constructor", "this", "this()"]
 render_with_liquid: false
 thumbnail: /assets/img/posts/27/thumb.png
-tistory_url: "https://devjohnpark.tistory.com/entry/Java-Constructor-this-this"
 ---
 
 ## 생성자(Constructor) 개념과 하는일
@@ -41,7 +40,7 @@ class Coffee {
    Coffee coffee = new Coffee(); // Coffee()가 생성자(메서드)를 호출한 것
    ```
 
-또한 생성자는 메서드이기 때문에, 오버로딩([Overloading](https://devjohnpark.tistory.com/entry/Java-Overloading))도 가능하다. 아래의 코드에서는 생성자가 두 개 이기 때문에, 각 생성자에 맞게 인스턴스를 생성과 초기화가 가능하다.
+또한 생성자는 메서드이기 때문에, 오버로딩([Overloading](/posts/java-오버로딩-overloading/))도 가능하다. 아래의 코드에서는 생성자가 두 개 이기 때문에, 각 생성자에 맞게 인스턴스를 생성과 초기화가 가능하다.
 
 ```java
 class Coffee {  

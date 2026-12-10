@@ -4,7 +4,6 @@ date: 2025-07-04 11:28:34 +0900
 categories: ["Coding Test", "String"]
 tags: ["String", "anagram"]
 render_with_liquid: false
-tistory_url: "https://devjohnpark.tistory.com/entry/Leetcode-49%EB%B2%88-%EA%B7%B8%EB%A3%B9-%EC%95%A0%EB%82%98%EA%B7%B8%EB%9E%A8Anagrams"
 ---
 
 문제 링크: <https://leetcode.com/problems/group-anagrams/description/>
