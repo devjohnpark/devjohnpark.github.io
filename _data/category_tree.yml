@@ -16,9 +16,9 @@
     - RDB
     - 설계
     - SQL
-- name: Basic
 - name: Spring
 - name: Linux
+- name: Basic
 - name: Design Pattern
 - name: Coding Test
   children:
