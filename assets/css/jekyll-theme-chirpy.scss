@@ -84,7 +84,7 @@
 
 #sidebar > nav { min-height: 0; display: flex; flex-direction: column; }
 #sidebar .profile-wrapper { margin-bottom: 1rem; padding-left: 2.5rem; } /* 프로필과 분류 전체보기 사이를 좁게 */
-#sidebar .site-subtitle { font-size: 17px; } /* 부제 simply, systematically: 기본 15.2px보다 2px 크게 (반올림) */
+#sidebar .site-subtitle { font-size: 18px; } /* 부제 simply, systematically: 기본 15.2px보다 약 3px 크게 */
 #sidebar #avatar { margin-left: auto; margin-right: auto; transform: translateX(-0.625rem); } /* 프로필 이미지는 사이드바 가운데. 좌우 여백(2.5rem, 1.25rem) 차이의 절반만큼 왼쪽으로 옮긴다 */
 #sidebar .ctg-tree--sidebar > .ctg-all { font-size: 19px; margin-bottom: 0.2rem; } /* 분류 전체보기 줄만 조금 더 크게 */
 
