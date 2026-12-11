@@ -70,21 +70,21 @@
     li { font-size: 0.9rem; font-weight: 400; padding: 0.15rem 0; } }
 }
 #sidebar .sidebar-ctg {
-  margin: 0; padding: 0 1.5rem 0 2.5rem;
+  margin: 0; padding: 0 1rem 0 2.5rem;
   flex: 1 1 0; min-height: 0; overflow-y: auto; scrollbar-width: thin;
 }
 #sidebar .ctg-tree--sidebar {
   ul, li { margin: 0; }
-  font-size: 0.92rem; line-height: 1.9; color: var(--sidebar-muted-color, #8a8a8a);
+  font-size: 1.38rem; line-height: 1.4; color: var(--sidebar-muted-color, #8a8a8a);
   > li { font-weight: 600; }
-  .ctg-children { margin: 0 0 0.35rem; padding-left: 0.75rem; li { font-weight: 400; font-size: 0.86rem; } }
-  li { margin: 0; }
+  .ctg-children { margin: 0 0 0.35rem; padding-left: 0.75rem; li { font-weight: 400; font-size: 1.29rem; } }
+  li { margin: 0; padding: 0.2rem 0; } /* 긴 이름이 두 줄로 넘어가도 항목끼리 구분되게 줄 간격은 좁히고 항목 간격은 띄운다 */
   a:hover { color: var(--sidebar-active-color, #fff); }
 }
 
 #sidebar > nav { min-height: 0; display: flex; flex-direction: column; }
-#sidebar .profile-wrapper { margin-bottom: 1rem; } /* 프로필과 분류 전체보기 사이를 좁게 */
-#sidebar .ctg-tree--sidebar > .ctg-all { font-size: 1.02rem; margin-bottom: 0.2rem; } /* 분류 전체보기 줄만 조금 더 크게 */
+#sidebar .profile-wrapper { margin-bottom: 1rem; padding-left: 2.5rem; } /* 프로필과 분류 전체보기 사이를 좁게 */
+#sidebar .ctg-tree--sidebar > .ctg-all { font-size: 1.53rem; margin-bottom: 0.2rem; } /* 분류 전체보기 줄만 조금 더 크게 */
 
 /* front matter 의 image 는 구글 구조화 데이터, 공유 미리보기용. 글 위쪽 큰 이미지로는 보이지 않게 한다 */
 article div:not(.tt-post-thumb):has(> .preview-img), article div:not(.tt-post-thumb):has(> a > .preview-img) { display: none; } /* 홈 목록 썸네일은 제외 */
