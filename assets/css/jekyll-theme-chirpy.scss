@@ -95,3 +95,6 @@ article div:not(.tt-post-thumb):has(> .preview-img), article div:not(.tt-post-th
 /* 검색 결과: 개수 표시와 검색어 강조 */
 #search-results .search-count { font-size: 0.85rem; color: var(--text-muted-color); }
 #search-results mark { padding: 0 0.1em; background: rgba(255, 212, 59, 0.45); color: inherit; border-radius: 2px; }
+
+/* 카테고리 폴더 아이콘 숨김 (카테고리 페이지 제목, 글 아래 카테고리 줄, 검색 결과) */
+i.fa-folder, i.fa-folder-open { display: none !important; }
