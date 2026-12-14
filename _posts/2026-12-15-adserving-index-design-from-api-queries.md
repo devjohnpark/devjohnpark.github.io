@@ -9,7 +9,7 @@ description: "피드·노출·스와이프의 실제 SQL과 실행 계획을 확
 
 인덱스를 설계하려면 테이블보다 **API가 실행하는 쿼리를 먼저 확인해야 한다.** 런치캐치의 광고 서빙에서 피드·노출·스와이프 경로를 따라 SQL을 수집하고, 기존 인덱스로 충분한지 확인했다.
 
-이번 읽기 측정에서는 인덱스를 추가할 근거를 찾지 못했다. 어떤 조회를 확인했고 왜 그렇게 판단했는지 정리한다.
+커버링 인덱스의 읽기 개선은 확인했지만, 단건 쓰기와 공간 비용을 함께 보고 이번 조건에서는 기존 인덱스를 유지했다. 쿼리를 찾고 변경 전후를 비교한 과정을 정리한다.
 
 ## 1. API에서 쿼리를 찾는다
 
@@ -84,8 +84,7 @@ WHERE sl1_0.member_id=30012001
 GROUP BY sl1_0.category_code;
 ```
 
-<details markdown="1">
-<summary>첫 실행의 EXPLAIN ANALYZE 원문</summary>
+첫 실행의 EXPLAIN ANALYZE 원문은 다음과 같다.
 
 ```text
 -> Table scan on <temporary>  (actual time=0.812..0.812 rows=7 loops=1)
@@ -94,7 +93,6 @@ GROUP BY sl1_0.category_code;
             -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-16' <= business_date <= '2026-12-15'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-16' and '2026-12-15'))  (cost=181 rows=152) (actual time=0.17..0.657 rows=152 loops=1)
 ```
 
-</details>
 
 실행 계획은 들여쓰기가 가장 깊은 아래 단계부터 읽는다. 위 단계는 아래 단계가 반환한 행을 받아 처리한다.
 
@@ -118,20 +116,54 @@ GROUP BY sl1_0.category_code;
 
 다른 단건 조회도 PK나 유일 인덱스로 처리됐다. 실행 전에 행을 찾는 계획에서 나온 아주 작은 시간 차이는 개선 근거로 쓰지 않았다.
 
-찜 업종 조회에 `(action, category_code)`를 더하면 커버링 조회를 기대할 수 있다. 하지만 현재 범위는 152행이고 반복 조회도 짧다. 이 읽기 이득을 위해 **모든 스와이프 삽입에서 더 큰 인덱스를 유지할 이유가 있는지**부터 따져야 한다. 이번 결과만으로 확장하지 않았다.
+찜 업종 조회에 `(action, category_code)`를 더하면 커버링 조회를 기대할 수 있다. 읽기 절감과 모든 스와이프 쓰기의 유지 비용을 함께 확인하기 위해 다음 비교를 진행했다.
 
 노출의 일별 집계를 빠르게 하는 인덱스도 API가 직접 읽는 조건과 구분했다. 집계가 빨라졌다는 이유만으로 노출 수집 API가 빨라졌다고 결론 내릴 수 없다.
 
 또한 API가 직접 읽지 않는 인덱스도 바로 제거하지 않는다. `serve_log`의 날짜 인덱스는 만료 삭제에 사용한다. 변경할 후보가 생기면 해당 인덱스를 공유하는 릴레이·집계·만료 삭제도 함께 확인해야 한다.
 
-## 5. 이번에 내린 결정
+## 5. 커버링 인덱스의 읽기·쓰기 비용 비교
 
-**현재 읽기 결과로는 기존 인덱스를 유지한다.** 후보가 필요하면 API의 실제 쿼리에서 비용을 찾고, 기대하는 읽기 이득과 쓰기·공간 비용을 비교한다.
+행 본문 조회를 줄이는 이득이 쓰기·공간 비용보다 큰지 비교했다.
 
-이번 시험은 반복 SQL 조회에 한정한다. 30일 데이터와 제한된 회원 분포를 사용했고, 500개 키는 과거에 저장된 행을 읽었다. 실제 저장 직후의 캐시 상태나 13개월 보관 규모를 그대로 대표하지 않는다. 동시 요청의 API p99·쓰기 지연·유실은 검증하지 않았으므로 운영 성능 개선으로 주장하지 않는다.
+| 구성 | `idx_swipe_member_date`의 열 |
+|---|---|
+| 현재 | `(member_id, business_date)` |
+| 커버링 | `(member_id, business_date, action, category_code)` |
+
+동일한 데이터에서 읽기와 실제 WISH/PASS API의 단건 시간을 각각 반복 측정했다. 상세 횟수와 실행 순서는 첨부한 측정 절차에 기록했다.
+
+아래는 각 구성 2회차를 합친 평균이며 단위는 ms다. WISH는 찜 저장·재조회까지 포함한다.
+
+| 작업 | 현재 | 커버링 | 차이 |
+|---|---:|---:|---:|
+| 최근 30일 업종별 찜 집계 | 0.205 | 0.068 | −0.138 |
+| WISH API | 15.163 | 16.207 | +1.044 |
+| PASS API | 9.601 | 10.070 | +0.470 |
+
+커버링 구성은 같은 152행을 인덱스만으로 읽어 조회 시간이 약 67% 줄었다. 대상 인덱스는 648.98MiB에서 915.98MiB로 커졌다. 쓰기 평균은 소폭 늘었지만 회차별 변동이 있어 인덱스만의 영향으로 확정하지 않는다.
+
+별도 합성 시험에서 관측한 **읽기 1회·WISH 3회·PASS 7회**를 적용하면 다음과 같다. 운영 비율을 뜻하지 않는다.
+
+```text
+읽기 평균 + WISH 평균 × 3 + PASS 평균 × 7
+현재 112.90ms → 커버링 119.18ms (+6.28ms)
+```
+
+읽기는 DB 실행 시간, 쓰기는 HTTP 처리 시간이므로 합산은 비교용 추정치이며 실제 API 지연이나 p99가 아니다. **이번 조건에서는 읽기 절감이 작고 쓰기·공간 이득도 확인되지 않아 기존 인덱스를 유지한다.**
+
+## 6. 이번에 내린 결정
+
+**이번 읽기·쓰기 비교에서는 기존 인덱스를 유지한다.** 후보가 필요하면 API의 실제 쿼리에서 비용을 찾고, 기대하는 읽기 이득과 쓰기·공간 비용을 비교한다.
+
+이번 시험은 반복 SQL 조회와 동시성 없는 단건 API 비교다. 30일 데이터와 제한된 회원 분포를 사용했고, 500개 키는 과거에 저장된 행을 읽었다. 실제 저장 직후의 캐시 상태나 13개월 보관 규모를 그대로 대표하지 않는다. 동시 부하에서의 API p99·쓰기 지연·유실은 검증하지 않았으므로 운영 성능 개선으로 주장하지 않는다.
 
 실행 가능한 SQL과 측정 원문은 다음에 첨부한다.
 
 - [측정한 전체 SQL](/assets/code/adserving-index-design/actual-queries.sql)
 - [조회별 3회 EXPLAIN ANALYZE 원문](/assets/code/adserving-index-design/explain-analyze.txt)
 - [전체 반복 측정값](/assets/code/adserving-index-design/measurements.json)
+
+- [커버링 비교 조건과 측정 경계](/assets/code/adserving-index-design/covering-comparison/protocol.json)
+- [커버링 비교의 회차별 평균·p95·p99](/assets/code/adserving-index-design/covering-comparison/summary.json)
+- [현재·커버링 실행 계획 원문](/assets/code/adserving-index-design/covering-comparison/explain-analyze.txt)
