@@ -1,0 +1,24 @@
+{
+  "mysql": "8.4.11",
+  "cpu_limit": 2,
+  "memory_gib": 1,
+  "innodb_buffer_pool_mib": 128,
+  "database": "indexbench",
+  "runs_per_configuration": 3,
+  "execution_order": "For each query: current, excluded, repeated three times; then compare SELECT results separately.",
+  "cache": "Existing DB restarted before measurement. No cache reset between runs; each full scan may displace cached pages. Not a controlled warm/cold comparison.",
+  "method": "IGNORE INDEX excludes only the named index for SELECT. Other indexes and PRIMARY remain available. No DDL or data modification.",
+  "timing": "EXPLAIN ANALYZE top iterator completion ms. Unique lookup Rows fetched before execution excludes preparation lookup cost; tiny iterator values do not represent complete SELECT latency.",
+  "scope": "Read access plans only; index maintenance write costs and uniqueness enforcement are not measured by IGNORE INDEX.",
+  "data_note": "Existing retained seed DB; swipe scan reports approximately 18.1 million rows. Earlier post measurements were a separate run.",
+  "result_checks": {
+    "q4_category": {
+      "equal": true,
+      "result_rows": 7
+    },
+    "q8_wish_one": {
+      "equal": true,
+      "result_rows": 1
+    }
+  }
+}

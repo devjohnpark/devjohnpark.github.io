@@ -1,0 +1,98 @@
+[
+  {
+    "query": "q4_category",
+    "configuration": "current",
+    "run": 1,
+    "completion_ms": 7.76,
+    "sql": "EXPLAIN ANALYZE\nselect sl1_0.category_code, count(*) from swipe_log sl1_0 where sl1_0.member_id=30012001 and sl1_0.business_date between '2026-11-16' and '2026-12-15' and sl1_0.action='WISH' group by sl1_0.category_code;",
+    "plan": "-> Table scan on <temporary>  (actual time=7.76..7.76 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=7.48..7.48 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=183 rows=15.2) (actual time=1.33..7.08 rows=46 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-16' <= business_date <= '2026-12-15'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-16' and '2026-12-15'))  (cost=183 rows=152) (actual time=1.33..6.68 rows=152 loops=1)"
+  },
+  {
+    "query": "q4_category",
+    "configuration": "excluded",
+    "run": 1,
+    "completion_ms": 5170.0,
+    "sql": "EXPLAIN ANALYZE\nselect sl1_0.category_code, count(*) from swipe_log sl1_0 IGNORE INDEX (idx_swipe_member_date) where sl1_0.member_id=30012001 and sl1_0.business_date between '2026-11-16' and '2026-12-15' and sl1_0.action='WISH' group by sl1_0.category_code;",
+    "plan": "-> Table scan on <temporary>  (actual time=5170..5170 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=5170..5170 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-16' and '2026-12-15'))  (cost=1.9e+6 rows=6.54) (actual time=1566..5170 rows=46 loops=1)\n            -> Table scan on sl1_0  (cost=1.9e+6 rows=17.9e+6) (actual time=1.02..3970 rows=18.1e+6 loops=1)"
+  },
+  {
+    "query": "q4_category",
+    "configuration": "current",
+    "run": 2,
+    "completion_ms": 2.49,
+    "sql": "EXPLAIN ANALYZE\nselect sl1_0.category_code, count(*) from swipe_log sl1_0 where sl1_0.member_id=30012001 and sl1_0.business_date between '2026-11-16' and '2026-12-15' and sl1_0.action='WISH' group by sl1_0.category_code;",
+    "plan": "-> Table scan on <temporary>  (actual time=2.49..2.49 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=2.49..2.49 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=177 rows=15.2) (actual time=0.684..2.46 rows=46 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-16' <= business_date <= '2026-12-15'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-16' and '2026-12-15'))  (cost=177 rows=152) (actual time=0.682..2.44 rows=152 loops=1)"
+  },
+  {
+    "query": "q4_category",
+    "configuration": "excluded",
+    "run": 2,
+    "completion_ms": 5229.0,
+    "sql": "EXPLAIN ANALYZE\nselect sl1_0.category_code, count(*) from swipe_log sl1_0 IGNORE INDEX (idx_swipe_member_date) where sl1_0.member_id=30012001 and sl1_0.business_date between '2026-11-16' and '2026-12-15' and sl1_0.action='WISH' group by sl1_0.category_code;",
+    "plan": "-> Table scan on <temporary>  (actual time=5229..5229 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=5229..5229 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-16' and '2026-12-15'))  (cost=1.89e+6 rows=6.54) (actual time=1634..5228 rows=46 loops=1)\n            -> Table scan on sl1_0  (cost=1.89e+6 rows=17.9e+6) (actual time=0.436..4039 rows=18.1e+6 loops=1)"
+  },
+  {
+    "query": "q4_category",
+    "configuration": "current",
+    "run": 3,
+    "completion_ms": 2.4,
+    "sql": "EXPLAIN ANALYZE\nselect sl1_0.category_code, count(*) from swipe_log sl1_0 where sl1_0.member_id=30012001 and sl1_0.business_date between '2026-11-16' and '2026-12-15' and sl1_0.action='WISH' group by sl1_0.category_code;",
+    "plan": "-> Table scan on <temporary>  (actual time=2.4..2.4 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=2.4..2.4 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=177 rows=15.2) (actual time=0.452..2.36 rows=46 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-16' <= business_date <= '2026-12-15'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-16' and '2026-12-15'))  (cost=177 rows=152) (actual time=0.448..2.35 rows=152 loops=1)"
+  },
+  {
+    "query": "q4_category",
+    "configuration": "excluded",
+    "run": 3,
+    "completion_ms": 5466.0,
+    "sql": "EXPLAIN ANALYZE\nselect sl1_0.category_code, count(*) from swipe_log sl1_0 IGNORE INDEX (idx_swipe_member_date) where sl1_0.member_id=30012001 and sl1_0.business_date between '2026-11-16' and '2026-12-15' and sl1_0.action='WISH' group by sl1_0.category_code;",
+    "plan": "-> Table scan on <temporary>  (actual time=5466..5466 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=5466..5466 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-16' and '2026-12-15'))  (cost=1.89e+6 rows=6.54) (actual time=1699..5465 rows=46 loops=1)\n            -> Table scan on sl1_0  (cost=1.89e+6 rows=17.9e+6) (actual time=1.15..4014 rows=18.1e+6 loops=1)"
+  },
+  {
+    "query": "q8_wish_one",
+    "configuration": "current",
+    "run": 1,
+    "completion_ms": 0.000459,
+    "sql": "EXPLAIN ANALYZE\nselect w1_0.wishlist_id, w1_0.campaign_ended_at, w1_0.campaign_id, w1_0.created_at, w1_0.member_id, w1_0.serve_id, w1_0.store_id, w1_0.updated_at from wishlist w1_0 where w1_0.member_id=30012001 and w1_0.campaign_id=30000040;",
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=417e-6..459e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "q8_wish_one",
+    "configuration": "excluded",
+    "run": 1,
+    "completion_ms": 24.4,
+    "sql": "EXPLAIN ANALYZE\nselect w1_0.wishlist_id, w1_0.campaign_ended_at, w1_0.campaign_id, w1_0.created_at, w1_0.member_id, w1_0.serve_id, w1_0.store_id, w1_0.updated_at from wishlist w1_0 IGNORE INDEX (uk_wishlist_member_campaign) where w1_0.member_id=30012001 and w1_0.campaign_id=30000040;",
+    "plan": "-> Filter: (w1_0.member_id = 30012001)  (cost=126 rows=0.05) (actual time=24.4..24.4 rows=1 loops=1)\n    -> Index lookup on w1_0 using idx_wishlist_campaign (campaign_id=30000040)  (cost=126 rows=126) (actual time=12.7..24.3 rows=126 loops=1)"
+  },
+  {
+    "query": "q8_wish_one",
+    "configuration": "current",
+    "run": 2,
+    "completion_ms": 0.000251,
+    "sql": "EXPLAIN ANALYZE\nselect w1_0.wishlist_id, w1_0.campaign_ended_at, w1_0.campaign_id, w1_0.created_at, w1_0.member_id, w1_0.serve_id, w1_0.store_id, w1_0.updated_at from wishlist w1_0 where w1_0.member_id=30012001 and w1_0.campaign_id=30000040;",
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=251e-6..251e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "q8_wish_one",
+    "configuration": "excluded",
+    "run": 2,
+    "completion_ms": 0.288,
+    "sql": "EXPLAIN ANALYZE\nselect w1_0.wishlist_id, w1_0.campaign_ended_at, w1_0.campaign_id, w1_0.created_at, w1_0.member_id, w1_0.serve_id, w1_0.store_id, w1_0.updated_at from wishlist w1_0 IGNORE INDEX (uk_wishlist_member_campaign) where w1_0.member_id=30012001 and w1_0.campaign_id=30000040;",
+    "plan": "-> Filter: (w1_0.member_id = 30012001)  (cost=125 rows=0.05) (actual time=0.287..0.288 rows=1 loops=1)\n    -> Index lookup on w1_0 using idx_wishlist_campaign (campaign_id=30000040)  (cost=125 rows=126) (actual time=0.122..0.252 rows=126 loops=1)"
+  },
+  {
+    "query": "q8_wish_one",
+    "configuration": "current",
+    "run": 3,
+    "completion_ms": 0.000334,
+    "sql": "EXPLAIN ANALYZE\nselect w1_0.wishlist_id, w1_0.campaign_ended_at, w1_0.campaign_id, w1_0.created_at, w1_0.member_id, w1_0.serve_id, w1_0.store_id, w1_0.updated_at from wishlist w1_0 where w1_0.member_id=30012001 and w1_0.campaign_id=30000040;",
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=292e-6..334e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "q8_wish_one",
+    "configuration": "excluded",
+    "run": 3,
+    "completion_ms": 0.26,
+    "sql": "EXPLAIN ANALYZE\nselect w1_0.wishlist_id, w1_0.campaign_ended_at, w1_0.campaign_id, w1_0.created_at, w1_0.member_id, w1_0.serve_id, w1_0.store_id, w1_0.updated_at from wishlist w1_0 IGNORE INDEX (uk_wishlist_member_campaign) where w1_0.member_id=30012001 and w1_0.campaign_id=30000040;",
+    "plan": "-> Filter: (w1_0.member_id = 30012001)  (cost=125 rows=0.05) (actual time=0.259..0.26 rows=1 loops=1)\n    -> Index lookup on w1_0 using idx_wishlist_campaign (campaign_id=30000040)  (cost=125 rows=126) (actual time=0.124..0.254 rows=126 loops=1)"
+  }
+]
