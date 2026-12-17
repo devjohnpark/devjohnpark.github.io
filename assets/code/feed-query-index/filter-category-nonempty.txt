@@ -1,0 +1,3 @@
+SELECT category_code FROM feed_filter_category WHERE member_id=30000201 ORDER BY category_code;
+KOREAN
+-> Covering index lookup on feed_filter_category using PRIMARY (member_id=30000201)  (cost=0.35 rows=1) (actual time=0.0151..0.0173 rows=1 loops=1)

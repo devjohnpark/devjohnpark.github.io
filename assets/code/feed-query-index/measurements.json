@@ -1,0 +1,2918 @@
+[
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.796,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=0.796..0.796 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.000541,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=499e-6..541e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 8.2e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=82e-6..82e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.000125,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=83e-6..125e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 8.3e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=42e-6..83e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 8.4e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..84e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 4.2e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=42e-6..42e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.000291,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=249e-6..291e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.000543,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=501e-6..543e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.000125,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..125e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.000125,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=83e-6..125e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.000126,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..126e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.000124,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=83e-6..124e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 4.2e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=42e-6..42e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.000126,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..126e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.000626,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=626e-6..626e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.000667,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=625e-6..667e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.000208,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=167e-6..208e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.000125,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=83e-6..125e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.000126,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..126e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 8.4e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=42e-6..84e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 8.3e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=83e-6..83e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 4.1e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=41e-6..41e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.000292,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=250e-6..292e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.000458,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=416e-6..458e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.000125,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..125e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.000167,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=126e-6..167e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 8.4e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=42e-6..84e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.000168,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=126e-6..168e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.000124,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=124e-6..124e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.000209,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=167e-6..209e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.000374,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=333e-6..374e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.000459,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=417e-6..459e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.000166,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=125e-6..166e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.000209,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=167e-6..209e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.000123,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=82e-6..123e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 8.3e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=83e-6..83e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.000125,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=83e-6..125e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 8.3e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=83e-6..83e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.00025,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=208e-6..250e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.000582,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=541e-6..582e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.000167,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=125e-6..167e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.000168,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=126e-6..168e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.000167,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=126e-6..167e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.000124,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=83e-6..124e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.000126,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..126e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.000166,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=125e-6..166e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.000166,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=166e-6..166e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.000584,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=542e-6..584e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.000165,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=124e-6..165e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.000126,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=126e-6..126e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.000125,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=125e-6..125e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.000168,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=126e-6..168e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.000458,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=416e-6..458e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.000165,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=124e-6..165e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.000168,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=126e-6..168e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.000584,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=542e-6..584e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.000125,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..125e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.000165,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=124e-6..165e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.000126,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..126e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 8.3e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=41e-6..83e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.000126,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..126e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 8.3e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=42e-6..83e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.000334,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=292e-6..334e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.000459,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=459e-6..459e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.000458,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=458e-6..458e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.000125,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=125e-6..125e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.000167,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=126e-6..167e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.000167,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=125e-6..167e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.000208,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=166e-6..208e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.000124,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=124e-6..124e-6 rows=1 loops=1)\n"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 8.4e-05,
+    "plan": "-> Rows fetched before execution  (cost=0..0 rows=1) (actual time=84e-6..84e-6 rows=1 loops=1)"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.00771,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00771..0.00771 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.00196,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00196..0.00196 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.00158,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00158..0.00158 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.00154,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00154..0.00154 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.00154,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00154..0.00154 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.00375,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00375..0.00375 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.00167,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00167..0.00167 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.00437,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00437..0.00437 rows=0 loops=1)"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.0178,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.0178..0.0178 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.00254,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00254..0.00254 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.00179,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00179..0.00179 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.00179,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00179..0.00179 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.00142,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00142..0.00142 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.00183,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00183..0.00183 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.00158,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00158..0.00158 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.00371,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00371..0.00371 rows=0 loops=1)"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.273,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.273..0.273 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.00237,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00237..0.00237 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.00188,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00188..0.00188 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.00179,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00179..0.00179 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.00162,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00162..0.00162 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.00154,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00154..0.00154 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.00158,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00158..0.00158 rows=0 loops=1)\n"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.00404,
+    "plan": "-> Covering index lookup on ffc1_0 using PRIMARY (member_id=30000001)  (cost=0.424 rows=1) (actual time=0.00404..0.00404 rows=0 loops=1)"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 1.6,
+    "plan": "-> Table scan on <temporary>  (actual time=1.6..1.6 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1.56..1.56 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.767..1.51 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.74..1.14 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.597,
+    "plan": "-> Table scan on <temporary>  (actual time=0.596..0.597 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.595..0.595 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.534..0.581 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.533..0.577 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.0744,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0738..0.0744 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0734..0.0734 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0218..0.0657 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0215..0.0626 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.0694,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0687..0.0694 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0684..0.0684 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0189..0.0624 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0187..0.059 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.0692,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0686..0.0692 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0683..0.0683 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.019..0.0622 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0188..0.0588 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.0685,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0678..0.0685 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0675..0.0675 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0187..0.0618 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0185..0.0585 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.0686,
+    "plan": "-> Table scan on <temporary>  (actual time=0.068..0.0686 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0676..0.0676 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.019..0.0618 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0187..0.0587 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.0946,
+    "plan": "-> Table scan on <temporary>  (actual time=0.094..0.0946 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0931..0.0931 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0311..0.0802 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0302..0.0759 rows=50 loops=1)"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 1816.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1816..1816 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1816..1816 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613352 rows=3.37) (actual time=1480..1815 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613352 rows=5.82e+6) (actual time=0.903..1424 rows=6e+6 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 1796.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1796..1796 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1796..1796 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613337 rows=3.37) (actual time=1461..1796 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613337 rows=5.82e+6) (actual time=0.287..1402 rows=6e+6 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 1790.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1790..1790 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1790..1790 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613337 rows=3.37) (actual time=1455..1790 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613337 rows=5.82e+6) (actual time=0.33..1399 rows=6e+6 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 1831.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1831..1831 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1831..1831 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613337 rows=3.37) (actual time=1491..1830 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613337 rows=5.82e+6) (actual time=0.293..1431 rows=6e+6 loops=1)"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 1825.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1825..1825 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1825..1825 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613350 rows=3.37) (actual time=1492..1825 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613350 rows=5.82e+6) (actual time=0.824..1405 rows=6e+6 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 1822.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1822..1822 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1822..1822 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613337 rows=3.37) (actual time=1488..1822 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613337 rows=5.82e+6) (actual time=0.389..1427 rows=6e+6 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 1793.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1793..1793 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1793..1793 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613337 rows=3.37) (actual time=1462..1793 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613337 rows=5.82e+6) (actual time=0.293..1400 rows=6e+6 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 1840.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1840..1840 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1840..1840 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613337 rows=3.37) (actual time=1461..1840 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613337 rows=5.82e+6) (actual time=0.299..1443 rows=6e+6 loops=1)"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.591,
+    "plan": "-> Table scan on <temporary>  (actual time=0.59..0.591 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.589..0.589 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.244..0.54 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.242..0.534 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.109,
+    "plan": "-> Table scan on <temporary>  (actual time=0.108..0.109 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.108..0.108 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0247..0.0983 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0242..0.0945 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.0794,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0786..0.0794 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0781..0.0781 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0228..0.0688 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0223..0.0648 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.0717,
+    "plan": "-> Table scan on <temporary>  (actual time=0.071..0.0717 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0707..0.0707 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0197..0.0641 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0194..0.0608 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.0767,
+    "plan": "-> Table scan on <temporary>  (actual time=0.076..0.0767 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0755..0.0755 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0217..0.0675 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0212..0.064 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.0744,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0737..0.0744 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0733..0.0733 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0208..0.0666 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0205..0.0631 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.0705,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0699..0.0705 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0696..0.0696 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0194..0.0637 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0191..0.0602 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.121,
+    "plan": "-> Table scan on <temporary>  (actual time=0.12..0.121 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.117..0.117 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0388..0.0956 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0377..0.091 rows=50 loops=1)"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 0.127,
+    "plan": "-> Table scan on <temporary>  (actual time=0.127..0.127 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.126..0.126 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0478..0.102 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0467..0.0978 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 0.0756,
+    "plan": "-> Table scan on <temporary>  (actual time=0.075..0.0756 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0745..0.0745 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0225..0.0668 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0222..0.0631 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 0.0753,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0747..0.0753 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0744..0.0744 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0191..0.0622 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0189..0.0589 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 0.0736,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0729..0.0736 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0726..0.0726 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.019..0.0665 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0187..0.0632 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 0.0819,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0812..0.0819 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0805..0.0805 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0259..0.0715 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0255..0.0677 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 0.0803,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0796..0.0803 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.079..0.079 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0243..0.0701 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0238..0.0663 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 0.0795,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0788..0.0795 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0783..0.0783 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.024..0.0694 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0235..0.0657 rows=50 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 0.094,
+    "plan": "-> Table scan on <temporary>  (actual time=0.0933..0.094 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=0.0926..0.0926 rows=7 loops=1)\n        -> Filter: (sl1_0.`action` = 'WISH')  (cost=54.7 rows=5) (actual time=0.0301..0.0785 rows=15 loops=1)\n            -> Index range scan on sl1_0 using idx_swipe_member_date over (member_id = 30012001 AND '2026-11-19' <= business_date <= '2026-12-18'), with index condition: ((sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=54.7 rows=50) (actual time=0.0295..0.0746 rows=50 loops=1)"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 2143.0,
+    "plan": "-> Table scan on <temporary>  (actual time=2143..2143 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=2143..2143 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613347 rows=3.37) (actual time=1794..2143 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613347 rows=5.82e+6) (actual time=0.555..1740 rows=6e+6 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 1892.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1892..1892 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1892..1892 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613337 rows=3.37) (actual time=1541..1892 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613337 rows=5.82e+6) (actual time=0.805..1484 rows=6e+6 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 1863.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1863..1863 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1863..1863 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613337 rows=3.37) (actual time=1513..1863 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613337 rows=5.82e+6) (actual time=0.383..1457 rows=6e+6 loops=1)\n"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 1970.0,
+    "plan": "-> Table scan on <temporary>  (actual time=1970..1970 rows=7 loops=1)\n    -> Aggregate using temporary table  (actual time=1970..1970 rows=7 loops=1)\n        -> Filter: ((sl1_0.`action` = 'WISH') and (sl1_0.member_id = 30012001) and (sl1_0.business_date between '2026-11-19' and '2026-12-18'))  (cost=613337 rows=3.37) (actual time=1620..1970 rows=15 loops=1)\n            -> Table scan on sl1_0  (cost=613337 rows=5.82e+6) (actual time=0.293..1552 rows=6e+6 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.45,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.129..7.45 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.125..5.53 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.95,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0322..6.95 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0296..5.03 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 7.18,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0205..7.18 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0196..5.23 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.95,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0235..6.95 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0226..5.09 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.75,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0225..6.75 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0208..4.89 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.78,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.02..6.78 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0188..4.89 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.78,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0193..6.78 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0182..4.89 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 7.5,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0233..7.5 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0215..5.32 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.34,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.167..7.34 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.163..5.37 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 7.03,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0367..7.03 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0349..5.06 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 7.58,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0217..7.58 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0209..5.38 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 7.16,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0272..7.16 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0256..5.26 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.8,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0266..6.8 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0245..4.9 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.85,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0199..6.85 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0186..4.94 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.71,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0185..6.71 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0173..4.85 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.82,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0273..6.82 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0249..4.94 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.0,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.218..7 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.214..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.8,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0274..6.8 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0249..4.95 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.76,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0213..6.76 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0201..4.88 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.79,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0177..6.79 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0169..4.91 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.78,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0172..6.78 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0165..4.91 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.79,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0196..6.79 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0186..4.85 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.73,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.018..6.73 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0172..4.87 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.8,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0232..6.8 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0214..4.92 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.96,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.802..7.96 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.795..6.04 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 7.3,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.023..7.3 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.022..5.33 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 7.5,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0284..7.5 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0259..5.46 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 7.41,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0203..7.41 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0195..5.54 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.97,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0208..6.97 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0197..5.1 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.97,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0173..6.97 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0165..5.1 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 7.02,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.018..7.02 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0171..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 7.02,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0238..7.02 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0218..5.14 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 8.04,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.626..8.04 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.62..6.1 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 7.0,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0283..7 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0263..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 7.59,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0177..7.59 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0168..5.51 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 7.35,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0308..7.35 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0292..5.5 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.98,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0286..6.98 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0247..5.14 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 7.04,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0235..7.04 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0224..5.17 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 7.0,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0187..7 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0177..5.13 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 7.02,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0278..7.02 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0259..5.17 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.21,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0905..7.21 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0872..5.38 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.97,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0188..6.97 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.018..5.12 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 7.1,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.018..7.1 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0171..5.19 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 7.34,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0239..7.34 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0224..5.4 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 7.02,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0263..7.02 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0242..5.16 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.99,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.021..6.99 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0198..5.16 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 7.03,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0245..7.03 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0225..5.18 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.98,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0245..6.98 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0225..5.15 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.02,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0449..7.02 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0414..5.05 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.99,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0283..6.99 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0253..5.08 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 7.28,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0199..7.28 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0185..5.25 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 7.03,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0239..7.03 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0218..5.08 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.74,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.021..6.74 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0199..4.85 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.74,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0213..6.74 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0195..4.87 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.8,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0466..6.8 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0443..4.93 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.83,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0287..6.83 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0255..4.97 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.48,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.721..7.48 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.718..5.64 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 7.01,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0263..7.01 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0245..5.11 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.85,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0291..6.85 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.027..5.01 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.77,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.02..6.77 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0192..4.9 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.86,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0241..6.86 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0229..5.01 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 7.18,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0219..7.18 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.021..5.35 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.86,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0468..6.86 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0451..4.98 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.78,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0252..6.78 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0227..4.94 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 6.91,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0801..6.91 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0768..5.04 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.75,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0237..6.75 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0224..4.88 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.73,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0185..6.73 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0175..4.9 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.75,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0173..6.75 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0165..4.93 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.77,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0182..6.77 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0172..4.92 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.85,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0264..6.85 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0247..4.97 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.72,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.024..6.72 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0222..4.9 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.86,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0245..6.86 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0223..5 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 6.88,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0751..6.88 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0715..4.98 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.75,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0193..6.75 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0182..4.87 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.81,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0211..6.81 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0198..4.94 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.75,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0214..6.75 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0201..4.87 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.72,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0178..6.72 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0167..4.85 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.74,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.018..6.74 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.017..4.88 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 7.08,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0174..7.08 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0164..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 7.14,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0268..7.14 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0242..5.27 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.06,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0298..7.06 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0269..5.14 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 7.01,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0272..7.01 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0256..5.12 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 7.01,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0375..7.01 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0354..5.12 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 7.39,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0268..7.39 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0247..5.53 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 7.45,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0235..7.45 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0226..5.58 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 7.08,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0183..7.08 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0175..5.2 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 7.09,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0177..7.09 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0169..5.2 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 7.21,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0254..7.21 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0235..5.33 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 6.98,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0297..6.98 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.027..5.06 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.76,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0365..6.76 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0354..4.89 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.75,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0172..6.75 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0164..4.88 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.75,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.017..6.75 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0163..4.87 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.69,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0207..6.69 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0196..4.86 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.71,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0175..6.71 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0165..4.86 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.7,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0185..6.7 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0176..4.86 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.77,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.51133398181377 and 37.60126601818623) and (ac1_0.longitude between 126.86524451449665 and 126.97875548550334))  (cost=7.33 rows=0.608) (actual time=0.0263..6.77 rows=10000 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0242..4.93 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.08,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0413..7.08 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0308..5.31 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.88,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0255..6.88 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0224..5.13 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.93,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0394..6.93 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.036..5.16 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.92,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0195..6.92 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0173..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.85,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0197..6.85 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0174..5.13 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.84,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0184..6.84 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0164..5.11 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.86,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0223..6.86 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0197..5.12 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.97,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.025..6.97 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0212..5.23 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 6.97,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0597..6.97 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0501..5.24 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.89,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0237..6.89 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0202..5.13 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.89,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0191..6.89 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.017..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 7.2,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0183..7.2 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0162..5.34 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.89,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.021..6.89 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0187..5.14 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.86,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0189..6.86 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0165..5.1 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.91,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0187..6.91 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0165..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.94,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0276..6.94 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0237..5.19 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.58,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.78..7.58 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.773..5.76 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.59,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0213..6.59 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0192..4.84 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 7.24,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0231..7.24 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.02..5.33 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.97,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.024..6.97 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.021..5.1 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.62,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0199..6.62 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0176..4.9 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.59,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0188..6.59 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0169..4.86 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.57,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0217..6.57 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0196..4.84 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.66,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0415..6.66 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0381..4.94 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 6.73,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0404..6.73 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0348..4.96 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.59,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0332..6.59 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.031..4.88 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.64,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0222..6.64 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0193..4.91 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.62,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0192..6.62 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0173..4.9 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.6,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0183..6.6 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0164..4.87 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.58,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0187..6.58 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0166..4.84 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.55,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.018..6.55 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0162..4.83 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 1,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.71,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0457..6.71 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0425..4.97 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 6.78,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0311..6.78 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0267..4.99 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.63,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0203..6.63 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0183..4.91 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.56,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0182..6.56 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0164..4.84 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.65,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0221..6.65 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0191..4.92 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.81,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0239..6.81 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0209..5 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.66,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0503..6.66 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0463..4.92 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.77,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0212..6.77 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0188..5.01 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.76,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0261..6.76 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.023..4.99 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 6.69,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0331..6.69 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.028..4.98 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.72,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.03..6.72 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0259..4.96 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.65,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0254..6.65 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0219..4.93 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.6,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0186..6.6 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0167..4.85 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.65,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0452..6.65 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0415..4.93 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.72,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0223..6.72 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0195..4.98 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.63,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0252..6.63 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0225..4.92 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.62,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0269..6.62 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0231..4.9 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.03,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.071..7.03 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0642..5.24 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.9,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0221..6.9 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0197..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.76,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0222..6.76 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0195..5.05 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.81,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0202..6.81 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0177..5.1 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.83,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0285..6.83 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0239..5.12 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 7.52,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0219..7.52 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0187..5.5 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 7.67,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0371..7.67 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0338..5.6 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 8.93,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0362..8.93 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0313..6.27 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 6.96,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.078..6.96 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0722..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.68,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.033..6.68 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0296..4.94 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.72,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0235..6.72 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0203..4.97 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.73,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.021..6.73 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0189..4.99 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.63,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0234..6.63 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.02..4.89 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.63,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0228..6.63 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0205..4.89 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.75,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0213..6.75 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0185..4.97 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 2,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.67,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.026..6.67 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0222..4.95 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.01,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0343..7.01 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0294..5.26 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.96,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0262..6.96 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.022..5.2 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 7.07,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0262..7.07 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0222..5.29 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.9,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0252..6.9 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0216..5.16 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.96,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0207..6.96 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0182..5.21 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 7.02,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0208..7.02 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0185..5.27 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.88,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0224..6.88 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0195..5.14 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.98,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0266..6.98 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.022..5.22 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.02,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0429..7.02 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0352..5.25 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.97,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0307..6.97 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0256..5.22 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.89,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0222..6.89 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.02..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 7.27,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0278..7.27 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0232..5.51 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 7.02,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0207..7.02 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0187..5.22 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.94,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.022..6.94 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.019..5.2 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.9,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0238..6.9 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0203..5.15 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.84,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0276..6.84 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.023..5.12 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 7.1,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0373..7.1 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.032..5.26 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.8,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0221..6.8 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0201..5.06 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.68,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0279..6.68 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0247..4.91 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.62,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0413..6.62 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.038..4.9 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.57,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0188..6.57 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.017..4.83 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.62,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0211..6.62 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0174..4.89 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.65,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0236..6.65 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0205..4.92 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.64,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0274..6.64 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0235..4.87 rows=10000 loops=1)"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 0,
+    "warmup": true,
+    "completion_ms": 6.71,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.032..6.71 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.027..4.95 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 1,
+    "warmup": false,
+    "completion_ms": 6.69,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0241..6.69 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0209..4.94 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 2,
+    "warmup": false,
+    "completion_ms": 6.63,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0229..6.63 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0198..4.89 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 3,
+    "warmup": false,
+    "completion_ms": 6.65,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0206..6.65 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0182..4.92 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 4,
+    "warmup": false,
+    "completion_ms": 6.71,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0272..6.71 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0233..4.96 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 5,
+    "warmup": false,
+    "completion_ms": 6.66,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0209..6.66 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0185..4.93 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 6,
+    "warmup": false,
+    "completion_ms": 6.74,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0203..6.74 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0179..4.98 rows=10000 loops=1)\n"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "round": 3,
+    "repetition": 7,
+    "warmup": false,
+    "completion_ms": 6.91,
+    "plan": "-> Filter: ((ac1_0.campaign_state = 'SERVABLE') and (ac1_0.sold_out_at is null) and (ac1_0.latitude between 37.538361008840795 and 37.628293045213255) and (ac1_0.longitude between 126.89931479149169 and 127.01286702669012))  (cost=7.33 rows=0.608) (actual time=0.0264..6.91 rows=6710 loops=1)\n    -> Index lookup on ac1_0 using PRIMARY (business_date=DATE'2026-12-18')  (cost=7.33 rows=4928) (actual time=0.0231..5.18 rows=10000 loops=1)"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "query": "member",
+    "configuration": "current",
+    "n": 21,
+    "median_ms": 0.000125,
+    "mean_ms": 0.00016671428571428572,
+    "min_ms": 4.1e-05,
+    "max_ms": 0.000626
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "n": 21,
+    "median_ms": 0.000166,
+    "mean_ms": 0.00016066666666666668,
+    "min_ms": 8.3e-05,
+    "max_ms": 0.000374
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "n": 21,
+    "median_ms": 0.000165,
+    "mean_ms": 0.00017857142857142857,
+    "min_ms": 8.3e-05,
+    "max_ms": 0.000458
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "n": 21,
+    "median_ms": 0.00179,
+    "mean_ms": 0.002185238095238095,
+    "min_ms": 0.00142,
+    "max_ms": 0.00437
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "n": 21,
+    "median_ms": 0.0756,
+    "mean_ms": 0.10498095238095238,
+    "min_ms": 0.0685,
+    "max_ms": 0.597
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "n": 9,
+    "median_ms": 1831.0,
+    "mean_ms": 1844.111111111111,
+    "min_ms": 1790.0,
+    "max_ms": 1970.0
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "n": 21,
+    "median_ms": 6.85,
+    "mean_ms": 6.887142857142857,
+    "min_ms": 6.72,
+    "max_ms": 7.5
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "n": 21,
+    "median_ms": 6.82,
+    "mean_ms": 6.921428571428572,
+    "min_ms": 6.71,
+    "max_ms": 7.58
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "n": 21,
+    "median_ms": 7.01,
+    "mean_ms": 7.005714285714285,
+    "min_ms": 6.73,
+    "max_ms": 7.45
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "n": 21,
+    "median_ms": 7.0,
+    "mean_ms": 7.014285714285714,
+    "min_ms": 6.69,
+    "max_ms": 7.59
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "n": 21,
+    "median_ms": 6.88,
+    "mean_ms": 6.849047619047619,
+    "min_ms": 6.63,
+    "max_ms": 7.07
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "n": 21,
+    "median_ms": 6.9,
+    "mean_ms": 7.087142857142857,
+    "min_ms": 6.76,
+    "max_ms": 8.93
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "n": 21,
+    "median_ms": 6.64,
+    "mean_ms": 6.686190476190476,
+    "min_ms": 6.57,
+    "max_ms": 7.24
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "n": 21,
+    "median_ms": 6.65,
+    "mean_ms": 6.672380952380952,
+    "min_ms": 6.55,
+    "max_ms": 6.91
+  }
+]

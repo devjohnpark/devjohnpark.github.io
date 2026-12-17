@@ -1,0 +1,100 @@
+[
+  {
+    "query": "member",
+    "configuration": "current",
+    "rows": 1,
+    "sha256": "4a015ea41b1bc41b7bdee8b0f81f3d87e2213ba2242d8399abb540164d79e237",
+    "explain": "1\tSIMPLE\tm1_0\tNULL\tconst\tPRIMARY\tPRIMARY\t8\tconst\t1\t100.00\tNULL"
+  },
+  {
+    "query": "member_profile",
+    "configuration": "current",
+    "rows": 1,
+    "sha256": "ed76db6391870aad9e8855d6a921981469d89944511f1ce80c030511e302b375",
+    "explain": "1\tSIMPLE\tmp1_0\tNULL\tconst\tuk_member_profile_member\tuk_member_profile_member\t8\tconst\t1\t100.00\tNULL"
+  },
+  {
+    "query": "feed_filter",
+    "configuration": "current",
+    "rows": 1,
+    "sha256": "7731731af3debd04a2a83aa2e248d7b7aa7753a2c02ac269a03d66adc0edb57e",
+    "explain": "1\tSIMPLE\tff1_0\tNULL\tconst\tPRIMARY\tPRIMARY\t8\tconst\t1\t100.00\tNULL"
+  },
+  {
+    "query": "feed_filter_category",
+    "configuration": "current",
+    "rows": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "explain": "1\tSIMPLE\tffc1_0\tNULL\tref\tPRIMARY\tPRIMARY\t8\tconst\t1\t100.00\tUsing index"
+  },
+  {
+    "query": "wish",
+    "configuration": "current",
+    "rows": 7,
+    "sha256": "468d3e8a58c20589a02a700dbe81554aa32660255fc530c4a755f432d3718988",
+    "explain": "1\tSIMPLE\tsl1_0\tNULL\trange\tidx_swipe_member_date,idx_swipe_date\tidx_swipe_member_date\t11\tNULL\t50\t10.00\tUsing index condition; Using where; Using temporary"
+  },
+  {
+    "query": "wish",
+    "configuration": "without_member_date",
+    "rows": 7,
+    "sha256": "468d3e8a58c20589a02a700dbe81554aa32660255fc530c4a755f432d3718988",
+    "explain": "1\tSIMPLE\tsl1_0\tNULL\tALL\tidx_swipe_date\tNULL\tNULL\tNULL\t5966580\t0.00\tUsing where; Using temporary"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "current",
+    "rows": 10000,
+    "sha256": "b5d297c9202119e03ba88f17c62230939894d00b7af33a041948bdaf5503f7c0",
+    "explain": "1\tSIMPLE\tac1_0\tNULL\tref\tPRIMARY,idx_candidate_geo\tPRIMARY\t3\tconst\t4928\t0.01\tUsing where"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "without_geo",
+    "rows": 10000,
+    "sha256": "b5d297c9202119e03ba88f17c62230939894d00b7af33a041948bdaf5503f7c0",
+    "explain": "1\tSIMPLE\tac1_0\tNULL\tref\tPRIMARY\tPRIMARY\t3\tconst\t4928\t0.01\tUsing where"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lat",
+    "rows": 10000,
+    "sha256": "b5d297c9202119e03ba88f17c62230939894d00b7af33a041948bdaf5503f7c0",
+    "explain": "1\tSIMPLE\tac1_0\tNULL\tref\tPRIMARY,bench_geo_state_lat\tPRIMARY\t3\tconst\t4928\t0.01\tUsing where"
+  },
+  {
+    "query": "candidate_center",
+    "configuration": "bench_geo_state_lon",
+    "rows": 10000,
+    "sha256": "b5d297c9202119e03ba88f17c62230939894d00b7af33a041948bdaf5503f7c0",
+    "explain": "1\tSIMPLE\tac1_0\tNULL\tref\tPRIMARY,bench_geo_state_lon\tPRIMARY\t3\tconst\t4928\t0.01\tUsing where"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "current",
+    "rows": 6710,
+    "sha256": "3c0fc57b0ba7f4455af352614561374151571fb32828c1b177ea5cda9d2f6b50",
+    "explain": "1\tSIMPLE\tac1_0\tNULL\tref\tPRIMARY,idx_candidate_geo\tPRIMARY\t3\tconst\t4928\t0.01\tUsing where"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "without_geo",
+    "rows": 6710,
+    "sha256": "3c0fc57b0ba7f4455af352614561374151571fb32828c1b177ea5cda9d2f6b50",
+    "explain": "1\tSIMPLE\tac1_0\tNULL\tref\tPRIMARY\tPRIMARY\t3\tconst\t4928\t0.01\tUsing where"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lat",
+    "rows": 6710,
+    "sha256": "3c0fc57b0ba7f4455af352614561374151571fb32828c1b177ea5cda9d2f6b50",
+    "explain": "1\tSIMPLE\tac1_0\tNULL\tref\tPRIMARY,bench_geo_state_lat\tPRIMARY\t3\tconst\t4928\t0.01\tUsing where"
+  },
+  {
+    "query": "candidate_edge",
+    "configuration": "bench_geo_state_lon",
+    "rows": 6710,
+    "sha256": "3c0fc57b0ba7f4455af352614561374151571fb32828c1b177ea5cda9d2f6b50",
+    "explain": "1\tSIMPLE\tac1_0\tNULL\tref\tPRIMARY,bench_geo_state_lon\tPRIMARY\t3\tconst\t4928\t0.01\tUsing where"
+  }
+]

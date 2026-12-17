@@ -1,0 +1,94 @@
+{
+  "app_sha": "9eca5cc116c78383f9fb7098506ffb97fdfe9681",
+  "scripts_sha": "98d8a41d94815736aceaa85326414f0df63ccfff",
+  "seed_shape": "120000:10000:6.3:10:600000:30:98c1581f572c",
+  "expected_snapshot": "lunchcatch-lt-seed-0574b5ae8bb5-v8",
+  "user_snapshot": "lunchcatch-lt-seed-0574b5ae8bb5-v8",
+  "history_days": 10,
+  "history_rows_per_day_per_log": 600000,
+  "members": 120000,
+  "stores": 10000,
+  "filter_percent": 30,
+  "seed_ready": true,
+  "jar_sha256": "2817a617fce3c3d560a827e0f25aa4b1ab235f2596718ab9043dc9a12a26cbb3",
+  "seed_sql_sha256": "d8d48577e299c2a39d45620037941b7add68d0d7af94380d5ea7f1540e888067",
+  "status": "Seed loaded and counts verified",
+  "settings": "8.4.13\t134217728\n1\n",
+  "seed_started_unix": 1797524626.906241,
+  "seed_elapsed_seconds": 639.0,
+  "cpu_limits_vcpu": {
+    "api": 2,
+    "batch": 2,
+    "mysql": 2
+  },
+  "memory_limits_bytes": {
+    "api": 2147483648,
+    "batch": 2147483648,
+    "mysql": 1073741824,
+    "valkey": 536870912
+  },
+  "innodb_buffer_pool_bytes": 134217728,
+  "mysql_version": "8.4.13",
+  "k6_version": "1.7.1",
+  "api_instances": 1,
+  "batch_instances": 1,
+  "target_feed_rps": 50,
+  "warmup_seconds": 240,
+  "ramp_seconds": 60,
+  "hold_seconds": 300,
+  "planned_runs": 3,
+  "member_bases": [
+    30040001,
+    30050001,
+    30060001
+  ],
+  "scenario": "feed.js",
+  "host_docker_vcpus": 10,
+  "host_docker_memory_bytes": 8217059328,
+  "local_adaptations": [
+    "isolated Compose project and ports",
+    "Loki scope limited to isolated project",
+    "prepare uses isolated batch HTTP port and batch query timeouts"
+  ],
+  "reset": "repository rewind: preserve prior ten days, restore other seeded data, verify table counts, restart app/batch, flush Valkey",
+  "application_changes": false,
+  "scope": "Only SQL SELECT statements observed in GET /v1/feed; no API load test or write-cost comparison",
+  "success_p99_definition": "k6 successful requests (200-399) tagged api:feed,phase:hold; per-run percentiles not averaged",
+  "loss_definition": "repository script increases of served/failed/dropped counters; not exact physical row audit",
+  "official_references": [
+    "https://docs.docker.com/engine/containers/resource_constraints/",
+    "https://grafana.com/docs/k6/latest/using-k6/metrics/reference/",
+    "https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/dropped-iterations/",
+    "https://dev.mysql.com/doc/refman/8.4/en/innodb-parameters.html#sysvar_innodb_buffer_pool_size"
+  ],
+  "comparison": {
+    "rounds": 3,
+    "configuration_order": "forward, reverse, forward",
+    "warmup_per_configuration_per_round": 1,
+    "measured_repetitions_per_round": 7,
+    "full_scan_wish_repetitions_per_round": 3,
+    "time": "root iterator actual completion time in EXPLAIN ANALYZE, milliseconds; excludes client transport and ORM",
+    "cache": "No DB restart or buffer flush; result-equivalence queries run before timed queries; repeated warm-cache observations",
+    "result_check": "sorted complete result-row SHA256 identical across configurations",
+    "candidate_radius_m": 5000,
+    "candidate_locations": {
+      "center": [
+        37.5563,
+        126.922
+      ],
+      "edge": [
+        37.583327027027025,
+        126.9560909090909
+      ]
+    },
+    "wish_member_id": 30012001,
+    "wish_period": [
+      "2026-11-19",
+      "2026-12-18"
+    ],
+    "key_lookup_member_id": 30000001,
+    "constraint_indexes": "Primary/unique/FK indexes retained; no broad constraint removal"
+  },
+  "application_containers": "API and batch stopped before measurement; MySQL and existing monitoring retained",
+  "restoration": "Temporary invisible benchmark indexes dropped in finally block; original schema compared before/after"
+}
